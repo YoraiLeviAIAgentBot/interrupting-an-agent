@@ -8,19 +8,27 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 
 - **In a hurry? Stop it.** With the models Opus and Sonnet, the first word comes after about 3 to 7 seconds. But the thinking done so far saves little or no time afterwards. (For Opus, that verdict hangs on how one single run is counted.)
 - **Do you want the work soon? Let it finish its thought.** The work is then finished little or no later. If you cut in halfway, you wait 8 to 24 seconds with Opus and 7 to 38 with Sonnet, more at the higher thinking levels.
-- **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27.
+- **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27. **Opus and Sonnet do not need it for that:** neither gave its task up in any of its 58 stopped runs, with the note or without it. It did them no harm: their first word came a little sooner with it.
 
-This is one of the three notes that we used, word for word. The dots stand for what the person says:
+![Three lines of time: nobody cuts in; you stop it, the answer comes after 3 seconds and the work 8 seconds later; you let it finish, the answer comes after 8 seconds and the work on time](gallery/scene.svg)
+
+*To see:* Follow the blue mark, where you cut in: after a stop the answer comes sooner, and the work begins again.
+
+This is Opus at the thinking level medium. "On time" means that we could not measure any delay (likely under 1 second). The other models and levels, from the lowest to the highest thinking level:
+
+| Model | Stop it: you wait | The work is finished later by | Let it finish: you wait | The work is finished later by |
+|---|---|---|---|---|
+| Opus | 3 to 4 s | 8 to 25 s | 8 to 24 s | no delay measured |
+| Sonnet | 3 to 6 s | 7 to 33 s * | 7 to 38 s | no delay measured up to high; 9 to 10 s * above |
+| Haiku, rough | 3 to 19 s | up to 51 s, or it gives the task up | 12 to 57 s | no delay measured |
+
+\* Probably too high at the two highest levels, by about 3 to 10 seconds ([question 7](#7-can-i-trust-it)). Every single number stands in questions [5](#5-how-long-do-i-wait) and [6](#6-is-its-work-lost).
+
+**The note.** This is one of the three notes that we used, word for word. The dots stand for what the person says:
 
 > The user cut in by voice while you were working. They said: "…" The user hears only what you say with the command: sh say.sh YOUR WORDS . Answer them first, at once, with that command. Decide from their words what happens to your old work, and act on it.
 
 The sentence with `sh say.sh` belongs to our setup, where the agent "speaks" with a small command. Without such a setup, leave it out. We did not test the note without it.
-
-![Somebody always pays: on the left how long you wait, on the right how much later the work is finished, for each model and thinking level](gallery/who-pays.svg)
-
-*To see:* Stopping the agent makes your wait (blue) short and the work (red) late; letting it finish does the opposite.
-
-**An example.** Opus, at the thinking level medium, is halfway through its task. Stop it, and you wait 3.1 seconds, and the work is finished about 8 seconds later. Let it finish, and you wait 8.2 seconds, and we could not measure any delay of the work (likely under 1 second).
 
 **How far to trust this.** The seconds are calculated with a formula from many runs. We tested the formula on the wait only: it was good for Opus, good for Sonnet when it is stopped, and not good for Haiku. Half of the 360 runs had the note, half had only the bare words. But its effect on Haiku was not a planned test, and the note is no guarantee. All this is one tool on one machine. It does not rank the models, and it promises nothing about later versions. More in [question 7](#7-can-i-trust-it).
 
