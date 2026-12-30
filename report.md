@@ -8,21 +8,21 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 
 - **In a hurry? Stop it.** With the models Opus and Sonnet, the first word comes after about 3 to 7 seconds. But the thinking done so far saves little or no time afterwards. (For Opus, that verdict hangs on how one single run is counted.)
 - **Do you want the work soon? Let it finish its thought.** The work is then finished little or no later. If you cut in halfway, you wait 8 to 24 seconds with Opus and 7 to 38 with Sonnet, more at the higher thinking levels.
-- **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27. **Opus and Sonnet do not need it for that:** neither gave its task up in any of its 58 stopped runs, with the note or without it. It did them no harm: their first word came a little sooner with it.
+- **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27. **Opus and Sonnet do not need it for that:** neither gave its task up in any of its 58 stopped runs, with the note or without it. Their first word came a little sooner with it, so you can always use it.
 
 ![Three lines of time: nobody cuts in; you stop it, the answer comes after 3 seconds and the work 8 seconds later; you let it finish, the answer comes after 8 seconds and the work on time](gallery/scene.svg)
 
 *To see:* Follow the blue mark, where you cut in: after a stop the answer comes sooner, and the work begins again.
 
-This is Opus at the thinking level medium. "On time" means that we could not measure any delay (likely under 1 second). The other models and levels, from the lowest to the highest thinking level:
+This is Opus at the thinking level medium. "On time" means that we could not measure any delay (likely under 1 second). And this is the whole breakdown, every model at every level, drawn in the same way:
 
-| Model | Stop it: you wait | The work is finished later by | Let it finish: you wait | The work is finished later by |
-|---|---|---|---|---|
-| Opus | 3 to 4 s | 8 to 25 s | 8 to 24 s | no delay measured |
-| Sonnet | 3 to 6 s | 7 to 33 s * | 7 to 38 s | no delay measured up to high; 9 to 10 s * above |
-| Haiku, rough | 3 to 19 s | up to 51 s, or it gives the task up | 12 to 57 s | no delay measured |
+![Two lines of time for each model and thinking level, from the moment you cut in: stop it, and let it finish](gallery/scene-all.svg)
 
-\* Probably too high at the two highest levels, by about 3 to 10 seconds ([question 7](#7-can-i-trust-it)). Every single number stands in questions [5](#5-how-long-do-i-wait) and [6](#6-is-its-work-lost).
+*To see:* Blue is your wait, the green mark is when the work is finished; if the green mark lies right of the dashed line, your interruption delayed the work.
+
+- **Go down one model:** the more it thinks, the more both choices cost.
+- **Compare "stop" and "finish":** the stop brings a short blue and a late green mark, letting it finish a long blue one.
+- The exact ranges stand in questions [5](#5-how-long-do-i-wait) and [6](#6-is-its-work-lost). Why some Sonnet numbers have a star stands in [question 7](#7-can-i-trust-it).
 
 **The note.** This is one of the three notes that we used, word for word. The dots stand for what the person says:
 
