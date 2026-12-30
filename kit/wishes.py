@@ -101,95 +101,90 @@ def simple(name, kind, title, sub, need):
     print(name, {k: round(v[kind], 1) for k, v in need.items()})
 
 
-SPLITS = (('When you cut in', 'share', ((.125, 'at 1/8'), (.25, 'at 1/4'), (.5, 'at half'), (.75, 'at 3/4'))),
-          ('Which task', 'task', (('walk', 'the walk'), ('multiply', 'multiply'), ('route', 'the route'))),
-          ('How your words got in', 'way', None),
-          ('The note around them', 'text', ((0, 'bare words'), (1, 'with note'))))
-SHORT = {'plugin': 'plugin hard', 'key': 'send now', 'escape': 'Escape', 'enter': 'Steering', 'plugin-gentle': 'plugin gentle', 'monitor': 'Monitor'}
-
-
 def advanced(name, value, title, sub, nothing):
-    """Every run as a dot: once all together with the three signs, then the same dots split by what differed between them."""
-    W, LAST, A, AW, C, CW, LW, ROW = 1500, 120, 100, 300, 430, 266, 88, 66
-    X = lambda v, x, w: x + 8 + (w - 16) * math.log(max(v, 1)) / math.log(LAST)
-    PW = CW - LW - 8
-    middle = lambda g: g[(len(g) - 1) // 2] if len(g) % 2 else (g[len(g) // 2 - 1] + g[len(g) // 2]) / 2
-    dot = lambda x, y, r, l, tip='': '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity=".75" stroke="#fff" stroke-width="1"><title>%s</title></circle>' % (x, y, r, LINE[l], tip)
-    dia = lambda x, y, q: '<path d="M%.1f %.1fl%d %dl-%d %dl-%d -%dz" fill="#fff" stroke="#16161a" stroke-width="2"/>' % (x, y - q, q, q, q, q, q, q)
-    ring = lambda x, y, q: '<circle cx="%.1f" cy="%.1f" r="%d" fill="none" stroke="#16161a" stroke-width="3"/>' % (x, y, q)
-    o = [tx(20, 40, title, 28, 700), tx(20, 72, sub, 17), '<rect x="14" y="92" width="%d" height="142" rx="10" fill="#fff" stroke="#16161a" stroke-width="2"/>' % (W - 28),
-         tx(32, 124, 'Why does one run take longer than another?', 21, 700), tx(32, 152, 'On the left all runs of a row. To the right the same runs again, split by one thing that differed between them.', 17),
-         tx(32, 184, 'Diamonds at different places: this thing counts.', 17, 700), tx(560, 184, 'Diamonds below each other: it does not.', 17, 700),
-         dot(42, 211, 6, 'medium'), tx(58, 217, 'one run', 16), dia(160, 211, 8), tx(178, 217, 'middle run', 16), ring(306, 211, 9), tx(324, 217, '4 of 5 runs were done by then', 16), tx(586, 217, '✕', 18, 700, RED), tx(608, 217, 'never: ' + nothing, 16)]
-    y, total = 262, 0
+    W, L, R, LAST = 1500, 170, 1130, 120
+    X = lambda v: L + (R - L) * math.log(max(v, 1)) / math.log(LAST)
+    ticks, o, x = (1, 2, 3, 5, 10, 20, 30, 60, 120), [tx(20, 40, title, 28, 700), tx(20, 72, sub, 17)], 20
+    for l in LEVELS:
+        o += ['<circle cx="%d" cy="102" r="7" fill="%s"/>' % (x + 8, LINE[l]), tx(x + 22, 108, l, 17, 700, LINE[l])]
+        x += 105
+    o.append(tx(x + 6, 108, 'are the thinking levels.', 16))
+    g = sorted(((value(r), r) for r in runs if (r['model'], r['level']) == ('opus', 'medium') and r['way'] in dict(BLOCKS)['Let it finish']), key=lambda p: p[0])
+    g = [p for p in g if p[0] < NEVER]
+    lo, hi, c, my = g[0][0], g[-1][0], LINE['medium'], 262
+    Z = lambda v: 330 + 840 * math.log(v / lo) / math.log(hi / lo)
+    mid = (g[len(g) // 2 - 1][0] + g[len(g) // 2][0]) / 2 if len(g) % 2 == 0 else g[len(g) // 2][0]
+    ring = g[math.ceil(.8 * len(g)) - 1][0]
+    small, large = next(v for v, r in g[::-1] if r['share'] == .125 and v != hi), g[0][0]
+    o += ['<rect x="14" y="128" width="%d" height="262" rx="10" fill="#fff" stroke="#16161a" stroke-width="2"/>' % (W - 28), tx(32, 158, 'How to read one row', 21, 700), tx(290, 158, 'Example: Opus, medium, let it finish. %d real runs, each one is a dot.' % len(g), 17),
+          '<path d="M%.1f %dv36M%.1f %dH%.1fM%.1f %dv36" stroke="%s" stroke-width="3" fill="none"/>' % (Z(lo), my - 18, Z(lo), my, Z(hi), Z(hi), my - 18, c)]
+    for v, r in g:
+        rad, dy = SHARE[r['share']]
+        o.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity=".72" stroke="#fff"/>' % (Z(v), my + dy * 1.8, rad * 1.9, c))
+    o += ['<path d="M%.1f %dl13 13l-13 13l-13 -13z" fill="#fff" stroke="#16161a" stroke-width="3"/>' % (Z(mid), my - 13), '<circle cx="%.1f" cy="%d" r="18" fill="none" stroke="#16161a" stroke-width="4"/>' % (Z(ring), my)]
+    def note(xv, up, xt, lines, a='middle'):
+        yy = 192 if up else 346
+        o.append('<path d="M%.1f %dL%.1f %d" stroke="#77777f" stroke-width="1.5"/>' % (xt, yy + (26 if up else -20), xv, my + (-22 if up else 24)))
+        for k, t in enumerate(lines):
+            o.append(tx(xt, yy + k * 21, t, 17, 700 if k == 0 else 400, '#16161a', a))
+    note(Z(lo), True, 330, ('quickest run', '%.0f seconds' % lo))
+    note(Z(mid), True, Z(mid) - 60, ('middle run', 'half were quicker: %.0f s' % mid))
+    note(Z(hi), True, 1170, ('slowest run', '%.0f seconds' % hi))
+    note(Z(ring), False, Z(ring) - 10, ('plan with the ring', '4 of 5 runs were done by then: %.0f s' % ring))
+    note(Z(lo), False, 330, ('large dot', 'cut in late, little was left'))
+    note(Z(small), False, 1240, ('small dot', 'cut in early, much was left'))
+    o.append(tx(32, 420, 'The coloured bar above each block: the highest level that fits, by the rings below it. +2: two runs later than %d seconds.' % LAST, 16))
+    y, seen, total = 446, 0, 0
     for m in MODELS:
-        o += ['<path d="M20 %dH%d" stroke="#16161a" stroke-width="3"/>' % (y, W - 20), tx(20, y + 34, {'opus': 'Opus 5.6', 'sonnet': 'Sonnet 5.6', 'haiku': 'Haiku 5.5'}[m], 25, 700)]
-        y += 52
+        o += ['<path d="M20 %dH%d" stroke="#16161a" stroke-width="3"/>' % (y, W - 20), tx(20, y + 34, {'opus': 'Opus 5.6', 'sonnet': 'Sonnet 5.6', 'haiku': 'Haiku 5.5'}[m], 24, 700)]
+        if m == 'haiku':
+            o.append(tx(165, y + 33, 'Only rough: its times jump about.', 16, 700, RED))
+        y += 66
         for block, ways in BLOCKS:
-            own = [r for r in runs if r['model'] == m and r['way'] in ways]
-            total += len(own)
-            logs = {l: [math.log(max(.3, value(r))) for r in own if r['level'] == l and value(r) < NEVER] for l in LEVELS}
-            rest = [(r, math.log(max(.3, value(r))) - sum(logs[r['level']]) / len(logs[r['level']])) for r in own if value(r) < NEVER]
-            all_ = sum(v * v for _, v in rest)
-            o += [tx(20, y + 24, block, 21, 700), tx(A + 120, y + 24, 'All runs', 17, 700)]
-            told, lose = [], []
-            for k, (head, key, lanes) in enumerate(SPLITS):
-                lanes = lanes or [(w, SHORT[w]) for w in ways]
-                parts = [[v for r, v in rest if r[key] == q] for q, _ in lanes]
-                share = [sum(value(r) == NEVER for r in own if r[key] == q) / sum(r[key] == q for r in own) for q, _ in lanes]
-                lose.append(max(share) - min(share) >= .35)
-                told.append(sum(len(p) * (sum(p) / len(p)) ** 2 for p in parts if p) / all_)
-            for k, (head, key, lanes) in enumerate(SPLITS):
-                x, big = C + k * CW, told[k] >= .3 or lose[k]
-                some = told[k] >= .125 or lose[k]
-                word = 'decides if it comes at all' if lose[k] else 'counts a lot' if big else 'counts a little' if some else 'no clear effect'
-                o += ['<rect x="%d" y="%d" width="%d" height="%d" rx="8" fill="%s"/>' % (x, y + 4, CW - 6, 60 + 5 * ROW, '#fff3c4' if big else '#fffbe8' if some else '#fff'),
-                      tx(x + 8, y + 24, head, 17, 700, '#16161a' if some else SOFT), tx(x + 8, y + 43, word, 15, 700 if some else 400, '#8a5a00' if some else SOFT)]
-            y += 60
-            for x, w in [(A, AW)] + [(C + k * CW + LW, PW) for k in range(4)]:
-                o += [tx(X(v, x, w), y, '%d s' % v if v in (1, 120) and w > 200 else '%d' % v, 13, 400, SOFT, 'middle') for v in (1, 3, 10, 30, 120)]
-                o += ['<path d="M%.1f %dV%d" stroke="#16161a" stroke-opacity=".13"/>' % (X(v, x, w), y + 6, y + 4 + 5 * ROW) for v in (1, 3, 10, 30, 120)]
-            y += 6
+            rows, need = {}, {}
             for l in LEVELS:
-                g = sorted((r for r in own if r['level'] == l), key=value)
-                mid, vs = y + ROW / 2, [value(r) for r in g]
-                o += ['<path d="M20 %dH%d" stroke="#d4d4da"/>' % (y, W - 20), tx(A - 8, mid + 6, l, 17, 700, LINE[l], 'end')]
-                fin = [v for v in vs if v < NEVER]
-                o.append('<path d="M%.1f %.1fv14M%.1f %.1fH%.1fv-7v14" stroke="%s" stroke-width="2" fill="none"/>' % (X(fin[0], A, AW), mid - 7, X(fin[0], A, AW), mid, X(min(fin[-1], LAST), A, AW), LINE[l]))
-                for i, r in enumerate(g):
-                    if value(r) <= LAST:
-                        o.append(dot(X(value(r), A, AW), mid + (-9, 0, 9)[i % 3], 5, l, '%s: %.1f s' % (r['file'], value(r))))
-                four = vs[math.ceil(.8 * len(vs)) - 1]
-                if middle(vs) <= LAST:
-                    o.append(dia(X(middle(vs), A, AW), mid, 8))
-                if four <= LAST:
-                    o += [ring(X(four, A, AW), mid, 10)]
-                o.append(tx(X(min(four, LAST), A, AW) + (0 if four < LAST else -4), y + ROW - 4, 'never' if four == NEVER else '%.0f s' % four, 13, 700, RED if four == NEVER else '#16161a', 'middle' if four < LAST else 'end'))
-                for k, (head, key, lanes) in enumerate(SPLITS):
-                    lanes = lanes or [(w, SHORT[w]) for w in ways]
-                    x, h, spots = C + k * CW + LW, (ROW - 8) / len(lanes), []
-                    for j, (q, label) in enumerate(lanes):
-                        yy, vv = y + 4 + h * (j + .5), [value(r) for r in g if r[key] == q]
-                        o.append(tx(x - 4, yy + 4.5, label, 12.5, 400, SOFT, 'end'))
-                        lost = sum(v > LAST for v in vv)
-                        for r in g:
-                            if r[key] == q and value(r) <= LAST:
-                                o.append(dot(X(value(r), x, PW), yy, 4, l, '%s: %.1f s' % (r['file'], value(r))))
-                        never = sum(v == NEVER for v in vv)
-                        if never:
-                            o.append(tx(x + PW + 2, yy + 5, '✕' * never, 11, 700, RED, 'end'))
-                        if vv and middle(vv) <= LAST:
-                            spots.append((X(middle(vv), x, PW), yy))
-                    o.append('<path d="M%s" stroke="#16161a" stroke-width="1.5" fill="none"/>' % 'L'.join('%.1f %.1f' % p for p in spots))
-                    o += [dia(px, py, 5) for px, py in spots]
-                y += ROW
-            y += 30
+                g = [(value(r), r) for r in runs if (r['model'], r['level']) == (m, l) and r['way'] in ways]
+                g.sort(key=lambda p: p[0])
+                rows[l] = g
+                need[l] = g[math.ceil(.8 * len(g)) - 1][0]
+                total += len(g)
+            top = y
+            o += [tx(20, y + 21, block, 19, 700)] + [tx(X(v), y - 4, '%d s' % v, 14, 700, SOFT, 'middle') for v in ticks]
+            bar = colours({l: min(v, LAST) for l, v in need.items()}, X, y + 4, 24, LAST)
+            o += [tx(R + 120, y + 20, 'middle', 14, 700, SOFT, 'end'), tx(R + 200, y + 20, '4 of 5', 14, 700, SOFT, 'end'), tx(R + 216, y + 20, nothing, 14, 700, SOFT)]
+            y += 34
+            body = []
+            for l in LEVELS:
+                g, mid = rows[l], y + 24
+                got = [v for v, _ in g if v < NEVER]
+                far, none = sum(LAST < v for v in got), len(g) - len(got)
+                body += ['<rect x="%d" y="%d" width="%d" height="46" fill="#f8f8fa"/>' % (L, y + 1, R - L), tx(L - 14, mid + 6, l, 17, 700, LINE[l], 'end')]
+                a, b = X(got[0]), X(min(got[-1], LAST))
+                body.append('<path d="M%.1f %dv18M%.1f %dH%.1f%s" stroke="%s" stroke-width="2" fill="none"/>' % (a, mid - 9, a, mid, b, 'l-8 -6m8 6l-8 6' if far else 'M%.1f %dv18' % (b, mid - 9), LINE[l]))
+                left = '%.1f' % got[0]
+                body += [tx(a - 9, mid + 5, left, 13, 400, LINE[l], 'end' if a - 9 > L + 24 else 'start') if a - 9 > L + 24 else tx(L + 3, mid - 12, left, 13, 400, LINE[l])]
+                body += [tx(b + 10, mid + 5, '%.1f' % got[-1], 13, 400, LINE[l])] if not far else [tx(R + 8, mid + 5, '+%d' % far, 15, 700, LINE[l])]
+                for v, r in g:
+                    if v <= LAST:
+                        rad, dy = SHARE[r['share']]
+                        body.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity=".72" stroke="#fff" stroke-width="1"><title>%s: %.1f s</title></circle>' % (X(v), mid + dy, rad, LINE[l], r['file'], v))
+                        seen += 1
+                middle = [v for v, _ in g][(len(g) - 1) // 2] if len(g) % 2 else (g[len(g) // 2 - 1][0] + g[len(g) // 2][0]) / 2
+                if middle <= LAST:
+                    body.append('<path d="M%.1f %dl8 8l-8 8l-8 -8z" fill="#fff" fill-opacity=".85" stroke="#16161a" stroke-width="2"/>' % (X(middle), mid - 8))
+                if need[l] <= LAST:
+                    body.append('<circle cx="%.1f" cy="%d" r="10" fill="none" stroke="#16161a" stroke-width="3"/>' % (X(need[l]), mid))
+                show = lambda v: 'never' if v == NEVER else '%.1f s' % v
+                body += [tx(R + 120, mid + 6, show(middle), 16, 400, '#16161a', 'end'), tx(R + 200, mid + 6, show(need[l]), 16, 700, RED if need[l] == NEVER else '#16161a', 'end'), tx(R + 216, mid + 6, '%d of %d' % (none, len(g)), 16, 700 if none else 400, RED if none else SOFT)]
+                y += 48
+            o += bar + ['<path d="M%.1f %dV%d" stroke="#16161a" stroke-opacity=".14"/>' % (X(v), top + 2, y) for v in ticks] + body
+            y += 34
         y += 4
-    o += [tx(20, y + 4, 'Measured, not calculated. Each step to the right is a multiple. In the narrow columns a diamond often stands for only three or four runs: look at whole columns, not at one diamond.', 15, 400, SOFT),
-          tx(20, y + 27, 'A run without %s counts as “never” (✕). “Counts a lot”: this thing explains at least 30 %% of the differences inside the rows; “a little”: at least 12.5 %%. The rest may be chance.' % {'no reply': 'a spoken reply', 'no result': 'a right result', 'not both': 'both'}[nothing], 15, 400, SOFT),
-          tx(20, y + 50, '%d runs. Not in it: 14 more, in which the agent had finished before it was interrupted. We made this split after we had the data: an idea to test, not a proof.' % total, 15, 400, SOFT)]
+    o += [tx(20, y + 4, 'Measured, not calculated. All moments of the cut together, so the edges differ from the simple picture, which holds for a cut at half. Each step to the right is a multiple.', 15, 400, SOFT),
+          tx(20, y + 27, 'A run without %s counts as “never”, so it can push the ring to the right or away. Middle run: the same rule.' % {'no reply': 'a spoken reply', 'no result': 'a right result', 'not both': 'both'}[nothing], 15, 400, SOFT),
+          tx(20, y + 50, '%d runs. Not in it: 14 more, in which the agent had finished before it was interrupted. Looked at after we had the data; not planned.' % total, 15, 400, SOFT)]
     save(name, W, y + 70, title, o)
-    print(name, 'runs', total)
+    print(name, 'runs', total, 'dots', seen)
 
 
 reply = lambda r: r.get('first') or NEVER
