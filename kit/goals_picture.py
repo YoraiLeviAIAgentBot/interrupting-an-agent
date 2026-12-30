@@ -1,34 +1,32 @@
-# What do you want? The three stations on top, one block for each wish below. Example Opus medium, numbers from results/bars.json: python3 goals_picture.py results/bars.json OUT
-import json,sys
+# The first picture of question 5: the same interruption, three wishes. Above what the agent does, below you: waiting until you have what you wanted.
+# python3 goals_picture.py bars.json OUT      Opus at medium, cut in at half, middle values, calculated.
+# Dots: every run of Opus that was cut in at half, all five levels. A reply after a stop in its own seconds; the rest converted to the length of this task.
+# python3 goals_picture.py bars.json OUT main-round.jsonl undisturbed.jsonl     (needs numpy)
+import json,os,sys
+sys.path.insert(0,os.environ.get('KIT',os.path.dirname(os.path.abspath(__file__)))); from dots_shared import BLUE,BROWN,cloud,pick,real,seconds
+RUNS=real(sys.argv[3],sys.argv[4])
+RUNS=[x for x in RUNS if x['share']==.5]; NEAR=[0,0]
 B=json.load(open(sys.argv[1])); h,s=B['opus medium hard'],B['opus medium soft']; c=h['usual']/2
-w1,e1=h['wait'][0],c+h['later'][0]; w2,e2=s['wait'][0],c+s['later'][0]
-G,V,P,K,N='#0b6b3a','#1f5fbf','#6b4a9e','#c9c9d2','#45454d'
-def tx(x,y,t,z=16,w=400,f='#16161a',a='start'): return f'<text x="{x:.0f}" y="{y}" style="font:{w} {z}px system-ui,sans-serif;fill:{f};text-anchor:{a}">{t}</text>'
-o=tx(14,28,'It depends on what you want',22,700)
-for i,(n,a,b,f) in enumerate((('1','Your words','arrive',P),('2','First word','of a reply',V),('3','The old work','is complete',G))):
-    x=92+i*188
-    if i: o+=f'<path d="M{x-188+22} 66 H{x-26}" stroke="#77777f" stroke-width="3"/><path d="M{x-30} 58 L{x-18} 66 L{x-30} 74 Z" fill="#77777f"/>'
-    o+=f'<circle cx="{x}" cy="66" r="18" fill="{f}"/>'+tx(x,72,n,18,700,'#fff','middle')+tx(x,104,a,15,600,a='middle')+tx(x,123,b,15,600,a='middle')
-goals=[('“Tell me something.”','Only the reply counts','2',w1,w2,'',False),
- ('“Leave that, do something new.”','Only the reply counts, the old work may go','2',w1,w2,'Stopping: tested in the first tests. Letting it finish: not tested.',True),
- ('“Finish first, I can wait.”','Only the old work counts','3',e1,e2,'Or say nothing: as quick.',False),
- ('“Tell me something, and finish it.”','Both count: everything done','2 3',max(w1,e1),max(w2,e2),'',False)]
-X0,W=150,300; X=lambda t:X0+t/16*W
-y=150
-for t,why,n,a,b,more,guess in goals:
-    hh=138 if more else 116; best=0 if a<b else 1
-    o+=f'<rect x="8" y="{y}" width="544" height="{hh}" rx="8" fill="#f6f6f8"/>'+tx(18,y+25,t,18,700)
-    for k,d in enumerate(n.split()): o+=f'<circle cx="{26+k*24}" cy="{y+43}" r="10" fill="{V if d=="2" else G}"/>'+tx(26+k*24,y+48,d,13,700,'#fff','middle')
-    o+=tx(18+len(n.split())*24,y+48,why,15,400,N)
-    for k,(nm,v) in enumerate((('stop it',a),('let it finish',b))):
-        yy=y+59+k*26; win=k==best; dash=guess and k==1
-        o+=tx(X0-8,yy+16,nm,15,700 if win else 400,G if win else '#16161a','end')
-        o+=f'<rect x="{X0}" y="{yy}" width="{X(v)-X0:.0f}" height="21" rx="3" '+('fill="#fff" stroke="#8a8a94" stroke-width="2" stroke-dasharray="6 5"/>' if dash else f'fill="{G if win else K}"/>')
-        o+=tx(X(v)+8,yy+16,f'{v:.0f} s'+('  ✓' if win else ''),15,700 if win else 400,G if win else N)
-    if more: o+=tx(18,y+129,more,15,400,N)
-    y+=hh+10
-o+=f'<rect x="8" y="{y}" width="544" height="58" rx="8" fill="#fff" stroke="#a9a9b3" stroke-width="2" stroke-dasharray="6 5"/>'+tx(18,y+25,'“Do it differently: take 4 instead of 5.”',18,700)+tx(18,y+46,'We did not test this.',15,400,N)
-y+=84
-for i,t in enumerate(('✓ = quicker. Example: Opus at medium, cut in at half of the task.','Seconds from the cut on, calculated.','If you let it finish, 3 comes before 2.')): o+=tx(14,y+i*22,t,15,400,'#55555f')
-H=y+60
-open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="Four wishes. Only a reply, or leave the old work: stopping is quicker. Only the old work, or both: letting it finish is quicker. Changing the work was not tested."><rect width="560" height="{H}" fill="#fff"/>{o}</svg>'); print(H,w1,w2,e1,e2)
+w1,d1,w2,d2=h['wait'][0],c+h['later'][0],s['wait'][0],c+max(s['later'][0],0)
+G,R,K,V,BL,O,S='#0b6b3a','#c2410c','#d9d9e0','#1f5fbf','#cfe0f8','#f2b08c','#55555f'; CUT,END=196,20.2; X=lambda t:CUT+t*(344/END)
+def tx(x,y,t,z=16,w=400,f='#16161a',a='start'): return f'<text x="{x:.1f}" y="{y:.1f}" style="font:{w} {z}px system-ui,sans-serif;fill:{f};text-anchor:{a}">{t}</text>'
+def bar(a,b,y,hh,f,t='',tc='#16161a',more=''): return f'<rect x="{X(a):.1f}" y="{y}" width="{X(b)-X(a):.1f}" height="{hh}" rx="3" fill="{f}" {more}/>'+(tx((X(a)+X(b))/2,y+hh/2+5,t,14,600,tc,'middle') if t and X(b)-X(a)>8*len(t) else '')
+def way(y,name,stop,want,best):
+    end=max({'reply':[w1,w2],'work':[d1,d2],'both':[max(w1,d1),max(w2,d2)]}[want][0 if stop else 1],.1); o=tx(16,y+13,name+(' ✓' if best else ''),17,700,G if best else '#16161a'); y+=22
+    o+=tx(16,y+17,'agent',14,400,S)+tx(16,y+48,'you',14,700)
+    if stop: o+=bar(-c,0,y,24,'#f0f0f3','lost','#77777f','stroke="#a9a9b3" stroke-width="1.5" stroke-dasharray="6 5"')+bar(0,w1,y,24,BL)+bar(w1,d1,y,24,K,'starts again')
+    else: o+=bar(-c,0,y,24,K,'works')+bar(0,d2,y,24,K,'works on')+bar(d2,w2,y,24,BL)
+    for t,f,n in((w1 if stop else w2,V,'reply'),(d1 if stop else d2,'#16161a','work')): o+=f'<path d="M{X(t):.1f} {y-2} v28" stroke="{f}" stroke-width="4"/>'
+    t=f'you wait {end:.0f} s'; o+=bar(0,end,y+32,22,O,t)+(tx(X(end)+8,y+48,f'✓ {end:.0f} s: you have it',15,700,G) if X(end)-X(0)<=8*len(t) else tx(X(end)+8,y+48,'✓ you have it' if X(end)<430 else '✓',15,700,G))
+    g=pick(RUNS,stop); blue,brown=seconds(g,stop,2*c); mine={'reply':blue,'work':brown,'both':sorted(max(a['first'] if stop else a['first']/a['usual']*2*c,a['number_after']/a['usual']*2*c) for a in g)}[want]
+    NEAR[0]+=sum(abs(v-end)<=3 for v in mine); NEAR[1]+=len(g)
+    return o+cloud([X(v) for v in blue],y+61,BLUE,want!='work')+cloud([X(v) for v in brown],y+61 if stop else y+82,BROWN,want!='reply')
+o=tx(16,30,'It depends on what you want',22,700)+tx(16,56,'The agent does the same. Your wait ends when you have what you want.',14)
+o+=f'<path d="M22 72 v20" stroke="{V}" stroke-width="4"/>'+tx(32,87,'first word of a reply')+f'<path d="M212 72 v20" stroke="#16161a" stroke-width="4"/>'+tx(222,87,'old work complete')+f'<rect x="380" y="73" width="24" height="18" rx="3" fill="{O}"/>'+tx(412,87,'you wait')+f'<circle cx="25" cy="108" r="5" fill="{BLUE}"/>'+tx(37,108+5,'a real run: first word of its reply',14.5)+f'<circle cx="305" cy="108" r="5" fill="{BROWN}"/>'+tx(317,108+5,'the same run: old work complete',14.5)
+y=128
+for want,t,best,line in(('reply','Wish 1: only a reply','stop','Stop it: you only wait for the reply, not for the work.'),('work','Wish 2: only the old work','finish','Let it finish: then it is done as soon as without you.'),('both','Wish 3: both','finish','Let it finish: then both come soon after each other.')):
+    o+=f'<rect x="6" y="{y}" width="548" height="312" rx="8" fill="#f7f7f9"/>'+tx(16,y+26,t,19,700)+tx(544,y+26,{'reply':'“Just tell me something.”','work':'“Just finish it.”','both':'“Tell me something, and finish it.”'}[want],15,400,S,'end'); a=y+40
+    o+=way(a,'Stop it',1,want,best=='stop')+way(a+108,'Let it finish',0,want,best=='finish')+''.join(f'<path d="M{CUT} {q+16} v{82 if q==a else 102}" stroke="#16161a" stroke-width="3"/>'+tx(CUT,q+11,'you cut in',13,700,a='middle') for q in(a,a+108))
+    o+=tx(16,y+298,'→ '+line,14,700,G); y+=322
+o+=tx(16,y+12,'Example: Opus at medium, cut in at half of the task. Bars: middle values.',13.5,400,'#45454d')+tx(16,y+32,'Dots: every finished run of Opus that was cut in at half, at every thinking level,',13.5,400,'#45454d')+tx(16,y+52,'converted to this task (not the reply after a stop). Pale: not your wish.',13.5,400,'#45454d'); H=y+68
+open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="The same interruption for three wishes: only a reply, stop it; only the old work or both, let it finish. Below the agent a line shows how long you wait"><rect width="560" height="{H}" fill="#fff"/>{o}</svg>'); print(H,round(w1,1),round(d1,1),round(w2,1),round(d2,1),round(c,1))

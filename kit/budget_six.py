@@ -52,11 +52,11 @@ def main(source, out, made_up=None):
                 y += 10
         y += 12
     o += ['<path d="M%.1f 170V%d" stroke="#16161a" stroke-opacity=".13"/>' % (X(v), y - 12) for v in TICKS] + ['<path d="M%.1f 170V%d" stroke="#16161a" stroke-width="2" stroke-dasharray="6 4"/>' % (X(10) + 7, y - 12)]
-    fits = [l for l in LEVELS if told['opus %s plugin' % l]['in_time'] <= 5]
-    soft = [l for l in LEVELS if told['opus %s enter' % l]['in_time'] <= 5]
-    o += [t(20, y + 12, 'How to read it: you can wait five seconds, with Opus. Plugin: hard: %s. Steering: %s.' % ('up to ' + fits[-1] if fits else 'no level fits', 'up to ' + soft[-1] if soft else 'no level fits'), 17, B),
+    fits = [l for l in LEVELS if told['opus %s key' % l]['in_time'] <= 4]
+    soft = [l for l in LEVELS if told['opus %s enter' % l]['in_time'] <= 4]
+    o += [t(20, y + 12, 'How to read it: you can wait four seconds, with Opus. Steering: send now: %s. Steering: %s.' % ('up to ' + fits[-1] if fits else 'no level fits', 'up to ' + soft[-1] if soft else 'no level fits'), 17, B),
           t(20, y + 38, 'Above: the three ways that stop the agent. Below, after the small gap: the three that let it finish.', 15, SOFT),
-          t(20, y + 60, 'Calculated by the formula, not counted; Opus and Sonnet: each line may lie 15 to 40 % off.', 15, SOFT)]
+          t(20, y + 60, 'Calculated by the formula, not counted; Opus and Sonnet: each line may lie 15 to 40 % off. At max, stopped runs took longer in the first tests.', 15, SOFT)]
     open(out, 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 %d" font-family="system-ui, sans-serif" fill="#16161a"><rect width="100%%" height="100%%" fill="#fff"/>%s</svg>' % (y + 80, '\n'.join(o)))
 
 

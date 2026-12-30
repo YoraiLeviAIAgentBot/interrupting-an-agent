@@ -44,13 +44,13 @@ def in_time():
 
 
 ADVICE = {      # what to do with ten seconds, cut in at half
-    'reply': dict(opus='→ Stop it. Within 10 seconds every thinking level fits.', sonnet='→ Stop it. Within 10 seconds every thinking level fits.', haiku='→ Stop it, at low or medium: within 10 seconds.'),
+    'reply': dict(opus='→ Stop it. Within 10 seconds every thinking level fits.', sonnet='→ Stop it. Within 10 seconds every thinking level fits.', haiku='→ Stop it, but do not count on 10 seconds.'),
     'work': dict(opus='→ Let it finish, thinking up to high.', sonnet='→ Let it finish, thinking at low.', haiku='→ Let it finish, and do something else meanwhile.'),
     'both': dict(opus='→ Let it finish, thinking at low or medium.', sonnet='→ Let it finish, thinking at low.', haiku='→ Let it finish, and do something else meanwhile.')}
 
 
 def simple(name, kind, title, sub, need):
-    can = {'reply': 5, 'work': 10, 'both': 10}[kind]
+    can = {'reply': 4, 'work': 10, 'both': 10}[kind]
     X = lambda v: 14 + (36 * v if v <= 10 else 370 + 162 * (min(v, 60) - 10) / 50)
     X1 = lambda v: 14 if v == 1 else X(v)
     o, x = [tx(14, 28, title, 18, 700), tx(14, 53, sub, 15, 400, SOFT)], 14
