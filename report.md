@@ -14,7 +14,7 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 
 *To see:* Stopping brings the first word of a reply (2) sooner, but everything (3) is done later.
 
-**So stopping pays only if you need the reply now, or do not need the old work any more.** If you need both, the reply and the work, letting it finish is quicker. And this is the whole breakdown, every model at every level, drawn in the same way:
+**So stopping pays only if you need the reply now, or do not need the old work any more.** If you need both, the reply and the work, letting it finish is quicker, at least from halfway on; very early the two are close ([question 5](#5-how-long-until-i-get-what-i-want)). And this is the whole breakdown, every model at every level, drawn in the same way:
 
 ![Two lines of time for each model and thinking level, from the moment you cut in: stop it, and let it finish](gallery/scene-all.svg)
 
@@ -22,7 +22,7 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 
 - **Everything done** means that you have the reply and the old work is complete. It is calculated from two parts of the formula; the part for the work was not tested on new runs ([question 7](#7-can-i-trust-it)).
 - **The more a model thinks, the more both choices cost.**
-- The ranges of all these numbers stand in questions [5](#5-how-long-until-i-get-what-i-want) and [6](#6-is-its-work-lost).
+- The ranges of these numbers stand in [question 5](#5-how-long-until-i-get-what-i-want).
 
 **The note.** This is one of the three notes that we used, word for word. The dots stand for what the person says:
 
@@ -108,7 +108,8 @@ The repository holds 1,268 session logs, more than these runs: also the trial (9
 
 - **Lost:** after the interruption, the agent needs about as long as for a whole task. The work done before saved no time.
 - **Kept:** the later we cut in, the less time is left to the result.
-- **Finished later:** how many seconds later the result comes than without the interruption.
+- **Everything done:** you have the reply, and the old work is complete.
+- **Later by:** how many seconds later the old work is complete than without the interruption.
 - **Gave the task up:** it answered, ended its turn, and the old task stayed undone.
 
 Some pictures say "the thread" for this work. "Lost" is about time only. What the model still remembers, we cannot see.
@@ -184,23 +185,41 @@ In the 450 first runs, a fixed text always stood around the words. In the big ex
 
 ### Early or late?
 
-**Cut in early, and stopping costs little or nothing extra until everything is done. The later you cut in, the more letting it finish wins.**
+**Cut in early, and stopping costs little or nothing extra until everything is done. The later you cut in, the more letting it finish wins.** At 1/8, stopping costs 0 to 3 seconds more with Opus and Sonnet. The exception is Opus at max: about 8 seconds (3 to 12).
 
 ![For each model, the time until the first word of a reply and until everything is done, against the moment of the cut](gallery/early-late.svg)
 
-*To see:* On the right, the two lines start close together at 1/8 and move apart; the red line stays near one whole task.
+*To see:* On the right, the red line does not fall: after a stop it takes about one whole task or more, whenever you cut in.
 
-These are measured middle runs over all five thinking levels, not calculated. We looked at this after we had the data; it was not planned.
+The dots are measured middle runs over all five thinking levels, not calculated. We looked at this after we had the data; it was not planned.
 
-### I want only a reply
+**At 3/4, 14 runs are missing** (Haiku 7, Sonnet 4, Opus 3): their work was finished before we could cut in. So "3/4" means: still busy at 3/4 of the usual time.
 
-This is also the wish when the old work may go. In the first tests, all three models dropped the work when somebody said "leave that": Opus in 75 of 75 runs, Sonnet in 74 of 75, Haiku in 75 of 75.
+**Haiku looks better here than it is.** 12 of its 57 stopped runs gave the old work up, and one calculated wrongly. The times hold only the others.
 
-**Stop Opus or Sonnet, and the first word comes after about 3 to 7 seconds, at every level. Let them finish, and you wait for the rest of the thought.** Stopping Haiku does not reliably bring a quick answer.
+### Wish 1: only a reply
 
-The table holds for a cut at half of the task. All numbers are seconds, calculated by the formula. In brackets stands the range in which the true value probably lies (95 %). **Haiku's numbers are only rough hints.**
+**Stop it.** With Opus and Sonnet the first word of a reply then comes after about 3 to 7 seconds, at every level. Stopping Haiku does not reliably bring a quick reply.
 
-| Model | Level | Stop it: you wait | Let it finish: you wait |
+![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
+
+*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
+
+The first tests have a finer picture, with every run and each way in on its own: [the big picture](gallery/time-budget.svg), and [the list of its dots](gallery/time-budget-runs.md) with the recording of each.
+
+And this is every run of the big experiment:
+
+![Every run as a dot: seconds until the first word of a reply, for each model and level, stopped or not](gallery/reply-all.svg)
+
+*To see:* With Opus and Sonnet the dots of "stop it" lie close together on the left; "let it finish" depends on when somebody cut in.
+
+[Open this picture alone](gallery/reply-all.svg) and point at a dot: it shows the name of the run.
+
+**And if the old work may go?** Then this wish is the right one too. In the first tests nearly every run dropped the work after "leave that": Opus 75 of 75, Sonnet 74 of 75, Haiku 75 of 75. Those runs were all stopped; letting it finish was not tested with these words.
+
+**The seconds with their ranges,** for a cut at half of the task, calculated by the formula. In brackets stands the range in which the true value probably lies (95 %). **Haiku's numbers are only rough hints.**
+
+| Model | Level | Stop it: first word of a reply | Let it finish: first word of a reply |
 |---|---|---|---|
 | Opus | low | 2.8 (2.6 to 3.1) | 8.2 (7.2 to 9.1) |
 | Opus | medium | 3.1 (2.8 to 3.3) | 8.2 (7.2 to 9.2) |
@@ -218,7 +237,7 @@ The table holds for a cut at half of the task. All numbers are seconds, calculat
 | Haiku | xhigh | 11.1 (6.1 to 20.2) | 26.4 (20.3 to 32.4) |
 | Haiku | max | 19.2 (10.4 to 35.5) | 56.7 (44.0 to 69.5) |
 
-The same question at the lowest and at the highest thinking level, from the first tests:
+The same question at the lowest and at the highest thinking level, as recordings from the first tests:
 
 ![Moving recording: Opus at low is asked how far it is](gallery/story/thinks-low.svg)
 
@@ -227,6 +246,86 @@ The same question at the lowest and at the highest thinking level, from the firs
 ![Moving recording: Opus at max is asked how far it is](gallery/story/thinks-max.svg)
 
 *To see:* Opus at max, the same question. It thinks longer before its first word.
+
+### Wish 2: only the old work
+
+**Let it finish.** Your words then wait until its thought is done, and the work is complete little or no later than without you. Or say nothing: that is as quick.
+
+![Your seconds along the top, two bars for each model: the highest thinking level at which the old work is complete in time](gallery/work-fits.svg)
+
+*To see:* The colours begin further to the left when you let it finish. Haiku is not in it: too many of its runs never got there. Every one of them is in the next picture.
+
+And this is every run behind it:
+
+![Every run as a dot: seconds until the old work is complete, for each model and level, stopped or not](gallery/work-all.svg)
+
+*To see:* Under "stop it", early and late cuts (small and large dots) lie mixed; under "let it finish", the late cuts lie on the left.
+
+[Open this picture alone](gallery/work-all.svg) to see the name of each run. We looked at this wish after we had the data; it was not planned.
+
+**How much later the old work is complete than without the interruption,** in seconds, for a cut at half, calculated by the formula. This part of the formula was not tested on new runs. "May be zero" means that we cannot show any delay.
+
+| Model | Level | Stop it: later by | Stopped runs without a right result | Let it finish: later by |
+|---|---|---|---|---|
+| Opus | low | 8 (7 to 9) | 0 of 12 | may be zero |
+| Opus | medium | 8 (7 to 10) | 0 of 12 | may be zero |
+| Opus | high | 9 (8 to 10) | 0 of 11 | may be zero |
+| Opus | xhigh | 11 (9 to 12) | 0 of 11 | may be zero |
+| Opus | max | 25 (22 to 29) | 0 of 12 | may be zero |
+| Sonnet | low | 7 (5 to 9) | 0 of 12 | may be zero |
+| Sonnet | medium | 8 (6 to 10) | 0 of 11 | may be zero |
+| Sonnet | high | 12 (10 to 15) | 0 of 11 | may be zero |
+| Sonnet | xhigh * | 19 (16 to 22) | 0 of 12 | 9 (4 to 13) |
+| Sonnet | max * | 33 (27 to 40) | 0 of 12 | 10 (1 to 19) |
+| Haiku | low | may be zero | 4 of 12 | may be zero |
+| Haiku | medium | 13 (7 to 19) | 5 of 11 | may be zero |
+| Haiku | high | 11 (5 to 18) | 2 of 10 | may be zero |
+| Haiku | xhigh | 26 (19 to 34) | 2 of 12 | may be zero |
+| Haiku | max | 51 (37 to 65) | 0 of 12 | may be zero |
+
+\* Probably too high, by about 3 to 10 seconds. The reason stands in [question 7](#7-can-i-trust-it).
+
+"Without a right result" are 12 runs that gave the task up and one that calculated wrongly. The seconds beside them count only the other runs.
+
+### Wish 3: both, everything done
+
+**Let it finish, unless you cut in very early.** The reply comes later, but both together, the reply and the old work, are there sooner. At 1/8 the two choices are close.
+
+![Your seconds along the top, two bars for each model: the highest thinking level at which everything is done in time](gallery/both-fits.svg)
+
+*To see:* If you stop it, this picture is the same as for wish 2, because the old work comes last; if you let it finish, the reply comes last.
+
+And this is every run behind it:
+
+![Every run as a dot: seconds until everything is done, for each model and level, stopped or not](gallery/both-all.svg)
+
+*To see:* For each run the later of the two moments counts; a run without a reply or without a right result counts as "never".
+
+[Open this picture alone](gallery/both-all.svg) to see the name of each run. This wish, too, we looked at only after we had the data.
+
+**How many seconds longer stopping takes until everything is done,** with the 95 % range, calculated by a formula of the same kind. A minus means that stopping is quicker. Grey, with a question mark: the range includes zero, so we cannot tell the two apart.
+
+| Model | Level | Cut in at 1/8 | at 1/4 | at 1/2 | at 3/4 |
+|---|---|---|---|---|---|
+| Opus | low | 1.6 (0.2 to 3.0) | 3.0 (1.7 to 4.3) | 5.7 (4.4 to 7.0) | 8.4 (6.8 to 10) |
+| Opus | medium | 2.2 (0.6 to 3.7) | 3.7 (2.3 to 5.1) | 6.7 (5.3 to 8.1) | 9.7 (8.0 to 11) |
+| Opus | high | 1.8 (-0.0 to 3.5) ? | 3.5 (1.9 to 5.1) | 7.0 (5.4 to 8.6) | 10 (8.4 to 13) |
+| Opus | xhigh | 1.9 (-0.4 to 4.1) ? | 4.2 (2.1 to 6.2) | 8.8 (6.6 to 11) | 13 (11 to 16) |
+| Opus | max | 7.6 (2.8 to 12) | 13 (8.1 to 17) | 22 (18 to 27) | 32 (27 to 38) |
+| Sonnet | low | 1.8 (-0.6 to 4.3) ? | 3.1 (0.9 to 5.4) | 5.8 (3.3 to 8.2) | 8.4 (5.0 to 12) |
+| Sonnet | medium | 0.2 (-2.8 to 3.1) ? | 1.5 (-1.1 to 4.2) ? | 4.3 (1.6 to 7.0) | 7.1 (3.6 to 11) |
+| Sonnet | high | 2.6 (-1.0 to 6.2) ? | 4.3 (0.9 to 7.6) | 7.6 (4.1 to 11) | 11 (6.4 to 15) |
+| Sonnet | xhigh | -0.5 (-5.6 to 4.6) ? | 1.5 (-3.2 to 6.2) ? | 5.5 (0.8 to 10) | 9.5 (3.8 to 15) |
+| Sonnet | max | 1.6 (-8.1 to 11) ? | 5.9 (-3.0 to 15) ? | 15 (5.3 to 24) | 23 (12 to 35) |
+| Haiku | low | -8.2 (-14 to -2.8) | -5.7 (-11 to -0.7) | -0.7 (-6.0 to 4.5) ? | 4.3 (-2.4 to 11) ? |
+| Haiku | medium | 4.9 (-2.5 to 12) ? | 8.1 (1.1 to 15) | 14 (7.1 to 22) | 21 (12 to 30) |
+| Haiku | high | 0.6 (-7.7 to 8.8) ? | 4.7 (-2.8 to 12) ? | 13 (5.3 to 20) | 21 (11 to 31) |
+| Haiku | xhigh | 6.1 (-3.7 to 16) ? | 10 (1.1 to 19) | 18 (9.3 to 27) | 26 (16 to 36) |
+| Haiku | max | 8.0 (-10 to 26) ? | 17 (0.7 to 33) | 35 (18 to 51) | 53 (31 to 74) |
+
+- **Only for Haiku at low, cut in early, stopping is quicker.** But 4 of its 12 stopped runs brought no right result, and the seconds leave those out.
+- **This formula has not passed a real test.** We tried it on the 40 extra runs only after we had seen everything. For Haiku alone it would have failed.
+- The program is `kit/goals.py`, and all its numbers, for all three wishes and all six ways, are in [results/goals.json](results/goals.json).
 
 ### Which of the six ways?
 
@@ -237,12 +336,6 @@ The same question at the lowest and at the highest thinking level, from the firs
 Each field rests on about four runs of its own; the formula lets the others help. Differences under a third may be chance.
 
 Between the three ways that stop the agent, the difference is mostly delivery: how long the words need until they reach the model. Plugin: hard delivers quickest, because nobody types. Escape, then send is the slowest of the three. If you build a way of your own, delivery is the part that you can change.
-
-### How much thinking can I afford?
-
-![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
-
-*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
 
 ### What if it is not thinking?
 
@@ -315,34 +408,6 @@ The same without a formula. The numbers are the middle time from the cut to the 
 - **The amount of text says the same.** Seconds depend on how busy the service is. Tokens, the pieces of words that a model writes, do not. After the cut, the middle run wrote 0.99 of a whole task with Opus, 1.02 with Sonnet and 0.96 with Haiku.
 - **This answers the puzzle.** An agent that kept its thought and only needed some seconds to find its way back would still give a falling line.
 
-### How much later is the work finished?
-
-Again for a cut at half of the task, in seconds, calculated by the formula. This part of the formula was never tested on new combinations. "May be zero" means that we cannot show any delay.
-
-| Model | Level | Stop it: finished later by | Stopped runs without a right result | Let it finish: finished later by |
-|---|---|---|---|---|
-| Opus | low | 8 (7 to 9) | 0 of 12 | may be zero |
-| Opus | medium | 8 (7 to 10) | 0 of 12 | may be zero |
-| Opus | high | 9 (8 to 10) | 0 of 11 | may be zero |
-| Opus | xhigh | 11 (9 to 12) | 0 of 11 | may be zero |
-| Opus | max | 25 (22 to 29) | 0 of 12 | may be zero |
-| Sonnet | low | 7 (5 to 9) | 0 of 12 | may be zero |
-| Sonnet | medium | 8 (6 to 10) | 0 of 11 | may be zero |
-| Sonnet | high | 12 (10 to 15) | 0 of 11 | may be zero |
-| Sonnet | xhigh * | 19 (16 to 22) | 0 of 12 | 9 (4 to 13) |
-| Sonnet | max * | 33 (27 to 40) | 0 of 12 | 10 (1 to 19) |
-| Haiku | low | may be zero | 4 of 12 | may be zero |
-| Haiku | medium | 13 (7 to 19) | 5 of 11 | may be zero |
-| Haiku | high | 11 (5 to 18) | 2 of 10 | may be zero |
-| Haiku | xhigh | 26 (19 to 34) | 2 of 12 | may be zero |
-| Haiku | max | 51 (37 to 65) | 0 of 12 | may be zero |
-
-\* Probably too high, by about 3 to 10 seconds. The reason stands in [question 7](#7-can-i-trust-it).
-
-"Without a right result" are 12 runs that gave the task up and one that calculated wrongly. The seconds beside them count only the other runs.
-
-**What to do with it.** If you know that you will stop the agent, stop it early. If it is nearly done, let it finish.
-
 ## 7. Can I trust it?
 
 **The direction yes, the exact seconds only in part.** These are the weak points, the most important first.
@@ -376,7 +441,7 @@ We chose 20 combinations that had never run and saved a forecast of the wait for
 
 ### The usual time for Sonnet was too short
 
-"Finished later" compares with the usual time of a task. For Sonnet that time rests on only two undisturbed runs per task at each level, and at xhigh and max those were quick ones. In the middle, later runs that nobody stopped took 1.47 times as long at xhigh and 1.22 times at max. So Sonnet's "finished later" numbers at these two levels are probably too high. The estimates for how much go from 3 to 10 seconds. The verdict "mostly lost" stays the same if the later runs are added: slope 0.21, range -0.07 to 0.49.
+The delay of the old work ("later by" in [question 5](#5-how-long-until-i-get-what-i-want)) compares with the usual time of a task. For Sonnet that time rests on only two undisturbed runs per task at each level, and at xhigh and max those were quick ones. In the middle, later runs that nobody stopped took 1.47 times as long at xhigh and 1.22 times at max. So Sonnet's delays at these two levels are probably too high. The estimates for how much go from 3 to 10 seconds. The verdict "mostly lost" stays the same if the later runs are added: slope 0.21, range -0.07 to 0.49.
 
 Haiku's usual time is shaky too. Its verdict also stays the same when we calculate again with all runs that nobody stopped.
 
@@ -567,7 +632,7 @@ We did none of this, and nothing here says how it would turn out.
 One experiment instead of two, in this order: **a small trial, many undisturbed runs, a plan that a second reader has checked and that was tried on invented data, one mixed round, and a test of the forecasts for each model.** None of it was tried in this form. The reasons are our own mistakes:
 
 - **Cut in at different moments from the start.** The first 450 runs all cut in after about four seconds. So they could not show whether the work was lost. One mixed experiment after a small trial of the tools could have answered both questions.
-- **First measure well how long a task takes undisturbed.** Sonnet had only two runs per task at each level. At xhigh and max they were too quick, so its "finished later" numbers there are probably too high. More undisturbed runs first would show how far they lie apart, before anything is compared with them.
+- **First measure well how long a task takes undisturbed.** Sonnet had only two runs per task at each level. At xhigh and max they were too quick, so its delays there are probably too high. More undisturbed runs first would show how far they lie apart, before anything is compared with them.
 - **Test the counting program against the plan.** Before the big round, make one invented run for each rule of the plan and see whether the program treats it as the rule says. We had tried our comparison on invented numbers, but not rule by rule. So a forgotten rule stayed hidden until after the result, and the verdict for Opus hangs on it.
 - **One rule for each question, checked by a second reader.** Two sentences of our plan contradicted each other, and we noticed it only afterwards.
 - **Plan the note as a question of its own.** We saw its effect on Haiku on the way. A planned test would say beforehand what counts as giving up, and how many runs it needs.
