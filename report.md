@@ -201,11 +201,9 @@ The dots are measured middle runs over all five thinking levels, not calculated.
 
 **Stop it.** With Opus and Sonnet the first word of a reply then comes after about 3 to 7 seconds, at every level. Stopping Haiku does not reliably bring a quick reply.
 
-![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
+![You can wait 20 seconds for a reply: go straight down, the colour you meet is the highest thinking level that fits](gallery/reply-fits.svg)
 
-*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
-
-The first tests have a finer picture, with every run and each way in on its own: [the big picture](gallery/time-budget.svg), and [the list of its dots](gallery/time-budget-runs.md) with the recording of each.
+*To see:* With 20 seconds, a stopped Opus or Sonnet may think at max; if you let it finish, only up to xhigh or high.
 
 And this is every run of the big experiment:
 
@@ -253,7 +251,7 @@ The same question at the lowest and at the highest thinking level, as recordings
 
 ![Your seconds along the top, two bars for each model: the highest thinking level at which the old work is complete in time](gallery/work-fits.svg)
 
-*To see:* The colours begin further to the left when you let it finish. Haiku is not in it: too many of its runs never got there. Every one of them is in the next picture.
+*To see:* With 20 seconds, letting it finish leaves room for more thinking than stopping it. Haiku is not in it: too many of its runs never got there. Every one of them is in the next picture.
 
 And this is every run behind it:
 
@@ -328,6 +326,12 @@ And this is every run behind it:
 - The program is `kit/goals.py`, and all its numbers, for all three wishes and all six ways, are in [results/goals.json](results/goals.json).
 
 ### Which of the six ways?
+
+![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
+
+*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
+
+The first tests have a finer picture, with every run and each way in on its own: [the big picture](gallery/time-budget.svg), and [the list of its dots](gallery/time-budget-runs.md) with the recording of each.
 
 ![All six ways in at every model and level: how long you wait, and how much later the work is finished](gallery/six-ways.svg)
 

@@ -52,31 +52,32 @@ def in_time():
                 work = (v[0] + .84 * (v[2] - v[0]) / 2 - .5) * b['usual']
                 if b['finished'] < .8 * b['runs']:
                     work = NEVER                              # fewer than four of five runs brought a right result
-                need[m, name, l] = dict(work=work, both=max(work, b['in_time']))
+                need[m, name, l] = dict(work=work, both=max(work, b['in_time']), reply=b['in_time'])
     return need
 
 
 def simple(name, kind, title, sub, need):
     X = lambda v: 14 + 532 * math.log(v / 2) / math.log(100)
     X1 = lambda v: X(max(v, 2))
-    o, x = [tx(14, 28, title, 21, 700), tx(14, 53, sub, 15, 400, SOFT)], 14
+    o, x = [tx(14, 28, title, 19, 700), tx(14, 53, sub, 15, 400, SOFT)], 14
     for l in LEVELS:
         o += ['<rect x="%d" y="68" width="24" height="16" rx="3" fill="%s"/><path d="M%d 68v16" stroke="%s" stroke-width="3"/>' % (x, PALE[l], x + 2, LINE[l]), tx(x + 30, 82, l, 15, 700, LINE[l])]
         x += {'low': 74, 'medium': 104, 'high': 82, 'xhigh': 90, 'max': 80}[l]
-    o.append(tx(14, 108, 'Dark line: from here on, four of five runs are in time.', 14, 400, SOFT))
+    marks = []
     ticks, y = (2, 5, 10, 20, 50, 100, 200), 134
     o += [tx(X(v), y, '%d s' % v, 14, 700, '#16161a', 'start' if v == 2 else 'end' if v == 200 else 'middle') for v in ticks]
     y += 12
     for m in MODELS:
         o.append(tx(14, y + 20, m.capitalize(), 19, 700))
         if m == 'haiku':
-            o.append(tx(80, y + 20, 'not drawn: too many runs never got there.', 15, 600, RED))
+            o.append(tx(80, y + 20, 'not drawn: too many runs never got there.' if kind != 'reply' else 'not drawn: its times jump about too much.', 15, 600, RED))
             y += 42
             continue
         y += 26
         for block, _ in BLOCKS:
             n = {l: need[m, block, l][kind] for l in LEVELS}
             o += [tx(14, y + 15, block, 15, 600, SOFT)] + colours(n, X1, y + 21, 28, 200)
+            marks.append((y + 35, ([l for l in LEVELS if n[l] <= 20] or [None])[-1]))
             never = [l for l in LEVELS if n[l] == NEVER]
             if never:
                 o.append(tx(104, y + 15, 'never fits: %s (too few right results)' % ', '.join(never), 14, 600, RED))
@@ -87,9 +88,16 @@ def simple(name, kind, title, sub, need):
         y += 10
     o += ['<path d="M%.1f 140V%d" stroke="#16161a" stroke-opacity=".16"/>' % (X(v), y - 12) for v in ticks]
     can = lambda b: [l for l in LEVELS if need['opus', b, l][kind] <= 20]
-    o += [tx(14, y + 12, 'Example: you can wait 20 seconds, with Opus.', 15, 700), tx(14, y + 34, 'Stop it: %s. Let it finish: %s.' % tuple('up to ' + can(b)[-1] if can(b) else 'no level fits' for b, _ in BLOCKS), 15, 700),
-          tx(14, y + 58, 'Cut in at half of the task. Calculated by the formula, not counted;', 14, 400, SOFT), tx(14, y + 78, 'this part of it was not tested on new runs.', 14, 400, SOFT)]
-    save(name, 560, y + 94, title, o)
+    step = lambda x, yy, n: ['<circle cx="%.1f" cy="%.1f" r="12" fill="#16161a"/>' % (x, yy), tx(x, yy + 6, n, 16, 700, '#fff', 'middle')]
+    o += ['<path d="M%.1f 140V%d" stroke="#16161a" stroke-width="3"/>' % (X(20), marks[-1][0] + 14)] + step(X(20), 106, '1') + step(X(20), 158, '2')
+    for yy, l in marks:
+        o += ['<rect x="%.1f" y="%.1f" width="%d" height="24" rx="12" fill="#fff" stroke="%s" stroke-width="2"/>' % (X(20) + 9, yy - 12, 24 + 11 * len(l or 'none'), LINE[l] if l else RED), tx(X(20) + 20, yy + 6, l or 'none', 16, 700, LINE[l] if l else RED)]
+    o += step(X(20) - 1, marks[0][0], '3')
+    for k, (n, t) in enumerate((('1', 'You can wait 20 seconds: find them on top.'), ('2', 'Go straight down.'), ('3', 'The colour there: the highest level that fits.'))):
+        o += step(28, y + 8 + k * 30, n) + [tx(50, y + 14 + k * 30, t, 16, 600)]
+    y += 92
+    o += [tx(14, y + 12, 'It fits when four of five runs are in time. Cut in at half of the task.', 14, 400, SOFT), tx(14, y + 32, 'Calculated by the formula, not counted; this part not tested on new runs.' if kind != 'reply' else 'Calculated by the formula, not counted.', 14, 400, SOFT)]
+    save(name, 560, y + 48, title, o)
     print(name, {k: round(v[kind], 1) for k, v in need.items()})
 
 
@@ -100,15 +108,33 @@ def advanced(name, value, title, sub, nothing):
     for l in LEVELS:
         o += ['<circle cx="%d" cy="102" r="7" fill="%s"/>' % (x + 8, LINE[l]), tx(x + 22, 108, l, 17, 700, LINE[l])]
         x += 105
-    o.append(tx(x + 6, 108, 'Every dot is one run. Its size and height: how much of the task was done at the cut', 16))
-    x += 700
-    for s, n in ((.125, '1/8'), (.25, '1/4'), (.5, '1/2'), (.75, '3/4')):
-        o += ['<circle cx="%d" cy="%.1f" r="%.1f" fill="#55555e"/>' % (x, 102 + SHARE[s][1] * .5, SHARE[s][0]), tx(x + 12, 108, n, 16)]
-        x += 62
-    o += ['<path d="M28 126l8 8l-8 8l-8 -8z" fill="#fff" stroke="#16161a" stroke-width="2"/>', tx(44, 140, 'the middle run', 16), '<circle cx="190" cy="134" r="9" fill="none" stroke="#16161a" stroke-width="3"/>', tx(208, 140, '4 of 5 are in time', 16),
-          '<path d="M380 127v14M380 134h50M430 127v14" stroke="#55555e" stroke-width="2"/>', tx(440, 140, 'from the quickest to the slowest run', 16),
-          tx(740, 140, '+2', 16, 700), tx(768, 140, 'runs later than %d seconds' % LAST, 16), tx(1010, 140, 'Bar: the highest level that fits, by the rings below it', 16)]
-    y, seen, total = 176, 0, 0
+    o.append(tx(x + 6, 108, 'are the thinking levels.', 16))
+    g = sorted(((value(r), r) for r in runs if (r['model'], r['level']) == ('opus', 'medium') and r['way'] in dict(BLOCKS)['Let it finish']), key=lambda p: p[0])
+    g = [p for p in g if p[0] < NEVER]
+    lo, hi, c, my = g[0][0], g[-1][0], LINE['medium'], 262
+    Z = lambda v: 330 + 840 * math.log(v / lo) / math.log(hi / lo)
+    mid = (g[len(g) // 2 - 1][0] + g[len(g) // 2][0]) / 2 if len(g) % 2 == 0 else g[len(g) // 2][0]
+    ring = g[math.ceil(.8 * len(g)) - 1][0]
+    small, large = next(v for v, r in g[::-1] if r['share'] == .125 and v != hi), g[0][0]
+    o += ['<rect x="14" y="128" width="%d" height="262" rx="10" fill="#fff" stroke="#16161a" stroke-width="2"/>' % (W - 28), tx(32, 158, 'How to read one row', 21, 700), tx(290, 158, 'Example: Opus, medium, let it finish. %d real runs, each one is a dot.' % len(g), 17),
+          '<path d="M%.1f %dv36M%.1f %dH%.1fM%.1f %dv36" stroke="%s" stroke-width="3" fill="none"/>' % (Z(lo), my - 18, Z(lo), my, Z(hi), Z(hi), my - 18, c)]
+    for v, r in g:
+        rad, dy = SHARE[r['share']]
+        o.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity=".72" stroke="#fff"/>' % (Z(v), my + dy * 1.8, rad * 1.9, c))
+    o += ['<path d="M%.1f %dl13 13l-13 13l-13 -13z" fill="#fff" stroke="#16161a" stroke-width="3"/>' % (Z(mid), my - 13), '<circle cx="%.1f" cy="%d" r="18" fill="none" stroke="#16161a" stroke-width="4"/>' % (Z(ring), my)]
+    def note(xv, up, xt, lines, a='middle'):
+        yy = 192 if up else 346
+        o.append('<path d="M%.1f %dL%.1f %d" stroke="#77777f" stroke-width="1.5"/>' % (xt, yy + (26 if up else -20), xv, my + (-22 if up else 24)))
+        for k, t in enumerate(lines):
+            o.append(tx(xt, yy + k * 21, t, 17, 700 if k == 0 else 400, '#16161a', a))
+    note(Z(lo), True, 330, ('quickest run', '%.0f seconds' % lo))
+    note(Z(mid), True, Z(mid) - 60, ('middle run', 'half were quicker: %.0f s' % mid))
+    note(Z(hi), True, 1170, ('slowest run', '%.0f seconds' % hi))
+    note(Z(ring), False, Z(ring) - 10, ('plan with the ring', '4 of 5 runs were done by then: %.0f s' % ring))
+    note(Z(lo), False, 330, ('large dot', 'cut in late, little was left'))
+    note(Z(small), False, 1240, ('small dot', 'cut in early, much was left'))
+    o.append(tx(32, 420, 'The coloured bar above each block: the highest level that fits, by the rings below it. +2: two runs later than %d seconds.' % LAST, 16))
+    y, seen, total = 446, 0, 0
     for m in MODELS:
         o += ['<path d="M20 %dH%d" stroke="#16161a" stroke-width="3"/>' % (y, W - 20), tx(20, y + 34, {'opus': 'Opus 5.6', 'sonnet': 'Sonnet 5.6', 'haiku': 'Haiku 5.5'}[m], 24, 700)]
         if m == 'haiku':
@@ -164,8 +190,9 @@ def advanced(name, value, title, sub, nothing):
 reply = lambda r: r.get('first') or NEVER
 work = lambda r: r['number_after'] if r.get('number_after') and r.get('right') else NEVER
 need = in_time()
-simple('work-fits.svg', 'work', 'When is the old work complete?', 'Find your seconds, go down: the highest level that still fits.', need)
-simple('both-fits.svg', 'both', 'When is everything done?', 'Find your seconds, go down: the highest level that still fits.', need)
+simple('reply-fits.svg', 'reply', 'I want a reply. How much thinking can I afford?', 'Seconds from the cut until the first word of the reply.', need)
+simple('work-fits.svg', 'work', 'I want the old work. How much thinking can I afford?', 'Seconds from the cut until the old work is complete.', need)
+simple('both-fits.svg', 'both', 'I want both. How much thinking can I afford?', 'Seconds from the cut until everything is done.', need)
 advanced('reply-all.svg', reply, 'Only a reply: every run', 'Seconds from the cut until the first word of a reply. The words reached the agent in one of six ways.', 'no reply')
 advanced('work-all.svg', work, 'Only the old work: every run', 'Seconds from the cut until the old work is complete, with the right result.', 'no result')
 advanced('both-all.svg', lambda r: max(reply(r), work(r)), 'Everything done: every run', 'Seconds from the cut until both are there, the first word of a reply and the right result of the old work. The later of the two counts.', 'not both')
