@@ -6,8 +6,9 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 
 ## 1. What should I do?
 
-- **In a hurry? Stop it.** With the models Opus and Sonnet, the first word comes after about 3 to 7 seconds. But it starts its work again, so everything together is done later. (For Opus, that verdict hangs on how one single run is counted.)
-- **Do you want the work soon? Let it finish its thought.** The work is then finished little or no later. If you cut in halfway, you wait 8 to 24 seconds with Opus and 7 to 38 with Sonnet, more at the higher thinking levels.
+- **In a hurry? Stop it.** With the models Opus and Sonnet you hear a reply within 10 seconds, however much they think; Opus mostly needs less than 5. But it starts its work again: the old work is then almost never done within 10 seconds. (For Opus, that verdict hangs on how one single run is counted.)
+- **Do you want the work soon? Let it finish its thought.** The work is then finished little or no later. If you cut in halfway, the first word of a reply then takes 8 to 24 seconds with Opus and 7 to 38 with Sonnet, more at the higher thinking levels.
+- **When you cut in matters only if you let it finish.** The later you come, the sooner it is done, and the more thinking you can afford. If you stop it, the moment makes no clear difference ([the pictures](#5-how-long-until-i-get-what-i-want)).
 - **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27. **Opus and Sonnet do not need it for that:** neither gave its task up in any of its 58 stopped runs, with the note or without it. Their first word came a little sooner with it, so you can always use it.
 
 ![One interruption as lines of time. You stop it: your words arrive after 1 second, the first word of a reply comes after 3, everything is done after 15. You let it finish: the words arrive when its thought is done, the first word of a reply comes after 8 seconds, and then everything is done](gallery/scene.svg)
@@ -183,6 +184,44 @@ In the 450 first runs, a fixed text always stood around the words. In the big ex
 
 "Everything done" means both: the reply and the old work. **Changing the old work, such as "take 4 instead of 5", we did not test.** The seconds for the old work come from a part of the formula that was not tested on new runs.
 
+### Wish 1: only a reply
+
+**Stop it.** With Opus and Sonnet the first word of a reply then comes after about 3 to 7 seconds, at every level. Stopping Haiku does not reliably bring a quick reply.
+
+![You can wait 5 seconds for a reply: go straight down, the colour you meet is the highest thinking level that fits](gallery/reply-fits.svg)
+
+*To see:* With 5 seconds, a stopped Opus may think at max and a stopped Sonnet up to high. If you let it finish, nothing fits: the first reply takes about 9 seconds.
+
+**And if the old work may go?** Then this wish is the right one too. In the first tests nearly every run dropped the work after "leave that": Opus 75 of 75, Sonnet 74 of 75, Haiku 75 of 75. Those runs were all stopped; letting it finish was not tested with these words.
+
+The same question at the lowest and at the highest thinking level, as recordings from the first tests:
+
+![Moving recording: Opus at low is asked how far it is](gallery/story/thinks-low.svg)
+
+*To see:* Opus at low. Watch how soon the clock turns green.
+
+![Moving recording: Opus at max is asked how far it is](gallery/story/thinks-max.svg)
+
+*To see:* Opus at max, the same question. It thinks longer before its first word.
+
+### Wish 2: only the old work
+
+**Let it finish.** Your words then wait until its thought is done, and the work is complete little or no later than without you. Or say nothing: that is as quick.
+
+![Your seconds along the top, two bars for each model: the highest thinking level at which the old work is complete in time](gallery/work-fits.svg)
+
+*To see:* In 10 seconds you get the old work only if you let it finish: Opus up to high, Sonnet at low.
+
+### Wish 3: both, everything done
+
+**Let it finish, unless you cut in very early.** The reply comes later, but both together, the reply and the old work, are there sooner. At 1/8 the two choices are close.
+
+![Your seconds along the top, two bars for each model: the highest thinking level at which everything is done in time](gallery/both-fits.svg)
+
+*To see:* If you stop it, this picture is the same as for wish 2, because the old work comes last; if you let it finish, the reply comes last.
+
+**Do you want to see every run behind these pictures?** They stand at the end of this chapter, under [Dive in](#dive-in-every-run).
+
 ### Early or late?
 
 **Cut in early, and stopping costs little or nothing extra until everything is done. The later you cut in, the more letting it finish wins.** At 1/8, stopping costs 0 to 3 seconds more with Opus and Sonnet. The exception is Opus at max: about 8 seconds (3 to 12).
@@ -197,23 +236,66 @@ The dots are measured middle runs over all five thinking levels, not calculated.
 
 **Haiku looks better here than it is.** 12 of its 57 stopped runs gave the old work up, and one calculated wrongly. The times hold only the others.
 
-### Wish 1: only a reply
+### Which of the six ways?
 
-**Stop it.** With Opus and Sonnet the first word of a reply then comes after about 3 to 7 seconds, at every level. Stopping Haiku does not reliably bring a quick reply.
+![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
 
-![You can wait 20 seconds for a reply: go straight down, the colour you meet is the highest thinking level that fits](gallery/reply-fits.svg)
+*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
 
-*To see:* With 20 seconds, a stopped Opus or Sonnet may think at max; if you let it finish, only up to xhigh or high.
+![All six ways in at every model and level: how long you wait, and how much later the work is finished](gallery/six-ways.svg)
 
-And this is every run of the big experiment:
+*To see:* The large difference is between the three ways on the left, which stop the agent, and the three on the right, which let it finish.
+
+Each field rests on about four runs of its own; the formula lets the others help. Differences under a third may be chance.
+
+Between the three ways that stop the agent, the difference is mostly delivery: how long the words need until they reach the model. Plugin: hard delivers quickest, because nobody types. Escape, then send is the slowest of the three. If you build a way of your own, delivery is the part that you can change.
+
+### What if it is not thinking?
+
+This we tested only with Opus at medium, with five runs for each field, in the first tests. The bare question was "What is 7 times 8?", and the clock stopped at the written answer.
+
+![Six ways in against four moments: seconds until the answer, every run a dot](gallery/ways-in.svg)
+
+*To see:* When the agent has nothing to do, every way is quick; when it writes or runs a command, a gentle way can wait until that is over.
+
+- **Plain Steering** moved a running command into the background, so the answer came before the command had finished.
+- **Do not read the 14.5 and 14.9 seconds under "thinking" as the usual wait.** In these runs Opus did the whole old sum before it answered. In the big experiment it answered first in all 29 stopped runs with bare words. There the agent had already spoken once before it was cut in on. In the 14.9 seconds something else happened too: Escape had put the old task back into the input line, so the model got the task and the question together.
+
+### Dive in: every run
+
+Up to here the pictures were made for a quick look. From here on you can inspect everything: **the budget, the ways to cut in and the spread of the real runs in one picture.** There is one for each wish, and the big one from the first tests. Open a picture alone and point at a dot: it shows the name of the run.
+
+**How to read them.** Find your seconds at the top and go straight down: the colour is the highest thinking level that still fits. The dots on top are the real runs. Close together means that you can rely on the time; far apart means that it can surprise you.
+
+**[Wish 1: only a reply](gallery/reply-all.svg)**
 
 ![Every run as a dot: seconds until the first word of a reply, for each model and level, stopped or not](gallery/reply-all.svg)
 
-*To see:* With Opus and Sonnet the dots of "stop it" lie close together on the left; "let it finish" depends on when somebody cut in.
+*To see:* "Stop it": the coloured bars stand still; with Opus and Sonnet a reply comes within seconds, whenever you cut in. "Let it finish": the later you cut in, the further the colours move to the left, and the more thinking fits.
 
-[Open this picture alone](gallery/reply-all.svg) and point at a dot: it shows the name of the run.
+**[Wish 2: only the old work](gallery/work-all.svg)**
 
-**And if the old work may go?** Then this wish is the right one too. In the first tests nearly every run dropped the work after "leave that": Opus 75 of 75, Sonnet 74 of 75, Haiku 75 of 75. Those runs were all stopped; letting it finish was not tested with these words.
+![Every run as a dot: seconds until the old work is complete, for each model and level, stopped or not](gallery/work-all.svg)
+
+*To see:* "Stop it": the colours stand still behind the ten seconds, whenever you cut in. A stopped agent mostly starts over, so it does not matter how far it was. "Let it finish": the later you cut in, the further they move to the left.
+
+**[Wish 3: both](gallery/both-all.svg)**
+
+![Every run as a dot: seconds until everything is done, for each model and level, stopped or not](gallery/both-all.svg)
+
+*To see:* The same as for the old work: only with "let it finish" do the colours move into the ten seconds, and only if you cut in late.
+
+Wishes 2 and 3 we looked at only after we had the data.
+
+**[The first tests: a reply, each way in on its own](gallery/time-budget.svg)**
+
+![How much thinking can I afford: for each model and each way to stop the agent a coloured bar, with every run of the first tests on top](gallery/time-budget.svg)
+
+*To see:* The grey part on the left is the time that your words need to arrive. The quicker the way in, the more thinking fits into the same seconds. [The list of its dots](gallery/time-budget-runs.md) leads to the recording of each run.
+
+### The seconds in numbers
+
+#### A reply
 
 **The seconds with their ranges,** for a cut at half of the task, calculated by the formula. In brackets stands the range in which the true value probably lies (95 %). **Haiku's numbers are only rough hints.**
 
@@ -235,31 +317,7 @@ And this is every run of the big experiment:
 | Haiku | xhigh | 11.1 (6.1 to 20.2) | 26.4 (20.3 to 32.4) |
 | Haiku | max | 19.2 (10.4 to 35.5) | 56.7 (44.0 to 69.5) |
 
-The same question at the lowest and at the highest thinking level, as recordings from the first tests:
-
-![Moving recording: Opus at low is asked how far it is](gallery/story/thinks-low.svg)
-
-*To see:* Opus at low. Watch how soon the clock turns green.
-
-![Moving recording: Opus at max is asked how far it is](gallery/story/thinks-max.svg)
-
-*To see:* Opus at max, the same question. It thinks longer before its first word.
-
-### Wish 2: only the old work
-
-**Let it finish.** Your words then wait until its thought is done, and the work is complete little or no later than without you. Or say nothing: that is as quick.
-
-![Your seconds along the top, two bars for each model: the highest thinking level at which the old work is complete in time](gallery/work-fits.svg)
-
-*To see:* With 20 seconds, letting it finish leaves room for more thinking than stopping it. Haiku is not in it: too many of its runs never got there. Every one of them is in the next picture.
-
-And this is every run behind it:
-
-![Every run as a dot: seconds until the old work is complete, for each model and level, stopped or not](gallery/work-all.svg)
-
-*To see:* Under "stop it", early and late cuts (small and large dots) lie mixed; under "let it finish", the late cuts lie on the left.
-
-[Open this picture alone](gallery/work-all.svg) to see the name of each run. We looked at this wish after we had the data; it was not planned.
+#### The old work
 
 **How much later the old work is complete than without the interruption,** in seconds, for a cut at half, calculated by the formula. This part of the formula was not tested on new runs. "May be zero" means that we cannot show any delay.
 
@@ -285,21 +343,7 @@ And this is every run behind it:
 
 "Without a right result" are 12 runs that gave the task up and one that calculated wrongly. The seconds beside them count only the other runs.
 
-### Wish 3: both, everything done
-
-**Let it finish, unless you cut in very early.** The reply comes later, but both together, the reply and the old work, are there sooner. At 1/8 the two choices are close.
-
-![Your seconds along the top, two bars for each model: the highest thinking level at which everything is done in time](gallery/both-fits.svg)
-
-*To see:* If you stop it, this picture is the same as for wish 2, because the old work comes last; if you let it finish, the reply comes last.
-
-And this is every run behind it:
-
-![Every run as a dot: seconds until everything is done, for each model and level, stopped or not](gallery/both-all.svg)
-
-*To see:* For each run the later of the two moments counts; a run without a reply or without a right result counts as "never".
-
-[Open this picture alone](gallery/both-all.svg) to see the name of each run. This wish, too, we looked at only after we had the data.
+#### Both
 
 **How many seconds longer stopping takes until everything is done,** with the 95 % range, calculated by a formula of the same kind. A minus means that stopping is quicker. Grey, with a question mark: the range includes zero, so we cannot tell the two apart.
 
@@ -324,33 +368,6 @@ And this is every run behind it:
 - **Only for Haiku at low, cut in early, stopping is quicker.** But 4 of its 12 stopped runs brought no right result, and the seconds leave those out.
 - **This formula has not passed a real test.** We tried it on the 40 extra runs only after we had seen everything. For Haiku alone it would have failed.
 - The program is `kit/goals.py`, and all its numbers, for all three wishes and all six ways, are in [results/goals.json](results/goals.json).
-
-### Which of the six ways?
-
-![Your seconds along the top, one bar for each model and way in: the highest thinking level that still fits](gallery/budget-six.svg)
-
-*To see:* Find the seconds that you can wait at the top and go straight down; the colour is the highest thinking level that still fits.
-
-The first tests have a finer picture, with every run and each way in on its own: [the big picture](gallery/time-budget.svg), and [the list of its dots](gallery/time-budget-runs.md) with the recording of each.
-
-![All six ways in at every model and level: how long you wait, and how much later the work is finished](gallery/six-ways.svg)
-
-*To see:* The large difference is between the three ways on the left, which stop the agent, and the three on the right, which let it finish.
-
-Each field rests on about four runs of its own; the formula lets the others help. Differences under a third may be chance.
-
-Between the three ways that stop the agent, the difference is mostly delivery: how long the words need until they reach the model. Plugin: hard delivers quickest, because nobody types. Escape, then send is the slowest of the three. If you build a way of your own, delivery is the part that you can change.
-
-### What if it is not thinking?
-
-This we tested only with Opus at medium, with five runs for each field, in the first tests. The bare question was "What is 7 times 8?", and the clock stopped at the written answer.
-
-![Six ways in against four moments: seconds until the answer, every run a dot](gallery/ways-in.svg)
-
-*To see:* When the agent has nothing to do, every way is quick; when it writes or runs a command, a gentle way can wait until that is over.
-
-- **Plain Steering** moved a running command into the background, so the answer came before the command had finished.
-- **Do not read the 14.5 and 14.9 seconds under "thinking" as the usual wait.** In these runs Opus did the whole old sum before it answered. In the big experiment it answered first in all 29 stopped runs with bare words. There the agent had already spoken once before it was cut in on. In the 14.9 seconds something else happened too: Escape had put the old task back into the input line, so the model got the task and the question together.
 
 ## 6. Is its work lost?
 

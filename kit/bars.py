@@ -77,6 +77,27 @@ def fits(runs, model):
                 later_hard=Fit(done(hard), 'line', later), later_soft=Fit(done(soft), 'line', later))
 
 
+def four_of_five(parts, log=False):
+    """One new run has one task and one way in, not the middle of all: each has its own centre and spread. The point that 80 % of this mixture reach."""
+    lo, hi = -5., 9. if log else 400.
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if sum(.5 * (1 + math.erf((mid - c) / s / 2 ** .5)) for c, s in parts) < .8 * len(parts) else (lo, mid)
+    return math.exp(hi) if log else hi
+
+
+def in_time(f, kind, time, m, l, ways, share):
+    """After how many seconds have four of five new runs replied, and after how many is their old work complete? share: one moment of the cut, or several mixed."""
+    first, done = [], []
+    for w, share in [(w, q) for w in ways for q in (share if isinstance(share, tuple) else (share,))]:
+        for t in TASKS:
+            cases, u = [dict(level=l, way=w, task=t, moment=share, text=x, question=q) for x in (0, 1) for q in ('work', 'other')], time[m, l, t]
+            a, b = f[kind].at(cases, single=True), f['later_' + kind].at(cases, single=True)
+            first.append((math.log(a[0]), math.log(a[2] / a[0]) / 2) if kind == 'hard' else (a[0] * u, (a[2] - a[0]) / 2 * u))
+            done.append(((b[0] - share) * u, (b[2] - b[0]) / 2 * u))
+    return four_of_five(first, kind == 'hard'), four_of_five(done)
+
+
 def wider(v, extra):
     """The usual time itself comes from a few runs only: its error belongs into the range."""
     w = 2 * math.sqrt(((v[2] - v[0]) / 2) ** 2 + extra ** 2)
@@ -101,11 +122,8 @@ def bars(main_round, undisturbed, out, share=.5):
                 if kind == 'soft':
                     wait = wider(wait, share * unsure)
                 late = wider(late, unsure * (1 if kind == 'soft' else 1 - share))
-                one = f[kind].at(cases, single=True)                 # one new run: after how many seconds have four of five answered?
-                up = .84 * (one[2] - one[0]) / 2 if kind == 'soft' else .84 * math.log(one[2] / one[0]) / 2
-                in_time = (one[0] + up) * typical if kind == 'soft' else one[0] * math.exp(up)
                 g = [r for r in runs if (r['model'], r['level']) == (m, l) and r['way'] in ways]
-                result['%s %s %s' % (m, l, name)] = dict(wait=wait, in_time=in_time, later=late, usual=typical, runs=len(g), heard=sum('first' in r for r in g), finished=sum(bool(r.get('right')) for r in g))
+                result['%s %s %s' % (m, l, name)] = dict(wait=wait, in_time=in_time(f, kind, time, m, l, ways, share)[0], later=late, usual=typical, runs=len(g), heard=sum('first' in r for r in g), finished=sum(bool(r.get('right')) for r in g))
     json.dump(result, open(out, 'w'), indent=1)
     for k, v in result.items():
         print('%-20s wait %5.1f (%.1f to %.1f)   later %5.1f (%.1f to %.1f)   heard %d, finished %d of %d' % (k, *v['wait'], *v['later'], v['heard'], v['finished'], v['runs']))
