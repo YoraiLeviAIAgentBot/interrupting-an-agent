@@ -17,10 +17,10 @@ o+=tx(16,62,'Nobody cuts in',18,700)+bar(0,u,74,K,'works')+f'<path d="M{X(u):.0f
 o+=tx(16,150,'You stop it',18,700); y=192
 o+=bar(0,c,y,'#f0f0f3','lost','#77777f','#a9a9b3','stroke-dasharray="6 5"')+bar(c,c+w1,y,'#cfe0f8')+bar(c+w1,u+l1,y,K,'starts again')
 o+=cut(y)+dot(c+a1,y,'1',P)+dot(c+w1,y,'2',V)+dot(u+l1,y,'3',R)
-for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','after %.0f second'%a1),('2',V,'You hear the first word of an answer','after %.0f seconds'%w1),('3',R,'Everything is done','after %.0f seconds'%(c+l1)))): o+=line(y+66+i*28,n,f,t,b)
+for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','after %.0f second'%a1),('2',V,'First word of a reply','after %.0f seconds'%w1),('3',R,'Everything is done','after %.0f seconds'%(c+l1)))): o+=line(y+66+i*28,n,f,t,b)
 o+=tx(16,350,'You let it finish its thought',18,700); y=392
 o+=bar(0,u,y,K)+tx((X(0)+X(c))/2,y+25,'works',16,600,a='middle')+tx((X(c)+X(u))/2,y+25,'works on',16,600,a='middle')+bar(u,c+w2,y,'#cfe0f8')
 o+=cut(y)+dot(u,y,'1',P)+dot(c+w2,y,'2',V)+f'<circle cx="{X(c+w2)+26:.0f}" cy="{y-13}" r="12" fill="{G}"/>'+tx(X(c+w2)+26,y-7,'3',16,700,'#fff','middle')
-for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','when its thought is done'),('2',V,'You hear the first word of an answer','after %.0f seconds'%w2),('3',G,'Everything is done','after %.0f seconds'%max(c,w2)))): o+=line(y+66+i*28,n,f,t,b)
-o+=tx(16,554,'Do you need an answer now, or everything soon?',18,700)+tx(16,580,'Opus, thinking level medium. Seconds from the cut on.',15,400,'#55555f')
-open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 596" role="img" aria-label="Stop it: your words arrive after {a1:.0f} second, the first word of an answer comes after {w1:.0f}, everything is done after {c+l1:.0f}. Let it finish: your words arrive when its thought is done, the answer comes after {w2:.0f} seconds, and then everything is done."><rect width="560" height="596" fill="#fff"/>{o}</svg>'); print(a1,w1,c+l1,u-c,w2)
+for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','when its thought is done'),('2',V,'First word of a reply','after %.0f seconds'%w2),('3',G,'Everything is done','after %.0f seconds'%max(c,w2)))): o+=line(y+66+i*28,n,f,t,b)
+o+=tx(16,554,'Do you need a reply now, or everything soon?',18,700)+tx(16,580,'Opus, thinking level medium. Seconds from the cut on.',15,400,'#55555f')
+open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 596" role="img" aria-label="Stop it: your words arrive after {a1:.0f} second, the first word of a reply comes after {w1:.0f}, everything is done after {c+l1:.0f}. Let it finish: your words arrive when its thought is done, the first word of a reply comes after {w2:.0f} seconds, and then everything is done."><rect width="560" height="596" fill="#fff"/>{o}</svg>'); print(a1,w1,c+l1,u-c,w2)

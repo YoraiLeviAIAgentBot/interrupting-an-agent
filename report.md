@@ -10,19 +10,19 @@ An *agent* is an AI model that works on a task by itself. Here it is Claude Code
 - **Do you want the work soon? Let it finish its thought.** The work is then finished little or no later. If you cut in halfway, you wait 8 to 24 seconds with Opus and 7 to 38 with Sonnet, more at the higher thinking levels.
 - **Put a short note around your words:** who is speaking, "answer first", and "decide what happens to your old work". Without it, the small model Haiku gave its task up in 12 of 30 stopped runs. With it, in 0 of 27. **Opus and Sonnet do not need it for that:** neither gave its task up in any of its 58 stopped runs, with the note or without it. Their first word came a little sooner with it, so you can always use it.
 
-![One interruption as lines of time. You stop it: your words arrive after 1 second, the first word of an answer comes after 3, everything is done after 15. You let it finish: the words arrive when its thought is done, the answer comes after 8 seconds, and then everything is done](gallery/scene.svg)
+![One interruption as lines of time. You stop it: your words arrive after 1 second, the first word of a reply comes after 3, everything is done after 15. You let it finish: the words arrive when its thought is done, the first word of a reply comes after 8 seconds, and then everything is done](gallery/scene.svg)
 
-*To see:* Stopping brings the answer (2) sooner, but everything together (3) is done later.
+*To see:* Stopping brings the first word of a reply (2) sooner, but everything (3) is done later.
 
-**So stopping pays only if you need the answer now, or do not need the old work any more.** If you need both, the answer and the work, letting it finish is quicker. And this is the whole breakdown, every model at every level, drawn in the same way:
+**So stopping pays only if you need the reply now, or do not need the old work any more.** If you need both, the reply and the work, letting it finish is quicker. And this is the whole breakdown, every model at every level, drawn in the same way:
 
 ![Two lines of time for each model and thinking level, from the moment you cut in: stop it, and let it finish](gallery/scene-all.svg)
 
-*To see:* Compare the two numbers on the right in each pair: "stop" wins at the answer, "finish" at everything done; only Haiku at low is an exception.
+*To see:* Compare the two numbers on the right in each pair: "stop" wins at the first word, "finish" at everything done; for Haiku at low the two are equal.
 
-- **Everything done** means that you have the answer and the old work is finished. It is calculated from two parts of the formula; the part for the work was not tested on new runs ([question 7](#7-can-i-trust-it)).
+- **Everything done** means that you have the reply and the old work is complete. It is calculated from two parts of the formula; the part for the work was not tested on new runs ([question 7](#7-can-i-trust-it)).
 - **The more a model thinks, the more both choices cost.**
-- The ranges of all these numbers stand in questions [5](#5-how-long-do-i-wait) and [6](#6-is-its-work-lost).
+- The ranges of all these numbers stand in questions [5](#5-how-long-until-i-get-what-i-want) and [6](#6-is-its-work-lost).
 
 **The note.** This is one of the three notes that we used, word for word. The dots stand for what the person says:
 
@@ -38,7 +38,7 @@ The sentence with `sh say.sh` belongs to our setup, where the agent "speaks" wit
 - [2. How can I cut in?](#2-how-can-i-cut-in)
 - [3. How was it tested?](#3-how-was-it-tested)
 - [4. Does it get it right?](#4-does-it-get-it-right)
-- [5. How long do I wait?](#5-how-long-do-i-wait)
+- [5. How long until I get what I want?](#5-how-long-until-i-get-what-i-want)
 - [6. Is its work lost?](#6-is-its-work-lost)
 - [7. Can I trust it?](#7-can-i-trust-it)
 - [8. How do I repeat it?](#8-how-do-i-repeat-it)
@@ -172,7 +172,29 @@ In the 450 first runs, a fixed text always stood around the words. In the big ex
 
 **Why a note may be needed.** In single tries with Opus we read the saved conversation. A model that is stopped while it only thinks is not told so: the conversation then holds the old task and the new words, and nothing about an interruption ([at the back](#what-the-model-sees-after-an-interruption)).
 
-## 5. How long do I wait?
+## 5. How long until I get what I want?
+
+**It depends on what you want.** A message goes through three stations: your words arrive, you hear the first word of a reply, the old work is complete. Each wish counts to another station.
+
+![Four wishes with the time for stopping and for letting it finish. Only a reply: stop it. Only the old work, or both: let it finish](gallery/goals.svg)
+
+*To see:* Find your wish; the green bar is the quicker way.
+
+"Everything done" means both: the reply and the old work. **Changing the old work, such as "take 4 instead of 5", we did not test.** The seconds for the old work come from a part of the formula that was not tested on new runs.
+
+### Early or late?
+
+**Cut in early, and stopping costs little or nothing extra until everything is done. The later you cut in, the more letting it finish wins.**
+
+![For each model, the time until the first word of a reply and until everything is done, against the moment of the cut](gallery/early-late.svg)
+
+*To see:* On the right, the two lines start close together at 1/8 and move apart; the red line stays near one whole task.
+
+These are measured middle runs over all five thinking levels, not calculated. We looked at this after we had the data; it was not planned.
+
+### I want only a reply
+
+This is also the wish when the old work may go. In the first tests, all three models dropped the work when somebody said "leave that": Opus in 75 of 75 runs, Sonnet in 74 of 75, Haiku in 75 of 75.
 
 **Stop Opus or Sonnet, and the first word comes after about 3 to 7 seconds, at every level. Let them finish, and you wait for the rest of the thought.** Stopping Haiku does not reliably bring a quick answer.
 
