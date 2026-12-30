@@ -64,7 +64,7 @@ def simple(name, kind, title, sub, need):
     for m in MODELS:
         o.append(tx(14, y + 20, m.capitalize(), 19, 700))
         if m == 'haiku':
-            halo.append(tx(82, y + 20, 'only rough: its times jump about', 15, 600, RED).replace('<text ', '<text stroke="#fff" stroke-width="6" paint-order="stroke" '))
+            halo.append(tx(120, y + 20, 'only rough: its times jump about', 15, 600, RED).replace('<text ', '<text stroke="#fff" stroke-width="6" paint-order="stroke" '))
         y += 26
         for block, _ in BLOCKS:
             n = {l: need[m, block, l][kind] for l in LEVELS}
@@ -92,7 +92,7 @@ def simple(name, kind, title, sub, need):
     y += 92
     if kind == 'both':
         o.append(tx(14, y + 12, 'You cut in right at the start? Stop it: the reply comes quickly, and the', 14, 600))
-        o.append(tx(14, y + 32, 'work is done hardly later. Not with Opus at max, and not with Haiku.', 14, 600))
+        o.append(tx(14, y + 32, 'work is hardly later. Not with Opus at max, nor with Haiku.', 14, 600))
         y += 46
     o += [tx(14, y + 12, 'It fits when four of five runs are in time. Cut in at half of the task.', 14, 400, SOFT), tx(14, y + 32, 'Calculated by the formula, not counted; this part not tested on new runs.' if kind != 'reply' else 'Calculated by the formula, not counted.', 14, 400, SOFT)]
     save(name, 560, y + 48, title, o)

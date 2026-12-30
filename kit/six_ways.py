@@ -21,7 +21,7 @@ def main(source, out, made_up=None):
     o += [t(X(i), 130, n, 17, B) for i, (_, n) in enumerate(WAYS)]
     y = 146
     for m in ('opus', 'sonnet', 'haiku'):
-        o += ['<path d="M20 %dH1380" stroke="#16161a" stroke-width="2"/>' % y, t(20, y + 24, m.capitalize(), 20, B)] + ([t(100, y + 23, 'Rough: Haiku’s times jump about. Don’t plan with these seconds.', 16, B + ' fill="%s"' % RED)] if m == 'haiku' else [])
+        o += ['<path d="M20 %dH1380" stroke="#16161a" stroke-width="2"/>' % y, t(20, y + 24, m.capitalize(), 20, B)] + ([t(130, y + 23, 'Rough: its times jump about. Don’t plan with these seconds.', 16, B + ' fill="%s"' % RED)] if m == 'haiku' else [])
         y += 34
         for l in LEVELS:
             o += ['<rect x="20" y="%d" width="1360" height="40" fill="#f6f6f8"/>' % y, t(136, y + 26, l, 17, END + ' ' + B)]

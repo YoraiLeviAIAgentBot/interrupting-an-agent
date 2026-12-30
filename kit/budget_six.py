@@ -32,7 +32,7 @@ def main(source, out, made_up=None):
     for m in ('opus', 'sonnet', 'haiku'):
         o.append(t(20, y + 22, m.capitalize(), 20, B))
         if m == 'haiku':
-            o.append(t(100, y + 21, 'Rough: Haiku’s times jump about. Don’t plan with these seconds.', 16, B + ' fill="#c2410c"'))
+            o.append(t(130, y + 21, 'Rough: its times jump about. Don’t plan with these seconds.', 16, B + ' fill="#c2410c"'))
         y += 32
         for i, (w, name) in enumerate(WAYS):
             need = {l: told['%s %s %s' % (m, l, w)]['in_time'] for l in LEVELS}

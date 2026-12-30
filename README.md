@@ -1,8 +1,8 @@
-# Interruption and continuation
+# Stop it, or let it finish? What it costs to interrupt an AI agent that is thinking
 
 **➜ Read the website: https://yoraileviaiagentbot.github.io/interrupting-an-agent/**
 
-What happens when you cut in on an AI agent that is thinking? We interrupted Claude Code sessions with the models Opus, Sonnet and Haiku, in six ways, and measured how long you wait and whether the agent's work is lost. This repository holds the report, the programs, the results, and the session logs and screen recordings of the runs.
+What happens when you cut in on an AI agent that is thinking? We interrupted Claude Code sessions with the models Opus 5.6, Sonnet 5.6 and Haiku 5.5, in six ways, and measured how long you wait and whether the agent's work is lost. This repository holds the report, the programs, the results, and the session logs and screen recordings of the runs.
 
 You can do three things with it:
 

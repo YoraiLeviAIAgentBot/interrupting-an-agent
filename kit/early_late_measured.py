@@ -23,5 +23,5 @@ for m in('opus','sonnet','haiku'):
         for k,l in enumerate(L): o+=tx(X(k),y+24+PH+18,l,14,400,'#45454d','middle')
     y+=PH+62
 o+=f'<circle cx="20" cy="{y+2}" r="6" fill="{C["stop"]}"/>'+tx(32,y+7,'stop it',16,700,C['stop'])+f'<circle cx="110" cy="{y+2}" r="6" fill="{C["finish"]}"/>'+tx(122,y+7,'let it finish',16,700,C['finish'])+tx(232,y+7,'below: how much was done at the cut',14,400,'#45454d')
-o+=tx(14,y+32,'Thin lines: the middle half of the runs. All five thinking levels together.',14,400,'#45454d')+tx(14,y+52,'Left out: 23 runs without a spoken reply or a right result, 21 of them Haiku.',14,400,'#45454d'); HH=y+68
+o+=tx(14,y+32,'Thin lines: the middle half of the runs. All five thinking levels together.',14,400,'#45454d')+tx(14,y+52,'Left out: 23 runs without a reply or a right result, 21 with Haiku.',14,400,'#45454d'); HH=y+68
 open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {HH}" role="img" aria-label="Reply and everything done against how much of the task was done at the cut, for each model, stop and let finish"><rect width="560" height="{HH}" fill="#fff"/>{o}</svg>'); print(HH)

@@ -25,7 +25,7 @@ def chosen(design, out):
     o += [T(X(w, 0), 132, n, 16, B) for w, n in enumerate(WAYS)]
     for m in range(3):
         for l in range(5):
-            o.append(T(156, y + 12, ('%s  %s' % (MODELS[m], LEVELS[l])), 16, END + (' ' + B if l == 0 else '')))
+            o.append(T(156, y + 12, ('%s %s' % (MODELS[m], LEVELS[l])), 15, END + (' ' + B if l == 0 else '')))
             for w in range(6):
                 for k in range(16):
                     on = (m, l, w, k // 4, k % 4 // 2, k % 2) in done

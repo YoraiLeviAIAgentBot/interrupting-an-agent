@@ -15,6 +15,6 @@ for state,name,say in(('idle','It has nothing to do','Take any way: the answer c
             v=sorted(r['answer_after'] for r in R if (r['way'],r['state'])==(w,state)); m=statistics.median(v); assert len(v)==5
             o+=tx(180,q+15,n,14,400,a='end')+f'<rect x="{X(0):.1f}" y="{q}" width="{m*14.6:.1f}" height="20" rx="3" fill="{O}"/>'+''.join(f'<circle cx="{X(t):.1f}" cy="{q+10}" r="4" fill="{BLUE}" fill-opacity=".85" stroke="#fff" stroke-width=".8"/>' for t in v)+tx(X(v[-1])+10,q+15,f'{m:.0f} s',14.5,700); print(state,w,m,v); q+=27
     o+=f'<path d="M{X(0):.1f} {y+60} V{y+262}" stroke="#16161a" stroke-width="3"/>'; y+=282
-for i,t in enumerate(('The black line is your cut. 90 runs of Opus at medium, five for each way and','moment. Measured. Plain Steering moved the command into the background.')): o+=tx(16,y+12+i*20,t,13.5,400,'#45454d')
+for i,t in enumerate(('Black line: your cut. 90 runs of Opus at medium, five for each way and','moment. Measured. Plain Steering moved the command into the background.')): o+=tx(16,y+12+i*20,t,13.5,400,'#45454d')
 H=y+48
 open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="Seconds until the answer for six ways to cut in, when the agent has nothing to do, when it writes, and when it runs a command"><rect width="560" height="{H}" fill="#fff"/>{o}</svg>'); print(H)
