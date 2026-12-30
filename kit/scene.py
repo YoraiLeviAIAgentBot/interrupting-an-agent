@@ -1,26 +1,26 @@
-# The first picture of the report: one interruption on one line of time. Numbers from results/bars.json.
-import json,sys
+# The first picture of the report: one interruption on one line of time, with its three moments.
+# Answer and end: results/bars.json (calculated). Arrival after a stop: middle of all stopped runs in results/main-round.jsonl (measured).
+import json,sys,statistics
 B=json.load(open(sys.argv[1])); h,s=B['opus medium hard'],B['opus medium soft']; u=h['usual']; c=u/2
 w1,l1,w2=h['wait'][0],h['later'][0],s['wait'][0]
+rows=[json.loads(l) for l in open(sys.argv[3])]
+a1=statistics.median(r['arrived_after'] for r in rows if r.get('used') and str(r.get('model')).startswith('opus') and r.get('way') in('plugin','key','escape') and r.get('arrived_after') is not None)
 X0,W=16,528; X=lambda t:X0+t/24*W
 def tx(x,y,t,z=17,w=400,f='#16161a',a='start'): return f'<text x="{x:.0f}" y="{y}" style="font:{w} {z}px system-ui,sans-serif;fill:{f};text-anchor:{a}">{t}</text>'
-def bar(a,b,y,f,t='',tc='#16161a',st='none',d='',hh=38): return f'<rect x="{X(a):.0f}" y="{y}" width="{X(b)-X(a):.0f}" height="{hh}" rx="5" fill="{f}" stroke="{st}" stroke-width="2" {d}/>'+(tx((X(a)+X(b))/2,y+25,t,16,600,tc,'middle') if t else '')
-def flag(t,y,s,f,a='middle'): return f'<path d="M{X(t):.0f} {y-4} V{y+42}" stroke="{f}" stroke-width="4"/>'+tx(X(t),y-11,s,16,700,f,a)
-G,R,K,V='#0b6b3a','#c2410c','#d9d9e0','#1f5fbf'
+def bar(a,b,y,f,t='',tc='#16161a',st='none',d='',hh=38): return f'<rect x="{X(a):.0f}" y="{y}" width="{X(b)-X(a):.0f}" height="{hh}" rx="4" fill="{f}" stroke="{st}" stroke-width="2" {d}/>'+(tx((X(a)+X(b))/2,y+25,t,16,600,tc,'middle') if t else '')
+def dot(t,y,n,f): return f'<path d="M{X(t):.0f} {y} V{y+38}" stroke="{f}" stroke-width="4"/><circle cx="{X(t):.0f}" cy="{y-13}" r="12" fill="{f}"/>'+tx(X(t),y-7,n,16,700,'#fff','middle')
+def line(y,n,f,t,b): return f'<circle cx="28" cy="{y-6}" r="11" fill="{f}"/>'+tx(28,y-1,n,15,700,'#fff','middle')+tx(48,y,t,17)+tx(544,y,b,17,700,f,'end')
+G,R,K,V,P='#0b6b3a','#c2410c','#d9d9e0','#1f5fbf','#6b4a9e'
+def cut(y): return f'<path d="M{X(c):.0f} {y-30} V{y+38}" stroke="#16161a" stroke-width="3"/>'+tx(X(c)-8,y-14,'you cut in',16,700,a='end')
 o=tx(16,28,'You cut in halfway. What happens?',22,700)
-y=64; o+=tx(16,y,'Nobody cuts in',18,700)+bar(0,u,y+34,K,'works')+flag(u,y+34,f'finished',G)
-y=170; o+=tx(16,y,'1. You stop it',18,700)
-o+=bar(0,c,y+48,'#f0f0f3','lost','#77777f','#a9a9b3','stroke-dasharray="6 5"')+bar(c,c+w1,y+48,'#cfe0f8',f'{w1:.0f} s',V)+bar(c+w1,u+l1,y+48,K,'starts again')
-o+=flag(c,y+48,'you cut in',V)+flag(u+l1,y+48,'finished',G)
-o+=tx(X(c),y+112,f'You wait {w1:.0f} seconds for an answer.',17,600,V)+tx(X(c),y+136,f'The work is finished {l1:.0f} seconds later.',17,600,R)
-y=340; o+=tx(16,y,'2. You let it finish its thought',18,700)
-o+=bar(0,u,y+48,K)+tx((X(0)+X(c))/2,y+73,'works',16,600,a='middle')+tx((X(c)+X(u))/2,y+73,'works on',16,600,a='middle')+bar(c,c+w2,y+92,'#cfe0f8',f'{w2:.0f} s',V,hh=34)
-o+=flag(c,y+48,'you cut in',V)+flag(u,y+48,'finished',G)
-o+=tx(X(c),y+152,f'You wait {w2:.0f} seconds for an answer.',17,600,V)+tx(X(c),y+176,'The work is finished on time.',17,600,G)
-o+=tx(16,552,f'Is an answer now worth {l1:.0f} seconds of work?',18,700)
-o+=tx(16,580,'Example: Opus, thinking level medium, a task of %d seconds.'%round(u),15,400,'#55555f')
-open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 596" role="img" aria-label="Three lines of time. Nobody cuts in: finished after {u:.0f} seconds. Stop it: answer after {w1:.0f} seconds, work finished {l1:.0f} seconds later. Let it finish: answer after {w2:.0f} seconds, work on time."><rect width="560" height="596" fill="#fff"/>{o}</svg>')
-print(u,w1,l1,w2,s['later'])
-for m in('opus','sonnet','haiku'):
-    for k in('hard','soft'):
-        print(m,k,[(round(B[f'{m} {l} {k}']['wait'][0],1),round(B[f'{m} {l} {k}']['later'][0],1)) for l in('low','medium','high','xhigh','max')])
+o+=tx(16,62,'Nobody cuts in',18,700)+bar(0,u,74,K,'works')+f'<path d="M{X(u):.0f} 74 V112" stroke="{G}" stroke-width="4"/>'+tx(X(u)+8,99,'done',16,700,G)
+o+=tx(16,150,'You stop it',18,700); y=192
+o+=bar(0,c,y,'#f0f0f3','lost','#77777f','#a9a9b3','stroke-dasharray="6 5"')+bar(c,c+w1,y,'#cfe0f8')+bar(c+w1,u+l1,y,K,'starts again')
+o+=cut(y)+dot(c+a1,y,'1',P)+dot(c+w1,y,'2',V)+dot(u+l1,y,'3',R)
+for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','after %.0f second'%a1),('2',V,'You hear the first word of an answer','after %.0f seconds'%w1),('3',R,'Everything is done','after %.0f seconds'%(c+l1)))): o+=line(y+66+i*28,n,f,t,b)
+o+=tx(16,350,'You let it finish its thought',18,700); y=392
+o+=bar(0,u,y,K)+tx((X(0)+X(c))/2,y+25,'works',16,600,a='middle')+tx((X(c)+X(u))/2,y+25,'works on',16,600,a='middle')+bar(u,c+w2,y,'#cfe0f8')
+o+=cut(y)+dot(u,y,'1',P)+dot(c+w2,y,'2',V)+f'<circle cx="{X(c+w2)+26:.0f}" cy="{y-13}" r="12" fill="{G}"/>'+tx(X(c+w2)+26,y-7,'3',16,700,'#fff','middle')
+for i,(n,f,t,b) in enumerate((('1',P,'Your words arrive','when its thought is done'),('2',V,'You hear the first word of an answer','after %.0f seconds'%w2),('3',G,'Everything is done','after %.0f seconds'%max(c,w2)))): o+=line(y+66+i*28,n,f,t,b)
+o+=tx(16,554,'Do you need an answer now, or everything soon?',18,700)+tx(16,580,'Opus, thinking level medium. Seconds from the cut on.',15,400,'#55555f')
+open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 596" role="img" aria-label="Stop it: your words arrive after {a1:.0f} second, the first word of an answer comes after {w1:.0f}, everything is done after {c+l1:.0f}. Let it finish: your words arrive when its thought is done, the answer comes after {w2:.0f} seconds, and then everything is done."><rect width="560" height="596" fill="#fff"/>{o}</svg>'); print(a1,w1,c+l1,u-c,w2)
