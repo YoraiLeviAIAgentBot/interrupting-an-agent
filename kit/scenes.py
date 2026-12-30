@@ -1,5 +1,5 @@
-# Nine drawn scenes: somebody cuts in on an agent.    python3 scenes.py FOLDER       Drawings of ideas, no measurements.
-import sys
+# Ten drawn scenes: somebody cuts in on an agent, and how much haste each has.    python3 scenes.py FOLDER       Scenes and their haste: our judgement. The two bands: our runs with Opus and Sonnet.
+import math,sys
 INK='#2a2a35'; SK=('#f1c9a5','#8d5a3c','#d9a47a','#5c3a28')
 def tx(x,y,t,z=16,w=400,f='#16161a',a='start'): return f'<text x="{x:.1f}" y="{y:.1f}" style="font:{w} {z}px system-ui,sans-serif;fill:{f};text-anchor:{a}">{t}</text>'
 def R(x,y,w,h,f,r=0,m=''): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}" {m}/>'
@@ -18,7 +18,15 @@ def bot(x,y,s,col,think=False,ears=False,eyes=INK):       # an agent: a friendly
 def bubble(x,y,t,tipx,tipy,z=17):
     w=9.9*len(t)*z/17+34; c=min(max(tipx,x+24),x+w-24)
     return P(f'M{c-11:.0f} {y+30} L{tipx} {tipy} L{c+11:.0f} {y+30}z','#fff')+R(x,y,round(w),38,'#fff',14)+tx(x+w/2,y+25,t,z,700,INK,'middle')
-def strip(does): return R(0,262,560,58,'#fff')+R(16,276,250,28,'#d9d9e0',4)+tx(141,295,'agent: '+does,15,600,a='middle')+R(266,276,278,28,'#f6f6f8',4,'stroke="#8a8a96" stroke-width="1.5" stroke-dasharray="6 5"')+tx(405,295,'stop it, or let it finish?',15,700,'#c2410c','middle')+P('M263 268 h6 v44 h-6z','#16161a')
+KIND=dict(A=('#b3261e','#fbdcd8'),B=('#b4530a','#ffe3c7'),C=('#6b4a9e','#e9defa'),D=('#0b6b3a','#d3f0dc'))
+def T(s,x0,w): return x0+(math.log10(s)+1)/5.46*w                       # a tenth of a second to a night, each step ten times longer
+TICKS=((.1,'0.1 s'),(1,'1 s'),(10,'10 s'),(60,'1 min'),(3600,'1 h'),(28800,'a night'))
+def strip(hear,secs,within,late,so,kind):
+    dark,pale=KIND[kind]; x0,w=30,480; X=lambda s:T(s,x0,w); o=R(0,262,560,212,'#fff')
+    o+=tx(16,290,'Must hear you:',15,400,'#55555f')+tx(136,290,hear,15.5,700)+tx(16,314,'Has to act:' if kind=='A' else 'Has to reply:',15,400,'#55555f')+tx(136,314,within,15.5,700)
+    o+=R(x0,340,w,12,'#ececf0',6)+R(x0,340,round(X(secs)-x0,1),12,dark,6)+P(f'M{X(secs):.1f} 334 l9 12 l-9 12 l-9 -12z',dark,'stroke="#fff" stroke-width="2"')+R(round(X(1.5),1),356,round(X(10)-X(1.5),1),7,'#1f5fbf',3)
+    o+=''.join(tx(X(s),382,n,13,400,'#55555f','middle') for s,n in TICKS)+R(16,396,528,30,pale,8)+tx(28,416,'Too late: '+late,15.5,700,dark)+tx(16,452,'→ '+so,16,700)
+    return o
 def call():
     b=R(0,0,560,262,'#24395f')+C(470,40,120,'#2d4673')+C(60,240,110,'#2d4673')
     b+=''.join(L(f'M190 {150-h} v{2*h}','#8fb4f0',7) if 0 else L(f'M{196+i*16} {160-h} v{2*h}','#8fb4f0',7) for i,h in enumerate((8,20,34,16,28,10,22)))
@@ -72,5 +80,59 @@ def night():
     b+=R(0,210,560,52,'#0d1226')+bot(246,204,1.05,'#8fb4f0',True)
     b+=P('M160 176 q0 -26 18 -26 q18 0 18 26 l6 8 h-48z','#ffd45e')+C(178,190,6,'#ffd45e')+L('M150 150 q-8 10 -4 22 M206 150 q8 10 4 22','#ff5a4f',4)
     return b+bubble(148,12,'“Alarm!” Then twenty more.',184,142)
-D=dict(call=(call,'is thinking','A person with a headset and three agents on one voice line. Two of the agents are thinking'),programming=(code,'works out a change','A person at a laptop, an agent works on the program'),car=(car,'plans a new route','A car on a road before a sign for a petrol station'),phone=(phone,'checks a refund','A customer on the phone, an agent with a headset, and two parcels, A and B'),kitchen=(kitchen,'rewrites the recipe','A cook, a pan with onions, and an agent on a tablet'),game=(game,'thinks out a plan','A player’s figure and its companion before a monster'),team=(team,'is deep in a thought','Three agents at one table, one has found a mistake'),robot=(robot,'plans its next move','A robot takes a box from a shelf, and a person calls out'),night=(night,'looks for the cause','An agent at night between servers, and an alarm bell'))
-for name,(draw,does,alt) in D.items(): open(f'{sys.argv[1]}/scene-{name}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-label="{alt}"><defs><clipPath id="c"><rect width="560" height="320" rx="12"/></clipPath></defs><g clip-path="url(#c)">{draw()}{strip(does)}</g></svg>')
+def report():
+    b=R(0,0,560,262,'#1d2547')+C(486,52,24,'#f7e9b0')+C(476,45,22,'#1d2547')+''.join(C(x,y,2.2,'#fff') for x,y in((40,96),(300,40),(360,84),(430,110),(536,120),(260,96)))
+    b+=R(0,214,560,48,'#121833')+R(24,176,214,40,'#7a5b43',8)+R(30,150,60,34,'#fff',14)+R(76,158,158,42,'#6d9bd1',14)+C(70,152,21,SK[0])+P('M50 148 Q50 128 72 130 Q92 132 90 148 Q72 138 50 148z','#5b3a22')+L('M62 155 q5 4 9 0 M76 155 q5 4 9 0',INK,2.5)+tx(108,140,'z',20,700,'#8fb4f0')+tx(122,122,'z',26,700,'#8fb4f0')
+    b+=R(312,196,220,10,'#a9805c',4)+R(326,206,8,44,'#a9805c')+R(510,206,8,44,'#a9805c')+bot(376,196,.85,'#7fc8a9',True)+''.join(R(446-i*2,186-i*6,58,6,'#fff',2,'stroke="#a9a9b3"') for i in range(6))
+    return b+bubble(20,16,'“Look at last year’s numbers too.”',96,120)
+D=dict(robot=(robot,'one word, always: “stop”',.1,'the brake: in a split second','somebody gets hurt.','The brake works without a model.','A','A robot takes a box from a shelf, and a person calls out to it'),
+game=(game,'at once',.5,'the first step: in half a second','the hero is dead.','The game runs first. The model finds the words.','A','A player and a companion that thinks, in front of a monster'),
+call=(call,'every word, at once',2,'within about 2 seconds','you say it twice, and two answer.','Somebody else has to listen and answer.','B','A person with a headset and three agents on one voice line; two of the agents are thinking'),
+phone=(phone,'at once, corrections above all',4,'within about 4 seconds','the money goes to the wrong order.','Stop it for a correction.','B','A customer on the phone, an agent with a headset, and two parcels, A and B'),
+car=(car,'at once',5,'within about 5 seconds','the exit is gone.','Stop it, and let it think little.','B','A car on the road, and a sign for a petrol station'),
+kitchen=(kitchen,'at once',10,'within about 10 seconds','the onions burn.','A second agent answers, the first works on.','B','A cook, a pan with onions, and an agent on a tablet'),
+night=(night,'only certain alarms, at once',10,'“seen” within about 10 seconds','the one real fire is overlooked.','Decide which alarms may stop it.','C','An agent at night in front of servers, and an alarm bell'),
+programming=(code,'“wrong” at once, the rest later',60,'within about a minute','it builds on the wrong idea.','A correction stops it, a question waits.','C','A person at a laptop on which an agent works out a change'),
+team=(team,'only “not needed any more”',300,'within some minutes','a colleague builds on the mistake.','The message waits for the end of the thought.','C','Three agents at a table; one has found a mistake'),
+report=(report,'when a chapter is done',28800,'by tomorrow morning','the wish is missing in the morning.','Let it finish, and let it think as long as it likes.','D','A person asleep at night, and an agent that writes a long report'))
+for name,(draw,hear,secs,within,late,so,kind,alt) in D.items(): open(f'{sys.argv[1]}/scene-{name}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-label="{alt}. Must hear: {hear}. Reply: {within}. Too late: {late}"><defs><clipPath id="c"><rect width="560" height="470" rx="12"/></clipPath></defs><g clip-path="url(#c)">{draw()}{strip(hear,secs,within,late,so,kind)}</g></svg>')
+NAMES=dict(robot='A robot’s brake',game='In a game',call='In a call',phone='On the phone',car='In the car',kitchen='In the kitchen',night='On watch at night',programming='Programming',team='A team of agents',report='A report overnight')
+x0,w=170,350; X=lambda s:T(s,x0,w); o=tx(16,32,'How much time does your situation give?',21,700)+tx(16,57,'Bar: until then the agent has to react. Our judgement.',14.5)+R(16,71,30,12,'#c9dcf7')+tx(54,82,'measured: first word after a stop',14.5)+R(300,71,30,12,'#dfe3e8')+tx(338,82,'if you let it finish',14.5); y=96
+o+=R(round(X(1.5),1),y+22,round(X(10)-X(1.5),1),428,'#c9dcf7')+R(round(X(10),1),y+22,round(X(38)-X(10),1),428,'#dfe3e8')+''.join(tx(X(s),y+12,n,12.5,400,'#55555f','middle') for s,n in TICKS)
+last=''; q=y+30
+SAY=dict(A='No model is quick enough: decide without it',B='Somebody is waiting: a second agent answers, or stop it',C='Choose which words may stop it',D='Nobody is waiting: let it finish')
+for k in D:
+    kind=D[k][6]; dark,pale=KIND[kind]
+    if kind!=last: o+=R(6,q,548,24,pale,6)+tx(16,q+17,SAY[kind],14.5,700,dark); q+=32; last=kind
+    o+=tx(160,q+15,NAMES[k],14.5,600,a='end')+R(x0,q+3,round(max(X(D[k][2])-x0,4),1),14,dark,5); q+=27
+H=q+50; o+=tx(16,q+18,'Bands: Opus 5.6 and Sonnet 5.6. Blue: nearly all stopped runs.',13.5,400,'#45454d')+tx(16,q+37,'Grey: middle values, cut in at half. Each step is much longer.',13.5,400,'#45454d')
+print(q,H); open(f'{sys.argv[1]}/haste.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="Ten situations sorted by the time they give, from a split second for a robot to a night for a report, with the measured seconds of our models as bands"><rect width="560" height="{H}" fill="#fff"/>{o}</svg>')
+
+# Hearing and replying are two things: the same ten scenes on a map.
+CELL=dict(game=(0,0),call=(1,0),phone=(1,0),car=(1,0),robot=(0,1),night=(1,1),programming=(2,1),team=(2,1),kitchen=(1,0),report=(3,2))
+x0,y0,cw,ch=122,108,107,146; o=tx(16,32,'Hearing you is not answering you',21,700)+tx(16,57,'Across: how soon it has to answer. Down: how alert it has to be.',14.5)
+for c,(a,b) in enumerate((('split second',''),('seconds',''),('minutes',''),('hours',''))): o+=tx(x0+c*cw+cw/2,96,a,15,700,a='middle')
+for w,(a,b,f) in enumerate((('every word,','at once','#fde9e4'),('some words,','at once','#f0e8fb'),('later is','fine','#e4f5ea'))):
+    o+=tx(112,y0+w*ch+ch/2-2,a,14.5,700,a='end')+tx(112,y0+w*ch+ch/2+18,b,14.5,700,a='end')+''.join(R(x0+c*cw+3,y0+w*ch+3,cw-6,ch-6,f,10) for c in range(4))
+o+=R(x0+cw+3,y0+3,cw-6,ch-6,'none',10,'stroke="#b3261e" stroke-width="3.5"'); n={}
+SHORT=dict(robot='robot',game='game',call='call',phone='phone',car='car',kitchen='kitchen',night='night watch',programming='program',team='agent team',report='overnight')
+for k,(c,w) in CELL.items():
+    i=n.get((c,w),0); n[c,w]=i+1; o+=R(x0+c*cw+7,y0+w*ch+12+i*34,cw-14,28,KIND[D[k][6]][0],14)+tx(x0+c*cw+cw/2,y0+w*ch+31+i*34,SHORT[k],13,700,'#fff','middle')
+y=y0+3*ch+26
+o+=tx(16,y+14,'Red frame: the hardest corner. Every word counts, the answer',14.5,700,'#b3261e')+tx(16,y+34,'has to come in seconds, and a model that thinks is deaf.',14.5,700,'#b3261e')+tx(16,y+60,'Bottom left is empty: who hears you late cannot answer soon. Our judgement.',13.5,400,'#45454d'); H=y+76
+open(f'{sys.argv[1]}/alert.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="Ten situations on a map: how soon the agent has to answer, and how alert it has to be. The hardest corner is every word at once and an answer in seconds: a call, the phone, the car, the kitchen"><rect width="560" height="{H}" fill="#fff"/>{o}</svg>')
+
+# Who asks what: four people who build something with an agent.
+W=((0,0,'#dcebf5','Designer','#e98b2a',SK[1],'#1d1613',('How does somebody know','that they were heard?')),(1,0,'#fff1cf','Engineer','#4f7cac',SK[0],'#c9722b',('Which words may stop it,','and what is saved?')),(0,1,'#f7dfe6','Product person','#a45ca8',SK[2],'#33241c',('What costs more: a late','answer or a lost thought?')),(1,1,'#dff3e6','Researcher','#3f8f6b',SK[3],'#111',('Does it hold for other','models and real work?')))
+o=''
+for c,w,bg,who,shirt,skin,hair,lines in W:
+    x,y=c*284,w*254; o+=f'<svg x="{x}" y="{y}" width="276" height="246" viewBox="0 0 276 246">'+R(0,0,276,246,bg,12)+person(138,172,.92,shirt,skin,hair)+P('M124 84 L138 104 L152 84z','#fff')+R(14,16,248,70,'#fff',14)+tx(138,46,lines[0],15.5,700,INK,'middle')+tx(138,69,lines[1],15.5,700,INK,'middle')+R(0,216,276,30,'#24395f')+tx(138,237,who,16.5,700,'#fff','middle')+'</svg>'
+open(f'{sys.argv[1]}/roles.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-label="Designer: how does somebody know that they were heard? Engineer: which words may stop it, and what is saved? Product person: what costs more, a late answer or a lost thought? Researcher: does it hold for other models and real work?"><rect width="560" height="500" fill="#fff"/>{o}</svg>')
+
+# What we know and what is open.
+o=tx(16,32,'What we know, and what is open',21,700); y=50
+for head,(dark,pale),know,opened in (('Hearing',KIND['A'],('A stop arrives after','0.2 to 1.3 seconds.'),('Which words should stop it?','Who decides that?')),('Replying',KIND['B'],('Stopped: about 3 seconds.','Let it finish: about 8.'),('Does “I heard you” at once','make a longer wait easier?')),('Lost work',KIND['C'],('A thought that is stopped','is mostly lost.'),('Can short notes save it?','What do they cost?')),('Elsewhere',KIND['D'],('Three models, one tool,','tasks done in the head.'),('Real work, real voices,','long sessions?'))):
+    o+=R(6,y,548,112,pale,12)+R(6,y,548,28,dark,12)+R(6,y+16,548,12,dark)+tx(20,y+20,head,16,700,'#fff')+tx(20,y+50,'We know',13.5,400,'#55555f')+tx(292,y+50,'Open',13.5,400,'#55555f')
+    o+=''.join(tx(20,y+73+k*22,a,15.5,600) for k,a in enumerate(know))+R(284,y+56,260,48,'#fff',10,f'stroke="{dark}" stroke-width="2" stroke-dasharray="6 5"')+''.join(tx(294,y+75+k*21,a,14.5,700,dark) for k,a in enumerate(opened)); y+=122
+o+=tx(16,y+16,'Replying: first word, Opus 5.6 at medium, cut in at half.',13.5,400,'#45454d'); H=y+32
+open(f'{sys.argv[1]}/open.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="What we know and what is open: hearing, replying, lost work, elsewhere"><rect width="560" height="{H}" fill="#fff"/>{o}</svg>')

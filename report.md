@@ -34,7 +34,7 @@ The sentence with `sh say.sh` belongs to our setup, where the agent "speaks" wit
 
 **How far to trust this.** The seconds are calculated with a formula from many runs. We tested the formula on the wait only: it was good for Opus 5.6, good for Sonnet 5.6 when it is stopped, and not good for Haiku 5.5. Half of the 360 runs had the note, half had only the bare words. But its effect on Haiku 5.5 was not a planned test, and the note is no guarantee. All this is one tool on one machine. It does not rank the models, and it promises nothing about later versions. More in [question 7](#7-can-i-trust-it).
 
-**The nine questions:**
+**The ten questions:**
 
 - [1. What should I do?](#1-what-should-i-do)
 - [2. How can I cut in?](#2-how-can-i-cut-in)
@@ -44,7 +44,8 @@ The sentence with `sh say.sh` belongs to our setup, where the agent "speaks" wit
 - [6. Is its work lost?](#6-is-its-work-lost)
 - [7. Can I trust it?](#7-can-i-trust-it)
 - [8. How do I repeat it?](#8-how-do-i-repeat-it)
-- [9. What is worth trying next?](#9-what-is-worth-trying-next)
+- [9. Where can I use this?](#9-where-can-i-use-this)
+- [10. What do we not know yet?](#10-what-do-we-not-know-yet)
 - [At the back: details for readers who want to check](#at-the-back)
 
 ## 2. How can I cut in?
@@ -625,82 +626,75 @@ python3 clean.py ../out/recordings ../recordings
 
 It copies the files and replaces private values by a visible mark such as `[removed: email]`. Then look through the files once more yourself: the script finds only what it knows.
 
-## 9. What is worth trying next?
+## 9. Where can I use this?
 
-We did none of this, and nothing here says how it would turn out.
-
-### If we did it again
-
-One experiment instead of two, in this order: **a small trial, many undisturbed runs, a plan that a second reader has checked and that was tried on invented data, one mixed round, and a test of the forecasts for each model.** None of it was tried in this form. The reasons are our own mistakes:
-
-- **Cut in at different moments from the start.** The first 450 runs all cut in after about four seconds. So they could not show whether the work was lost. One mixed experiment after a small trial of the tools could have answered both questions.
-- **First measure well how long a task takes undisturbed.** Sonnet 5.6 had only two runs per task at each level. At xhigh and max they were too quick, so its delays there are probably too high. More undisturbed runs first would show how far they lie apart, before anything is compared with them.
-- **Test the counting program against the plan.** Before the big round, make one invented run for each rule of the plan and see whether the program treats it as the rule says. We had tried our comparison on invented numbers, but not rule by rule. So a forgotten rule stayed hidden until after the result, and the verdict for Opus 5.6 hangs on it.
-- **One rule for each question, checked by a second reader.** Two sentences of our plan contradicted each other, and we noticed it only afterwards.
-- **Plan the note as a question of its own.** We saw its effect on Haiku 5.5 on the way. A planned test would say beforehand what counts as giving up, and how many runs it needs.
-- **Fewer kinds of runs for Haiku 5.5, and more repeats.** The same task at xhigh took Haiku 5.5 about 38 seconds once and 79 the next time, and nobody had cut in. More repeats of fewer combinations would show how wide its times really spread.
+Find your situation, ask the questions, then decide.
 
 ### Where does this matter outside a terminal?
 
-**Wherever an AI works for longer than a moment and somebody can speak up meanwhile, it must be decided: stop it, or let it finish?** Often the builder of the program decides it, without numbers. Here are nine scenes to begin with. The first two are real, we work that way. The others are ideas. We tested none of them. The borders in them are examples, to be fixed before the first run.
+**It depends on two things: how alert the agent has to be, and how fast it has to reply.** *Alert* means: must it hear every word at once, only certain words, or may it hear you later? A robot has no second to lose. A driver has a few. A report overnight has until the morning. Our seconds say something only when you know which of these is yours.
+
+![Ten situations on a map: across, how soon the agent has to answer; down, how alert it has to be. The hardest corner is every word at once and an answer in seconds: a call, the phone, the car, the kitchen](gallery/alert.svg)
+
+*To see:* The robot and the watch at night both have to hear one certain word at once. But the robot must act in a split second, and the watch may take its time to find the cause.
+
+**Hearing and replying need different answers.** If the agent must hear you at once, something has to listen while it thinks: a second agent, or a program that knows which words may stop it. If it must reply fast, it has to think less, or somebody else replies. In our runs a stop reached a thinking agent after typically 0.2 to 1.3 seconds, but its first word took about 3 seconds (Opus 5.6 at medium). Without a stop, it hears you only when its thought is over. So ask two questions about your own situation: what must it hear, and by when? And how long may the reply take? The first decides what may stop it. The second decides which model, and how much it may think.
+
+![Ten situations sorted by the time they give: a robot's brake and a game need less than a second, a call, the phone, the car and the kitchen 2 to 10 seconds, a watch at night, programming and a team of agents seconds to minutes, a report overnight until morning. Blue band: the first word of a stopped model, 1.5 to 10 seconds](gallery/haste.svg)
+
+*To see:* Find your own situation. Left of the blue band no model is quick enough. Inside it, our numbers decide: stop it, and choose how much it may think. Right of it, let it finish.
+
+**Three scenes show how far apart situations can be:** a split second, a few seconds, a whole night. The call is real, we work that way; the other two are ideas. We tested none of them. How much time each one gives is our judgement, except where a source is linked. Where we count replies, they are the stopped runs of Opus 5.6 and Sonnet 5.6 in our big experiment; speech recognition and voice come on top.
+
+![A robot takes a box from a shelf, and a person calls out to it](gallery/scene-robot.svg)
+
+*To see:* No model is in time here: the blue line, the first word of a stopped model, begins far to the right of the diamond.
+
+**A robot's brake.** It plans its next move, and somebody calls: "Wait, not that one!" In our runs even a stopped Opus 5.6 at medium needed about 3 seconds to its first word. At walking speed that is about 4 metres. So a model must never be the brake, here and wherever a late answer can hurt somebody. The brake is a switch without a model, and the model only gets the new order. *Find out first:* measure the time from the call to the first right movement, and whether the new order gets through.
 
 ![A person with a headset and three agents on one voice line; two of the agents are thinking](gallery/scene-call.svg)
 
-*To see:* Two of the three are thinking. Who hears it, and who answers?
+*To see:* Two seconds. Only 7 of our 116 stopped replies of Opus 5.6 and Sonnet 5.6 were that quick. So somebody else has to listen and answer.
 
-**1. In a call with several agents.** A person talks with three agents on one voice line, and says "wait" while one of them is thinking. That is how this report was discussed. *Why it matters:* an agent that thinks does not hear, unless something stops it. The person repeats the sentence, or two agents answer at once, and nobody knows what has reached whom. *Find out first:* measure from the end of the person's sentence to the first sound of a reply, with speech recognition and voice included, with one, two and three agents. Count how often the person has to say it again. *Then decide:* who may be stopped, who does the long thinking and who stays free to answer. For example: the agent that talks does no long work, and a helper does it. We build such calls ourselves, and we use the results of this report for them.
+**In a call with several agents.** A person talks with three agents on one voice line, and says "wait" while one of them is thinking. This one is real: this report was discussed that way. An agent that thinks does not hear, unless something stops it. In talk between people most answers to a yes-or-no question [begin within a fifth of a second](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2705608/). *Find out first:* measure from the end of the person's sentence to the first sound of a reply, with speech recognition and voice included, with one, two and three agents. Count how often the person has to say it again. *Then decide:* who may be stopped, who does the long thinking, and who stays free to answer. We build such calls ourselves, and we use the results of this report for them.
 
 ![One person and three agents on one voice line. Today: the person says "wait" while two agents think and do not hear it, says it again, and then both answer at once. One idea to test: the agent that talks does no long work, so somebody always hears](gallery/our-call.svg)
 
 *To see:* Above, the first "wait" reaches nobody who would answer. Below, the one who talks is free, so once is enough. Whether that works, we have not tested.
 
-![A person at a laptop on which an agent works out a change](gallery/scene-programming.svg)
+![A person asleep at night, and an agent that writes a long report](gallery/scene-report.svg)
 
-*To see:* Does the remark change the task, or can it wait?
+*To see:* A whole night. Here the model may think as long as it likes.
 
-**2. Programming with an agent.** The agent works out a change to a program, and the person writes: "Use the other file." *Why it matters:* if the remark changes the task, every further second of the old thought is wasted. If it is only a question, stopping throws good work away. *Find out first:* send both kinds, a correction and a side question, at the same moments, and count time, tokens and whether the tests of the program still pass. *Then decide:* which kind stops the agent, and which one waits. This, too, is how we work every day.
+**A report overnight.** An agent writes a long report until the morning, and late in the evening you add a wish. Nobody waits, so stopping would only cost work. The one thing that counts is that the wish is in the report in the morning. *Find out first:* add a wish early, halfway and late, and count the reports that have it. *Then decide:* how late a wish may come, and where it is read: at the end of each chapter, for example.
 
-![A car on the road, and a sign for a petrol station](gallery/scene-car.svg)
+### Questions to start from
 
-*To see:* The next exit comes closer. Is the reply in time?
+We measured the seconds. What people need, when an agent should stop, and whether a second agent really helps, is still open. So here are questions to ask yourself, whatever you build. The scenes are examples of them, not a list to work off.
 
-**3. In the car.** The assistant works out a new route, and the driver asks for a petrol station. *Why it matters:* the next exit comes closer while the agent thinks. *Find out first:* ask early, halfway and late in the planning, once with stopping and once with letting it finish, in a simulator. *Then decide:* say how many seconds the driver has, for example 4, and take the highest thinking level at which nine of ten replies are in time. If none is, a second, small agent answers while the first one plans on.
+![Four people, each with a question. Designer: how does somebody know that they were heard? Engineer: which words may stop it, and what is saved? Product person: what costs more, a late answer or a lost thought? Researcher: does it hold for other models and real work?](gallery/roles.svg)
 
-![A customer on the phone, an agent with a headset, and two parcels, A and B](gallery/scene-phone.svg)
+*To see:* Four people look at the same interruption. Each one sees another question.
 
-*To see:* Does the correction reach the result?
+**If you design it:**
 
-**4. On the phone with a customer.** The agent checks a refund, and the caller says that they meant the other order. *Why it matters:* the worst case is a refund for the wrong order. *Find out first:* make the same correction early, halfway and late, and count the results that still use the old order. *Then decide:* one wrong order in the test is enough, and the agent must say the order number back before it acts. No wrong order in a few runs does not prove that it is safe.
+- **How does the person know that they were heard?** *To find out:* try it with and without a small sign, a "hm" or a light, and count how often they say it again. *For example:* in a call, silence sounds like a broken line.
+- **What do they want back: an answer, the old work, both, or neither?** *To find out:* ask right after the interruption, not a week later. *For example:* the player who shouts "Forget it, run!" wants neither.
+- **Does the person know what cutting in costs?** *To find out:* ask right away: "What do you think happened to the work?" Compare it with what did happen.
 
-![A cook, a pan with onions, and an agent on a tablet](gallery/scene-kitchen.svg)
+**If you build it:**
 
-*To see:* Can a second agent answer, so that nobody stops?
+- **While my agent thinks, who is listening?** *To find out:* say one word to it at ten random moments. Write down when anything in the program noticed it, and separately when it answered. Two numbers, never one. *For example:* the watch at night must hear at once, and may answer later.
+- **Which words may stop it, and who decides that:** the model, a small program, or the person? *To find out:* collect 50 real sentences that people said during the work. Let people sort them into "now" and "can wait", and count where the agent sorts differently.
+- **What is saved when it stops?** *To find out:* stop it on purpose, and look at what is left in the files and in the conversation. An unfinished thought is not there ([question 6](#6-is-its-work-lost)).
+- **Does my agent know how far it is?** *To find out:* ask it halfway, and compare the answer with the clock. A stopped Opus 5.6 nearly always said that it had only just started. The program around it knows better, and could tell it.
+- **Until when can it still hear a correction?** *To find out:* walk through the task and mark the step that cannot be taken back. *For example:* the moment when the refund is paid.
 
-**5. In the kitchen.** The assistant rewrites a recipe for six people, and the cook asks about the onions. *Why it matters:* the question is small and urgent, the work is long and is not. *Find out first:* compare three ways: stop it, let it finish, or let a second agent answer. *Then decide:* if the second agent is as quick and the recipe comes no later, use two agents.
+**If you decide about it:**
 
-![A player and a companion that thinks, in front of a monster](gallery/scene-game.svg)
-
-*To see:* Who moves first: the game or the model?
-
-**6. In a game.** A companion thinks out a plan, and the player shouts: "Forget it, run!" *Why it matters:* a companion that answers after five seconds feels broken. Nobody comes to harm, so this is a good place to begin. *Find out first:* measure the time to the first movement and to the first word. *Then decide:* our quickest stopped reply took about 1.5 seconds. If that is too slow, the game starts the running, and the model only finds the words.
-
-![Three agents at a table; one has found a mistake](gallery/scene-team.svg)
-
-*To see:* From how much thinking on must a message wait?
-
-**7. A team of agents.** One agent finds a mistake and wants to tell another, who is deep in a thought. *Why it matters:* every stop throws a thought away and costs up to a whole task in tokens. With many messages, an agent may never finish. *Find out first:* send one, two and three messages in a row, and count time and tokens until the work is complete. *Then decide:* from how many seconds of thinking on a message has to wait. Only "your work is not needed any more" always stops.
-
-![A robot takes a box from a shelf, and a person calls out to it](gallery/scene-robot.svg)
-
-*To see:* How far may it go before it answers?
-
-**8. A robot.** It plans its next move, and somebody calls: "Wait, not that one!" *Why it matters:* in our runs even a stopped Opus 5.6 at medium needed about 3 seconds to its first word. At walking speed that is about 4 metres. *Find out first:* measure the time from the call to the first right movement, and whether the new order gets through. *Then decide:* a model must never be the brake. The brake is a switch without a model, and the model only gets the new order. The same holds wherever a late answer can hurt somebody.
-
-![An agent at night in front of servers, and an alarm bell](gallery/scene-night.svg)
-
-*To see:* Which alarms may stop it?
-
-**9. On watch at night.** An agent looks for the cause of a fault in a computer system, and twenty more alarms come in. *Why it matters:* if every alarm stops it, it starts again twenty times. If none may, it misses the fire. *Find out first:* play the same alarms three times: each one stops it, all wait, or only the serious ones stop it. *Then decide:* which kinds of alarm may stop it, for example so that a serious one is answered within 10 seconds in nine of ten runs.
+- **Which mistake is worse: to stop for nothing, or to miss the word that mattered?** On watch at night it is worse to miss it. In a team of agents it is often worse to stop.
+- **From which second on is it too late for my user?** *To find out:* watch five people. Note when they repeat themselves, press again, or leave. That second is the border, not the average of the model.
+- **What does a late answer cost, and what does a lost thought cost?** *To find out:* put both into the same unit, money or minutes, for one real week.
 
 ### From the dots to a decision
 
@@ -718,6 +712,107 @@ One experiment instead of two, in this order: **a small trial, many undisturbed 
 
 **A price that your program already knows.** If you need the reply and the work, stopping cost about as many extra seconds as the agent had already been thinking. With Opus 5.6 at medium: 7 seconds of thinking, about 7 seconds extra. For Opus 5.6 our formula says so at every level and moment; single runs scatter by several seconds around it. For Sonnet 5.6 it was rather three quarters of that time. For Haiku 5.5 at low it is wrong, and at its other levels the times jump about too much to tell. It is the lost work of [question 6](#6-is-its-work-lost), said as a price, and we saw it only after we had the data. A program knows how long its agent has been thinking. So it could offer a button that knows: "Answer now, and it starts again" or "Wait, and you get both". Whether people choose better with it is a question worth testing.
 
+### Seven more scenes, to look up
+
+From the one with the most haste to the one with the least. What we said above holds here too: ideas, not tests, and the time is our judgement. Only programming is real, we work like that every day. The borders are examples, to be fixed before the first run. Haiku 5.5 is not in the counts: only 35 of its 57 stopped runs replied within 10 seconds.
+
+![A player and a companion that thinks, in front of a monster](gallery/scene-game.svg)
+
+*To see:* Half a second. The blue line begins too late here as well.
+
+**In a game.** A companion thinks out a plan, and the player shouts: "Forget it, run!" In online games a delay in the network [begins to hurt](https://ftp.cs.wpi.edu/pub/techreports/pdf/06-13.pdf) at a tenth of a second to one second, depending on the kind of game. Our quickest stopped reply took about 1.5 seconds. So the game starts the running, and the model only finds the words. Nobody comes to harm, so this is a good place to begin. *Find out first:* measure the time to the first movement and to the first word.
+
+![A customer on the phone, an agent with a headset, and two parcels, A and B](gallery/scene-phone.svg)
+
+*To see:* Four seconds: 84 of the 116 stopped replies were in time. From low to high thinking it was 62 of 69, at xhigh and max 22 of 47.
+
+**On the phone with a customer.** The agent checks a refund, and the caller says that they meant the other order. The haste is not only in the answer: the correction must be heard before the money goes out. In [one study](https://arxiv.org/abs/2507.22352) with talking agents, a wait of more than 4 seconds was less bearable, and small filler words helped. *Find out first:* make the same correction early, halfway and late, and count the results that still use the old order. *Then decide:* one wrong order in the test is enough, and the agent must say the order number back before it acts. No wrong order in a few runs does not prove that it is safe.
+
+![A car on the road, and a sign for a petrol station](gallery/scene-car.svg)
+
+*To see:* Five seconds: 102 of the 116 stopped replies were in time.
+
+**In the car.** The assistant works out a new route, and the driver asks for a petrol station. The next exit comes closer while the agent thinks. *Find out first:* ask early, halfway and late in the planning, once with stopping and once with letting it finish, in a simulator. *Then decide:* say how many seconds the driver has, for example 5, and take the highest thinking level at which nine of ten replies are in time. If none is, a second, small agent answers while the first one plans on.
+
+![A cook, a pan with onions, and an agent on a tablet](gallery/scene-kitchen.svg)
+
+*To see:* Ten seconds: 114 of the 116 stopped replies were in time.
+
+**In the kitchen.** The assistant rewrites a recipe for six people, and the cook asks about the onions. The question is small and urgent; the work is long and is not. *Find out first:* compare three ways: stop it, let it finish, or let a second agent answer. *Then decide:* if the second agent is as quick and the recipe comes no later, use two agents.
+
+![An agent at night in front of servers, and an alarm bell](gallery/scene-night.svg)
+
+*To see:* It must hear at once, but only some of the words.
+
+**On watch at night.** An agent looks for the cause of a fault in a computer system, and twenty more alarms come in. Here hearing and replying come apart: a serious alarm must be heard at once, but finding the cause may take minutes. If every alarm stops the agent, it starts again twenty times. If none may, it misses the fire. *Find out first:* play the same alarms three times: each one stops it, all wait, or only the serious ones stop it. *Then decide:* which kinds of alarm may stop it.
+
+![A person at a laptop on which an agent works out a change](gallery/scene-programming.svg)
+
+*To see:* A minute is enough for a reply. What counts is that the right words stop it.
+
+**Programming with an agent.** The agent works out a change to a program, and the person writes: "Use the other file." This one, too, is real: we work like that every day. If the remark changes the task, every further second of the old thought is wasted. If it is only a question, stopping throws good work away. *Find out first:* send both kinds, a correction and a side question, at the same moments, and count time, tokens and whether the tests of the program still pass. *Then decide:* which kind stops the agent, and which one waits.
+
+![Three agents at a table; one has found a mistake](gallery/scene-team.svg)
+
+*To see:* Minutes: letting it finish is nearly always in time.
+
+**A team of agents.** One agent finds a mistake and wants to tell another, who is deep in a thought. Every stop throws a thought away and costs up to a whole task in tokens. With many messages, an agent may never finish. *Find out first:* send one, two and three messages in a row, and count time and tokens until the work is complete. *Then decide:* from how many seconds of thinking on a message has to wait. Only "your work is not needed any more" always stops.
+
+## 10. What do we not know yet?
+
+We did none of the work below, and nothing here says how it would turn out. The open questions stand in the same order as the map of [question 9](#9-where-can-i-use-this): first hearing, then replying, then the lost work, and last whether all this holds elsewhere.
+
+![Four rows, each with what we know and what is open. Hearing: a stop arrives after 0.2 to 1.3 seconds; open: which words should stop it. Replying: about 3 seconds if stopped, 8 if it finishes; open: does a small sign make waiting easier. Lost work: a stopped thought is mostly lost; open: can notes save it. Elsewhere: three models, one tool; open: real work and real voices](gallery/open.svg)
+
+*To see:* On the left what our runs say, on the right what they leave open.
+
+**If we could do only three, we would take these first:**
+
+1. **Does the agent know when to stop?** If the wrong words stop it, being quick does not help. In our runs we always decided it for the agent.
+2. **Does a correction get through?** It may well be a common reason to cut in, and we never tested it.
+3. **Does a second agent really help?** We recommend it ourselves, without having tried it.
+
+**Whatever you test, think of two things:**
+
+- **What should be measured?** Three clocks instead of one: when it heard, when it replied, and when the right result was there. And the mistakes: stopped for nothing, or missed a real stop.
+- **Where are the people?** In our runs a program cut in, and nobody waited. How long a wait feels, only people can tell.
+
+### What must it hear?
+
+**Does the agent know when to stop?** *Why:* in our runs we always decided it for the agent. *How:* say sentences of both kinds, urgent and not, at the same moments, and count the stops for nothing and the missed ones. *What it could show:* whether the model, a small program or the person should decide.
+
+**A correction in the middle.** *Why:* it may well be a common reason to cut in, and we tested only questions and "leave that". *How:* change one number of the task at the same moments, once with stopping and once with letting it finish, and count the runs whose result uses the new number. *What it could show:* whether stopping saves time when the old thought is wrong anyway, and whether the correction gets through.
+
+**Until when does a correction still help?** *Why:* we cut into thoughts, not into actions. *How:* give a task with one step that cannot be taken back, and correct it before and after that step. *What it could show:* when an agent must ask first.
+
+### How long may the reply take?
+
+**Does a sign that you were heard make waiting easier?** *Why:* perhaps people need the "hm" within a second and the answer later. *How:* let people wait equally long with and without the sign; ask them, and count how often they repeat themselves. *What it could show:* whether a slower, better model is fine if something small answers at once.
+
+**What does a second agent cost?** *Why:* we recommend it above and never tried it. *How:* compare one agent that does everything with one that talks and has a helper; count seconds, tokens, and what gets lost between the two. *What it could show:* whether our own advice holds.
+
+**Can the time you have choose the thinking level?** *Why:* today the level is fixed before anybody knows how much haste there is. *How:* tell the agent "you have 5 seconds" or "you have until tomorrow", and measure whether it keeps to it. *What it could show:* whether one setting in seconds could replace five levels.
+
+**Does it help to show the price?** *Why:* the program knows how long the agent has been thinking, and the person does not. *How:* let people choose between "answer now" and "let it finish", with and without the price in seconds, and count the choices that they regret. *What it could show:* whether a button that knows is better than a program that chooses by itself.
+
+### Can the lost work be saved?
+
+**Working notes.** *Why:* an interruption costs the unfinished thought. *How:* let half of the agents write short notes while they work, and cut in at the same moments. *What it could show:* whether notes save time after the cut, and what they cost when nobody cuts in.
+
+**Other moments, and a second interruption.** *Why:* we measured cutting in while it writes or runs a command only with one model at one level. *How:* give these moments as many runs as the thinking had here, and cut in a second time in some of them. *What it could show:* where an interruption is cheap.
+
+### Does it hold elsewhere?
+
+**Real tasks instead of puzzles.** *Why:* our tasks were pure thinking with one right answer. *How:* the same interruptions while an agent writes, does research or changes code, with a check of the result that is fixed beforehand. *What it could show:* whether work that already stands in a file survives an interruption better than a thought.
+
+**Real conversations.** *Why:* a printed line stood in for the voice. *How:* use a real voice, and several agents who share one line. *What it could show:* whether the waits still hold when speaking and listening take time too.
+
+**Long sessions.** *Why:* all our sessions were very young. *How:* the same interruptions after an hour of work, with a long history behind them. *What it could show:* whether the first word takes longer, and whether the model still decides well about its old work.
+
+**Which sentence of the note helps?** *Why:* we tested only the whole note against bare words. *How:* leave out one of its sentences at a time, with many Haiku 5.5 runs, and try a question without the word "Wait". *What it could show:* the shortest note that keeps Haiku 5.5 at work.
+
+**More runs for the rough parts.** *Why:* the verdict on lost work leans on the latest moment. *How:* more stopped runs before 3/4, and more undisturbed ones, above all for Sonnet 5.6 at xhigh and max. *What it could show:* whether "mostly lost" stands without the latest moment, and without hanging on one run for Opus 5.6.
+
 ### What others found
 
 We looked for related work only after our own runs, with two searches; there is surely more.
@@ -729,23 +824,16 @@ We looked for related work only after our own runs, with two searches; there is 
 
 **What we add:** these four mainly ask whether the agent still does the right thing. We ask how long a person waits, for six ways to cut in and five thinking levels. For corrections, which we did not test, start with them.
 
-### New questions
+### If we did it again
 
-**A correction in the middle.** *Why:* it may well be a common reason to cut in, and we tested only questions and "leave that". *How:* change one number of the task at the same moments, once with stopping and once with letting it finish, and count the runs whose result uses the new number. *What it could show:* whether stopping saves time when the old thought is wrong anyway, and whether the correction gets through.
+One experiment instead of two, in this order: **a small trial, many undisturbed runs, a plan that a second reader has checked and that was tried on invented data, one mixed round, and a test of the forecasts for each model.** None of it was tried in this form. The reasons are our own mistakes:
 
-**Real tasks instead of puzzles.** *Why:* our tasks were pure thinking with one right answer. *How:* the same interruptions while an agent writes, does research or changes code, with a check of the result that is fixed beforehand. *What it could show:* whether work that already stands in a file survives an interruption better than a thought.
-
-**Working notes.** *Why:* an interruption costs the unfinished thought. *How:* let half of the agents write short notes while they work, and cut in at the same moments. *What it could show:* whether notes save time after the cut, and what they cost when nobody cuts in.
-
-**Which sentence of the note helps?** *Why:* we tested only the whole note against bare words. *How:* leave out one of its sentences at a time, with many Haiku 5.5 runs, and try a question without the word "Wait". *What it could show:* the shortest note that keeps Haiku 5.5 at work.
-
-**Long sessions.** *Why:* all our sessions were very young. *How:* the same interruptions after an hour of work, with a long history behind them. *What it could show:* whether the first word takes longer, and whether the model still decides well about its old work.
-
-**Other moments, and a second interruption.** *Why:* we measured cutting in while it writes or runs a command only with one model at one level. *How:* give these moments as many runs as the thinking had here, and cut in a second time in some of them. *What it could show:* where an interruption is cheap.
-
-**Real conversations.** *Why:* a printed line stood in for the voice. *How:* use a real voice, and several agents who share one line. *What it could show:* whether the waits still hold when speaking and listening take time too.
-
-**More runs for the rough parts.** *Why:* the verdict on lost work leans on the latest moment. *How:* more stopped runs before 3/4, and more undisturbed ones, above all for Sonnet 5.6 at xhigh and max. *What it could show:* whether "mostly lost" stands without the latest moment, and without hanging on one run for Opus 5.6.
+- **Cut in at different moments from the start.** The first 450 runs all cut in after about four seconds. So they could not show whether the work was lost. One mixed experiment after a small trial of the tools could have answered both questions.
+- **First measure well how long a task takes undisturbed.** Sonnet 5.6 had only two runs per task at each level. At xhigh and max they were too quick, so its delays there are probably too high. More undisturbed runs first would show how far they lie apart, before anything is compared with them.
+- **Test the counting program against the plan.** Before the big round, make one invented run for each rule of the plan and see whether the program treats it as the rule says. We had tried our comparison on invented numbers, but not rule by rule. So a forgotten rule stayed hidden until after the result, and the verdict for Opus 5.6 hangs on it.
+- **One rule for each question, checked by a second reader.** Two sentences of our plan contradicted each other, and we noticed it only afterwards.
+- **Plan the note as a question of its own.** We saw its effect on Haiku 5.5 on the way. A planned test would say beforehand what counts as giving up, and how many runs it needs.
+- **Fewer kinds of runs for Haiku 5.5, and more repeats.** The same task at xhigh took Haiku 5.5 about 38 seconds once and 79 the next time, and nobody had cut in. More repeats of fewer combinations would show how wide its times really spread.
 
 ## At the back
 
