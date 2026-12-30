@@ -205,11 +205,11 @@ The dots are measured middle runs over all five thinking levels, not calculated.
 
 *To see:* With 20 seconds, a stopped Opus or Sonnet may think at max; if you let it finish, only up to xhigh or high.
 
-And this is every run of the big experiment:
+**What makes one run quicker than another?** Here is every run of the big experiment, split by what differed:
 
 ![Every run as a dot: seconds until the first word of a reply, for each model and level, stopped or not](gallery/reply-all.svg)
 
-*To see:* With Opus and Sonnet the dots of "stop it" lie close together on the left; "let it finish" depends on when somebody cut in.
+*To see:* If you let it finish, the moment counts: the later you cut in, the sooner the reply (clear for Opus and Haiku, weaker for Sonnet). If you stop it, the moment has no clear effect; the note makes the reply a little quicker.
 
 [Open this picture alone](gallery/reply-all.svg) and point at a dot: it shows the name of the run.
 
@@ -253,11 +253,11 @@ The same question at the lowest and at the highest thinking level, as recordings
 
 *To see:* With 20 seconds, letting it finish leaves room for more thinking than stopping it. Haiku is not in it: too many of its runs never got there. Every one of them is in the next picture.
 
-And this is every run behind it:
+**What makes one run quicker than another?** Every run, split by what differed:
 
 ![Every run as a dot: seconds until the old work is complete, for each model and level, stopped or not](gallery/work-all.svg)
 
-*To see:* Under "stop it", early and late cuts (small and large dots) lie mixed; under "let it finish", the late cuts lie on the left.
+*To see:* "Stop it": the moment has no clear effect, the task counts. That fits question 6: a stopped agent mostly starts over, so it matters how long the whole task is, not how far it was. "Let it finish": the later you cut in, the sooner the work is done (weaker for Sonnet). And stopped Haiku runs without the note often never get there.
 
 [Open this picture alone](gallery/work-all.svg) to see the name of each run. We looked at this wish after we had the data; it was not planned.
 
@@ -293,11 +293,11 @@ And this is every run behind it:
 
 *To see:* If you stop it, this picture is the same as for wish 2, because the old work comes last; if you let it finish, the reply comes last.
 
-And this is every run behind it:
+**What makes one run quicker than another?** Every run, split by what differed:
 
 ![Every run as a dot: seconds until everything is done, for each model and level, stopped or not](gallery/both-all.svg)
 
-*To see:* For each run the later of the two moments counts; a run without a reply or without a right result counts as "never".
+*To see:* The same as for the old work. For each run the later of the two moments counts.
 
 [Open this picture alone](gallery/both-all.svg) to see the name of each run. This wish, too, we looked at only after we had the data.
 

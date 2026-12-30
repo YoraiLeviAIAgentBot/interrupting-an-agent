@@ -18,18 +18,18 @@ for m,top,note in(('opus',56,''),('sonnet',56,''),('haiku',96,'only rough; the l
         h,s=B[f'{m} {l} hard'],B[f'{m} {l} soft']; u=h['usual']/2
         end={'stop':u+h['later'][0],'finish':u+s['later'][0]}; every={'stop':max(h['wait'][0],end['stop']),'finish':max(s['wait'][0],end['finish'])}
         same=round(every['stop'])==round(every['finish'])
-        o+=rc(8,y-3,544,56,'#f6f6f8')+tx(14,y+29,l,16,700)
+        o+=rc(8,y-3,544,56,'#f6f6f8')+tx(14,y+29,l+('*' if m=='sonnet' and l in('xhigh','max') else ''),16,700)
         for k,(r,name) in enumerate(((h,'stop'),(s,'finish'))):
             yy=y+k*26; w,e=r['wait'][0],end[name]
             o+=tx(X0-6,yy+17,name,14,400,'#55555f','end')
             if k==0: o+=rc(X(0),yy+3,X(w)-X(0),18,BL)+rc(X(w),yy+3,X(e)-X(w),18,K)
             else: o+=rc(X(0),yy+1,X(e)-X(0),10,K)+rc(X(0),yy+12,X(w)-X(0),10,BL)
             o+=f'<path d="M{X(e):.1f} {yy} V{yy+24}" stroke="{G}" stroke-width="4"/>'
-            star='*' if m=='sonnet' and l in('xhigh','max') and e>w else ''; gone=h['runs']-h['finished'] if k==0 else 0
-            o+=tx(346,yy+17,f'{w:.0f} s',15,700,V)+tx(424,yy+17,f'{every[name]:.0f} s{star}',15,700,N if same else R if k==0 else G)+(tx(478,yy+17,f'✕ {gone}/{h["runs"]}',14,700,R) if gone else '')
+            gone=h['runs']-h['finished'] if k==0 else 0
+            o+=tx(346,yy+17,f'{w:.0f} s',15,700,V)+tx(424,yy+17,f'{every[name]:.0f} s',15,700,N if same else R if k==0 else G)+(tx(478,yy+17,f'✕ {gone}/{h["runs"]}',14,700,R) if gone else '')
         print(m,l,{k:round(v,1) for k,v in every.items()},'equal' if same else '')
         o+=f'<path d="M{X(u):.1f} {y-3} V{y+53}" stroke="#16161a" stroke-width="1.5" stroke-dasharray="4 3"/>'; y+=62
     y+=12
-for i,t in enumerate(('You always cut in at half of the task. All numbers are calculated.','Everything done: you have the reply, and the old work is complete.','Red: later. Green: sooner. Grey: equal.','* Probably 3 to 10 seconds too high.','✕ 4/12: 4 of 12 runs brought no right result and are not in the seconds.')): o+=tx(14,y+8+i*20,t,14,400,'#45454d')
+for i,t in enumerate(('You always cut in at half of the task. All numbers are calculated.','Everything done: you have the reply, and the old work is complete.','Red: later. Green: sooner. Grey: equal.','* The dashed line probably lies 3 to 10 seconds too early.','✕ 4/12: 4 of 12 runs brought no right result and are not in the seconds.')): o+=tx(14,y+8+i*20,t,14,400,'#45454d')
 H=y+102
 open(sys.argv[2],'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 {H}" role="img" aria-label="For each model and thinking level two lines of time from the moment you cut in: stop it, and let it finish. Blue is the wait for the first word of a reply, the green mark is when the old work is complete."><rect width="560" height="{H}" fill="#fff"/>{o}</svg>')
