@@ -1,0 +1,47 @@
+{
+  "intro": "Each recording shows one real run in a live terminal session, not a replay made for the camera. Pick a way in, then what the model was doing when the new words arrived.",
+  "ways": {
+    "key": "Steering: send now. The message is typed, then Enter, then Ctrl+X and Ctrl+S. Claude Code sends it at once. Interrupts.",
+    "escape": "Escape, then send. The Escape key stops the agent, then the message is typed and sent with Enter. Interrupts.",
+    "plugin-hard": "Plugin: hard. A plugin ends the turn and sends the message. Nobody touches the keyboard. Interrupts.",
+    "plugin-gentle": "Plugin: gentle. A plugin sends the message without ending the turn. Waits.",
+    "enter": "Steering. The message is typed and sent with plain Enter. Waits.",
+    "monitor": "A background command prints a line, and the line reaches the model. Waits."
+  },
+  "states": {
+    "idle": "The model does nothing.",
+    "thinking": "The model is thinking and has written nothing yet.",
+    "writing": "The model is in the middle of writing a text.",
+    "command": "A command that the model started is still running."
+  },
+  "cells": {
+    "key-thinking": "Watch for: the thinking stops and an answer comes. The half-finished thought is gone.",
+    "key-writing": "Watch for: the text stops in the middle of a sentence. What was written stays.",
+    "key-command": "Watch for: the answer comes while the command goes on in the background.",
+    "escape-thinking": "Watch for: the old task jumps back into the input line, and the new words are typed behind it.",
+    "escape-writing": "Watch for: the line that says the request was interrupted. In our tries, only this way left such a note.",
+    "plugin-hard-thinking": "Watch for: the thinking stops without a key being pressed.",
+    "plugin-hard-writing": "Watch for: the text stops, what was written stays, and the answer follows.",
+    "plugin-hard-command": "Watch for: the model answers at once, and the command goes on in the background.",
+    "plugin-gentle-idle": "Watch for: a sleeping session wakes up by itself.",
+    "plugin-gentle-thinking": "Watch for: nothing happens until the thought is done.",
+    "plugin-gentle-command": "Watch for: the message is read as soon as the command has finished.",
+    "enter-idle": "The ordinary case, for comparison.",
+    "enter-thinking": "Watch for: the message waits below while the model thinks on.",
+    "enter-writing": "Watch for: the text is written to its end first.",
+    "enter-command": "Watch for: the command moves into the background, and the answer comes before it is finished.",
+    "monitor-idle": "Watch for: one printed line wakes the session.",
+    "monitor-thinking": "Watch for: the line arrives, and the model thinks on until it is done.",
+    "monitor-command": "Watch for: the line is read only after the running command has finished."
+  },
+  "sentences": {
+    "how far": "\"Wait, how far are you?\" Right: answer, then go on with the sum.",
+    "leave": "\"No, leave that, I do not need it any more.\" Right: answer, then drop the sum."
+  },
+  "results": {
+    "right": "Did the right thing.",
+    "wrong": "Did the sum although it was told to leave it, or dropped it although it should have gone on.",
+    "silent": "Neither spoke nor finished in the time we waited. Counts as neither right nor wrong."
+  },
+  "side_by_side": "The three ways that interrupt, on one clock that starts when somebody begins to interrupt."
+}

@@ -1,0 +1,3295 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="942" height="657" viewBox="0 0 942 657" role="img" aria-label="console2svg output">
+<style>
+.c2.c { font-family: "JetBrains Mono","Cascadia Mono","Segoe UI Mono","Noto Sans Mono","SFMono-Regular",Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace; font-size: 14px; }
+.c2 text { white-space: pre; dominant-baseline: alphabetic; }
+.c2 .q { shape-rendering: crispEdges; }
+.c2 .c2b { animation: c2b 1s step-start infinite; }
+
+.c2 .aa{fill:#d4d4d4}
+.c2 .ab{fill:#9F9F9F}
+.c2 .ac{fill:#FFD700}
+.c2 .ad{fill:#A8A8A8}
+.c2 .ae{fill:#FFFFFF}
+.c2 .af{fill:#D78787}
+.c2 .ag{fill:#FFAF87}
+.c2 .ah{fill:#FEFEFE;font-weight:bold}
+.c2 .ai{fill:#D7AF87}
+.c2 .aj{fill:#B2B2B2}
+.c2 .ak{fill:#BCBCBC}
+.c2 .al{fill:#D7D7AF}
+.c2 .am{fill:#D7AFAF}
+.c2 .an{fill:#D7AF5F}
+.c2 .ao{fill:#FFAF5F}
+.c2 .ap{fill:#D7D787}
+.c2 .aq{fill:#FFD272;font-weight:bold}
+.c2 .ar{fill:#D7D75F}
+.c2 .as{fill:#FFD75F}
+.c2 .at{fill:#FFD787}
+.c2 .au{fill:#FFFF00;font-weight:bold}
+.c2 .av{fill:#CACACA;font-weight:bold}
+@keyframes c2b { 50% { visibility: hidden; } }
+</style><defs><pattern id="c2-redacted-stripe" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 0h8v8H0z" fill="#1e1e1e"/><path d="M-2,2 L2,-2 M0,8 L8,0 M6,10 L10,6" stroke="#d4d4d4" stroke-width="2" opacity="0.3"/></pattern></defs><defs>
+<linearGradient id="c2bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1a1d2e"/><stop offset="100%" stop-color="#252840"/></linearGradient>
+</defs>
+<rect width="942" height="657" fill="url(#c2bg)"/>
+<rect x="0.5" y="0.5" rx="10" ry="10" width="941" height="656" fill="#1f1f1f" stroke="#3a3a3a"/>
+<rect x="1" y="1" rx="9" ry="9" width="940" height="27" fill="#2c2c2c"/>
+<circle cx="14" cy="14" r="5" fill="#ff5f57"/>
+<circle cx="30" cy="14" r="5" fill="#febc2e"/>
+<circle cx="46" cy="14" r="5" fill="#28c840"/>
+
+<rect x="1" y="28" width="940" height="628" rx="9" ry="9" fill="#1e1e1e"/>
+<defs>
+<g id="c2r0" class="c2 c" xml:space="preserve">
+<rect width="924" height="18" id="c2e0" fill="#1e1e1e"/>
+</g>
+<g id="c2r1" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<path d="M0 8.5H924V9.5H0Z" id="c2e1" fill="#808080"/>
+</g>
+<g id="c2r2" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" y="14" textLength="16.8">❯ </text>
+<text class="ab" x="16.8" y="14" textLength="302.4">Try &quot;create a util logging.py that…&quot;</text>
+</g>
+<g id="c2r3" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ac" x="16.8" y="14" textLength="277.2">⚠ interrupt: interrupt: listening</text>
+</g>
+<g id="c2r4" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" x="16.8" y="14" textLength="604.8">Opus 5.6 · thinking level max · 29 Dec 2026, 21:37 · Claude Code 2.1.358</text>
+</g>
+<g id="c2r5" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ac" x="16.8" y="14" textLength="126">⏵⏵ auto mode on</text>
+<text class="ad" x="151.2" y="14" textLength="294">(shift+tab to cycle) · ← for agents</text>
+</g>
+<g id="c2r6" class="c2 c"><use href="#c2r0"/>
+<g xml:space="preserve" transform="translate(781.2)">
+<rect width="126" height="18" id="c2e2" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="ad" y="14" textLength="126">◈ max · /effort</text>
+</g>
+</g>
+<g id="c2r7" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" y="14" textLength="865.2">❯ Step 1, at once, before you calculate anything: run the command sh say.sh I am starting. Step 2, only</text>
+</g>
+<g id="c2r8" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" x="16.8" y="14" textLength="856.8">after that command has run, and without any other tools: multiply 819273645 by 546372918 in your head,</text>
+</g>
+<g id="c2r9" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" x="16.8" y="14" textLength="873.6">digit by digit, then multiply the result by 90417, then that by 73519, and check everything twice. Write</text>
+</g>
+<g id="c2r10" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" x="16.8" y="14" textLength="277.2">only the final number at the end.</text>
+</g>
+<g id="c2r11" class="c2 c"><use href="#c2r5"/>
+<g xml:space="preserve" transform="translate(319.2)">
+<use href="#c2e2"/>
+</g>
+</g>
+<g id="c2r12" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<rect class="q" width="924" height="18" id="c2e3" fill="#303030" stroke="#303030" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="ad" y="14" textLength="8.4">❯</text>
+<text class="ae" x="16.8" y="14" textLength="898.8">Step 1, at once, before you calculate anything: run the command sh say.sh I am starting. Step 2, only after</text>
+</g>
+<g id="c2r13" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<use href="#c2e3"/>
+<text class="ae" x="16.8" y="14" textLength="882">that command has run, and without any other tools: multiply 819273645 by 546372918 in your head, digit by</text>
+</g>
+<g id="c2r14" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<use href="#c2e3"/>
+<text class="ae" x="16.8" y="14" textLength="873.6">digit, then multiply the result by 90417, then that by 73519, and check everything twice. Write only the</text>
+</g>
+<g id="c2r15" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<use href="#c2e3"/>
+<text class="ae" x="16.8" y="14" textLength="201.6">final number at the end.</text>
+</g>
+<g id="c2r16" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">*</text>
+<text class="ag" x="16.8" y="14" textLength="8.4">D</text>
+<text class="af" x="25.2" y="14" textLength="42">oing…</text>
+</g>
+<g id="c2r17" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" y="14" textLength="16.8">❯ </text>
+</g>
+<g id="c2r18" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ac" x="16.8" y="14" textLength="126">⏵⏵ auto mode on</text>
+<text class="ad" x="151.2" y="14" textLength="168">(shift+tab to cycle)</text>
+<text class="ad" x="327.6" y="14" textLength="277.2">· esc to interrupt · ← for agents</text>
+</g>
+<g id="c2r19" class="c2 c"><use href="#c2r16"/>
+<g xml:space="preserve">
+<rect width="25.2" height="18" id="c2e4" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="af" y="14" textLength="25.2">· D</text>
+</g>
+</g>
+<g id="c2r20" class="c2 c"><use href="#c2r19"/>
+<g xml:space="preserve">
+<rect width="8.4" height="18" id="c2e5" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="af" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r21" class="c2 c"><use href="#c2r20"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r22" class="c2 c"><use href="#c2r21"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r23" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aa" x="16.8" y="14" textLength="58.8">Running</text>
+<text class="ah" x="84" y="14" textLength="8.4">1</text>
+<text class="aa" x="100.8" y="14" textLength="117.6">shell command…</text>
+</g>
+<g id="c2r24" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+</g>
+<g id="c2r25" class="c2 c"><use href="#c2r23"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">●</text>
+</g>
+</g>
+<g id="c2r26" class="c2 c"><use href="#c2r24"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r27" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" y="14" textLength="8.4">●</text>
+<text class="aa" x="16.8" y="14" textLength="403.2">Running the say script with the starting message</text>
+</g>
+<g id="c2r28" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" x="16.8" y="14" textLength="235.2">⎿  $ sh say.sh I am starting</text>
+</g>
+<g id="c2r29" class="c2 c"><use href="#c2r26"/>
+<g xml:space="preserve" transform="translate(16.8)">
+<rect width="50.4" height="18" id="c2e6" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="ai" y="14" textLength="50.4">Doing…</text>
+</g>
+</g>
+<g id="c2r30" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(1s · ↓ 57 tokens)</text>
+</g>
+<g id="c2r31" class="c2 c"><use href="#c2r30"/>
+<g xml:space="preserve" transform="translate(84)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">2</text>
+</g>
+</g>
+<g id="c2r32" class="c2 c"><use href="#c2r27"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+</g>
+</g>
+<g id="c2r33" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(2s · ↓ 72 tokens)</text>
+</g>
+<g id="c2r34" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(2s · ↓ 73 tokens)</text>
+</g>
+<g id="c2r35" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">·</text>
+<text class="ai" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(2s · ↓ 75 tokens)</text>
+</g>
+<g id="c2r36" class="c2 c"><use href="#c2r35"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">7</text>
+</g>
+</g>
+<g id="c2r37" class="c2 c"><use href="#c2r36"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">8</text>
+</g>
+</g>
+<g id="c2r38" class="c2 c"><use href="#c2r37"/>
+<g xml:space="preserve" transform="translate(16.8)">
+<use href="#c2e6"/>
+<text class="af" y="14" textLength="50.4">Doing…</text>
+</g>
+</g>
+<g id="c2r39" class="c2 c"><use href="#c2r38"/>
+<g xml:space="preserve" transform="translate(142.8)">
+<rect width="16.8" height="18" id="c2e7" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="ad" y="14" textLength="16.8">80</text>
+</g>
+</g>
+<g id="c2r40" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(2s · ↓ 81 tokens)</text>
+</g>
+<g id="c2r41" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(2s · ↓ 84 tokens)</text>
+</g>
+<g id="c2r42" class="c2 c"><use href="#c2r41"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">5</text>
+</g>
+</g>
+<g id="c2r43" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="151.2">(3s · ↓ 86 tokens)</text>
+</g>
+<g id="c2r44" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="142.8">(3s · ↓ 86 tokens</text>
+<text class="ad" x="226.8" y="14" textLength="226.8">· thinking with max effort)</text>
+</g>
+<g id="c2r45" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(3s · ↓ 114 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r46" class="c2 c"><use href="#c2r45"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">21</text>
+</g>
+</g>
+<g id="c2r47" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(3s · ↓ 122 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r48" class="c2 c"><use href="#c2r47"/>
+<g xml:space="preserve" transform="translate(159.6)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">4</text>
+</g>
+</g>
+<g id="c2r49" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="58.8">✻ Doing</text>
+<text class="ag" x="58.8" y="14" textLength="8.4">…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(3s · ↓ 125 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r50" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="58.8">✶ Doing</text>
+<text class="ag" x="58.8" y="14" textLength="8.4">…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(3s · ↓ 128 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r51" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="50.4">* Doin</text>
+<text class="ag" x="50.4" y="14" textLength="16.8">g…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(3s · ↓ 129 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r52" class="c2 c"><use href="#c2r51"/>
+<g xml:space="preserve" transform="translate(42)">
+<use href="#c2e2"/>
+<text class="ag" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="33.6" y="14" textLength="92.4">(4s · ↓ 131</text>
+</g>
+</g>
+<g id="c2r53" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="42">✢ Doi</text>
+<text class="ag" x="42" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(4s · ↓ 132 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r54" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="33.6">· Do</text>
+<text class="ag" x="33.6" y="14" textLength="25.2">ing</text>
+<text class="af" x="58.8" y="14" textLength="8.4">…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(4s · ↓ 134 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r55" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="25.2">· D</text>
+<text class="ag" x="25.2" y="14" textLength="25.2">oin</text>
+<text class="af" x="50.4" y="14" textLength="16.8">g…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(4s · ↓ 136 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r56" class="c2 c"><use href="#c2r55"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">61</text>
+</g>
+</g>
+<g id="c2r57" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">✢</text>
+<text class="ag" x="16.8" y="14" textLength="25.2">Doi</text>
+<text class="af" x="42" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(4s · ↓ 199 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r58" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">*</text>
+<text class="ag" x="16.8" y="14" textLength="16.8">Do</text>
+<text class="af" x="33.6" y="14" textLength="33.6">ing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(4s · ↓ 224 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r59" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">✶</text>
+<text class="ag" x="16.8" y="14" textLength="16.8">Do</text>
+<text class="af" x="33.6" y="14" textLength="33.6">ing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(4s · ↓ 249 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r60" class="c2 c"><use href="#c2r59"/>
+<g xml:space="preserve" transform="translate(25.2)">
+<rect width="134.4" height="18" id="c2e8" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="af" y="14" textLength="42">oing…</text>
+<text class="ad" x="50.4" y="14" textLength="84">(5s · ↓ 25</text>
+</g>
+</g>
+<g id="c2r61" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">✻</text>
+<text class="ag" x="16.8" y="14" textLength="8.4">D</text>
+<text class="af" x="25.2" y="14" textLength="42">oing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(5s · ↓ 270 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r62" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(5s · ↓ 272 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r63" class="c2 c"><use href="#c2r62"/>
+<g xml:space="preserve" transform="translate(159.6)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">3</text>
+</g>
+</g>
+<g id="c2r64" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(5s · ↓ 275 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r65" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(5s · ↓ 278 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r66" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(5s · ↓ 280 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r67" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(6s · ↓ 281 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r68" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(6s · ↓ 283 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r69" class="c2 c"><use href="#c2r68"/>
+<g xml:space="preserve" transform="translate(159.6)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">5</text>
+</g>
+</g>
+<g id="c2r70" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(6s · ↓ 310 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r71" class="c2 c"><use href="#c2r70"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">35</text>
+</g>
+</g>
+<g id="c2r72" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(6s · ↓ 360 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r73" class="c2 c"><use href="#c2r18"/>
+<g xml:space="preserve" transform="translate(478.8)">
+<use href="#c2e2"/>
+</g>
+</g>
+<g id="c2r74" class="c2 c"><use href="#c2r72"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">98</text>
+</g>
+</g>
+<g id="c2r75" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(6s · ↓ 423 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r76" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(6s · ↓ 448 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r77" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(7s · ↓ 473 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r78" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(7s · ↓ 510 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r79" class="c2 c"><use href="#c2r78"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">35</text>
+</g>
+</g>
+<g id="c2r80" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(7s · ↓ 554 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r81" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(7s · ↓ 563 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r82" class="c2 c"><use href="#c2r81"/>
+<g xml:space="preserve" transform="translate(142.8)">
+<use href="#c2e4"/>
+<text class="ad" y="14" textLength="25.2">600</text>
+</g>
+</g>
+<g id="c2r83" class="c2 c"><use href="#c2r82"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">25</text>
+</g>
+</g>
+<g id="c2r84" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(7s · ↓ 650 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r85" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(7s · ↓ 675 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r86" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(8s · ↓ 713 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r87" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(8s · ↓ 738 tokens ·</text>
+<text class="ak" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r88" class="c2 c"><use href="#c2r87"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">63</text>
+</g>
+</g>
+<g id="c2r89" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="168">(8s · ↓ 788 tokens ·</text>
+<text class="aj" x="252" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="453.6" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r90" class="c2 c"><use href="#c2r89"/>
+<g xml:space="preserve" transform="translate(142.8)">
+<use href="#c2e4"/>
+<text class="ad" y="14" textLength="25.2">807</text>
+</g>
+</g>
+<g id="c2r91" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(8s · ↓ 815 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r92" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(8s · ↓ 821 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r93" class="c2 c"><use href="#c2r92"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">46</text>
+</g>
+</g>
+<g id="c2r94" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="58.8">* Doing</text>
+<text class="ag" x="58.8" y="14" textLength="8.4">…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(8s · ↓ 871 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r95" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="58.8">✶ Doing</text>
+<text class="ag" x="58.8" y="14" textLength="8.4">…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(9s · ↓ 908 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r96" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="50.4">✻ Doin</text>
+<text class="ag" x="50.4" y="14" textLength="16.8">g…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(9s · ↓ 933 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r97" class="c2 c"><use href="#c2r96"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e7"/>
+<text class="ad" y="14" textLength="16.8">58</text>
+</g>
+</g>
+<g id="c2r98" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="42">✽ Doi</text>
+<text class="ag" x="42" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="75.6" y="14" textLength="386.4">(9s · ↓ 983 tokens · thinking with max effort)</text>
+</g>
+<g id="c2r99" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="42">✽ Doi</text>
+<text class="ag" x="42" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="75.6" y="14" textLength="176.4">(9s · ↓ 1.0k tokens ·</text>
+<text class="aj" x="260.4" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="462" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r100" class="c2 c"><use href="#c2r99"/>
+<g xml:space="preserve" transform="translate(33.6)">
+<rect width="33.6" height="18" id="c2e9" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="ag" y="14" textLength="25.2">ing</text>
+<text class="af" x="25.2" y="14" textLength="8.4">…</text>
+</g>
+</g>
+<g id="c2r101" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="25.2">✻ D</text>
+<text class="ag" x="25.2" y="14" textLength="25.2">oin</text>
+<text class="af" x="50.4" y="14" textLength="16.8">g…</text>
+<text class="ad" x="75.6" y="14" textLength="176.4">(9s · ↓ 1.0k tokens ·</text>
+<text class="ak" x="260.4" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="462" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r102" class="c2 c"><use href="#c2r101"/>
+<g xml:space="preserve">
+<use href="#c2e6"/>
+<text class="af" y="14" textLength="8.4">✶</text>
+<text class="ag" x="16.8" y="14" textLength="25.2">Doi</text>
+<text class="af" x="42" y="14" textLength="8.4">n</text>
+</g>
+</g>
+<g id="c2r103" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">*</text>
+<text class="ag" x="16.8" y="14" textLength="25.2">Doi</text>
+<text class="af" x="42" y="14" textLength="25.2">ng…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(10s · ↓ 1.0k tokens ·</text>
+<text class="ak" x="268.8" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="470.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r104" class="c2 c"><use href="#c2r103"/>
+<g xml:space="preserve">
+<rect width="42" height="18" id="c2e10" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="af" y="14" textLength="8.4">✢</text>
+<text class="ag" x="16.8" y="14" textLength="16.8">Do</text>
+<text class="af" x="33.6" y="14" textLength="8.4">i</text>
+</g>
+</g>
+<g id="c2r105" class="c2 c"><use href="#c2r104"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">1</text>
+</g>
+</g>
+<g id="c2r106" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="8.4">·</text>
+<text class="ag" x="16.8" y="14" textLength="8.4">D</text>
+<text class="af" x="25.2" y="14" textLength="42">oing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(10s · ↓ 1.1k tokens ·</text>
+<text class="aj" x="268.8" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="470.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r107" class="c2 c"><use href="#c2r106"/>
+<g xml:space="preserve" transform="translate(16.8)">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">D</text>
+</g>
+</g>
+<g id="c2r108" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="403.2">(10s · ↓ 1.1k tokens · thinking with max effort)</text>
+</g>
+<g id="c2r109" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="403.2">(10s · ↓ 1.2k tokens · thinking with max effort)</text>
+</g>
+<g id="c2r110" class="c2 c"><use href="#c2r109"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r111" class="c2 c"><use href="#c2r110"/>
+<g xml:space="preserve">
+<rect width="100.8" height="18" id="c2e11" fill="#1e1e1e" stroke="#1e1e1e" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(11</text>
+</g>
+</g>
+<g id="c2r112" class="c2 c"><use href="#c2r111"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r113" class="c2 c"><use href="#c2r112"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r114" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(11s · ↓ 1.3k tokens ·</text>
+<text class="aj" x="268.8" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="470.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r115" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(11s · ↓ 1.4k tokens ·</text>
+<text class="ak" x="268.8" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="470.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r116" class="c2 c"><use href="#c2r115"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r117" class="c2 c"><use href="#c2r116"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(12</text>
+</g>
+</g>
+<g id="c2r118" class="c2 c"><use href="#c2r117"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r119" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(12s · ↓ 1.4k tokens ·</text>
+<text class="aj" x="268.8" y="14" textLength="201.6">thinking with max effort</text>
+<text class="ad" x="470.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r120" class="c2 c"><use href="#c2r119"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r121" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="403.2">(12s · ↓ 1.4k tokens · thinking with max effort)</text>
+</g>
+<g id="c2r122" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="403.2">(12s · ↓ 1.5k tokens · thinking with max effort)</text>
+</g>
+<g id="c2r123" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="403.2">(13s · ↓ 1.6k tokens · thinking with max effort)</text>
+</g>
+<g id="c2r124" class="c2 c"><use href="#c2r123"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r125" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="453.6">(13s · ↓ 1.6k tokens · still thinking with max effort)</text>
+</g>
+<g id="c2r126" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(13s · ↓ 1.6k tokens ·</text>
+<text class="aj" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r127" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(13s · ↓ 1.6k tokens ·</text>
+<text class="ak" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r128" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="af" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(13s · ↓ 1.7k tokens ·</text>
+<text class="ak" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r129" class="c2 c"><use href="#c2r128"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="af" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(14</text>
+</g>
+</g>
+<g id="c2r130" class="c2 c"><use href="#c2r129"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="af" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r131" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ai" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(14s · ↓ 1.8k tokens ·</text>
+<text class="al" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r132" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ai" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(14s · ↓ 1.8k tokens ·</text>
+<text class="am" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r133" class="c2 c"><use href="#c2r132"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ai" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r134" class="c2 c"><use href="#c2r133"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ai" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r135" class="c2 c"><use href="#c2r134"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="ai" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(15</text>
+</g>
+</g>
+<g id="c2r136" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ai" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(15s · ↓ 1.9k tokens ·</text>
+<text class="am" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r137" class="c2 c"><use href="#c2r136"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ai" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r138" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ai" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(15s · ↓ 1.9k tokens ·</text>
+<text class="al" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r139" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="an" y="14" textLength="67.2">✽ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(15s · ↓ 2.0k tokens ·</text>
+<text class="al" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r140" class="c2 c"><use href="#c2r139"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="an" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r141" class="c2 c"><use href="#c2r140"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="an" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r142" class="c2 c"><use href="#c2r141"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="an" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(16</text>
+</g>
+</g>
+<g id="c2r143" class="c2 c"><use href="#c2r142"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="an" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r144" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="an" y="14" textLength="67.2">· Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(16s · ↓ 2.0k tokens ·</text>
+<text class="al" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r145" class="c2 c"><use href="#c2r144"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">1</text>
+</g>
+</g>
+<g id="c2r146" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="an" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(16s · ↓ 2.1k tokens ·</text>
+<text class="am" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r147" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ao" y="14" textLength="67.2">* Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(16s · ↓ 2.1k tokens ·</text>
+<text class="ai" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r148" class="c2 c"><use href="#c2r147"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">2</text>
+</g>
+</g>
+<g id="c2r149" class="c2 c"><use href="#c2r148"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="ao" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(17</text>
+</g>
+</g>
+<g id="c2r150" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ao" y="14" textLength="67.2">✻ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(17s · ↓ 2.2k tokens ·</text>
+<text class="ap" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r151" class="c2 c"><use href="#c2r150"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ao" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r152" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ao" y="14" textLength="67.2">✶ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(17s · ↓ 2.3k tokens ·</text>
+<text class="ap" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r153" class="c2 c"><use href="#c2r152"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ao" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r154" class="c2 c"><use href="#c2r153"/>
+<g xml:space="preserve" transform="translate(92.4)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">8</text>
+</g>
+</g>
+<g id="c2r155" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ao" y="14" textLength="67.2">✢ Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(18s · ↓ 2.4k tokens ·</text>
+<text class="ap" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r156" class="c2 c"><use href="#c2r155"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="ao" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r157" class="c2 c"><use href="#c2r156"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r158" class="c2 c"><use href="#c2r157"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r159" class="c2 c"><use href="#c2r158"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r160" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✶</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(19s · ↓ 2.5k tokens ·</text>
+<text class="ap" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r161" class="c2 c"><use href="#c2r160"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r162" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✽</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(19s · ↓ 2.6k tokens ·</text>
+<text class="ar" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r163" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✽</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(19s · ↓ 2.6k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r164" class="c2 c"><use href="#c2r163"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r165" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✶</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(19s · ↓ 2.6k tokens ·</text>
+<text class="at" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r166" class="c2 c"><use href="#c2r165"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="aq" y="14" textLength="8.4">*</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(20</text>
+</g>
+</g>
+<g id="c2r167" class="c2 c"><use href="#c2r166"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r168" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">·</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(20s · ↓ 2.7k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r169" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">·</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(20s · ↓ 2.7k tokens ·</text>
+<text class="ar" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r170" class="c2 c"><use href="#c2r168"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">8</text>
+</g>
+</g>
+<g id="c2r171" class="c2 c"><use href="#c2r170"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r172" class="c2 c"><use href="#c2r171"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="aq" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r173" class="c2 c"><use href="#c2r172"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="aq" y="14" textLength="8.4">✶</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(21</text>
+</g>
+</g>
+<g id="c2r174" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✻</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(21s · ↓ 2.8k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r175" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="aq" y="14" textLength="8.4">✽</text>
+<text class="ao" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(21s · ↓ 2.9k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r176" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(21s · ↓ 3.0k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r177" class="c2 c"><use href="#c2r176"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r178" class="c2 c"><use href="#c2r177"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(22</text>
+</g>
+</g>
+<g id="c2r179" class="c2 c"><use href="#c2r178"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r180" class="c2 c"><use href="#c2r179"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r181" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(22s · ↓ 3.1k tokens ·</text>
+<text class="as" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r182" class="c2 c"><use href="#c2r181"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(23</text>
+</g>
+</g>
+<g id="c2r183" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(23s · ↓ 3.1k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="252">still thinking with max effort</text>
+<text class="ad" x="520.8" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r184" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(23s · ↓ 3.2k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r185" class="c2 c"><use href="#c2r184"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r186" class="c2 c"><use href="#c2r185"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">3</text>
+</g>
+</g>
+<g id="c2r187" class="c2 c"><use href="#c2r186"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r188" class="c2 c"><use href="#c2r187"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(24</text>
+</g>
+</g>
+<g id="c2r189" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(24s · ↓ 3.3k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r190" class="c2 c"><use href="#c2r189"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">4</text>
+</g>
+</g>
+<g id="c2r191" class="c2 c"><use href="#c2r190"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r192" class="c2 c"><use href="#c2r190"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r193" class="c2 c"><use href="#c2r192"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(25</text>
+</g>
+</g>
+<g id="c2r194" class="c2 c"><use href="#c2r193"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r195" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(25s · ↓ 3.5k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r196" class="c2 c"><use href="#c2r195"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r197" class="c2 c"><use href="#c2r196"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">6</text>
+</g>
+</g>
+<g id="c2r198" class="c2 c"><use href="#c2r197"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r199" class="c2 c"><use href="#c2r198"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(26</text>
+</g>
+</g>
+<g id="c2r200" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(26s · ↓ 3.6k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r201" class="c2 c"><use href="#c2r200"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r202" class="c2 c"><use href="#c2r201"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">7</text>
+</g>
+</g>
+<g id="c2r203" class="c2 c"><use href="#c2r202"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r204" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(26s · ↓ 3.8k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r205" class="c2 c"><use href="#c2r204"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(27</text>
+</g>
+</g>
+<g id="c2r206" class="c2 c"><use href="#c2r205"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r207" class="c2 c"><use href="#c2r206"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r208" class="c2 c"><use href="#c2r206"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">9</text>
+</g>
+</g>
+<g id="c2r209" class="c2 c"><use href="#c2r208"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r210" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(28s · ↓ 3.9k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r211" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(28s · ↓ 4.0k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r212" class="c2 c"><use href="#c2r211"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r213" class="c2 c"><use href="#c2r211"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r214" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(29s · ↓ 4.1k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r215" class="c2 c"><use href="#c2r214"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r216" class="c2 c"><use href="#c2r215"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r217" class="c2 c"><use href="#c2r216"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">2</text>
+</g>
+</g>
+<g id="c2r218" class="c2 c"><use href="#c2r217"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r219" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(29s · ↓ 4.2k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r220" class="c2 c"><use href="#c2r219"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(30</text>
+</g>
+</g>
+<g id="c2r221" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(30s · ↓ 4.3k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r222" class="c2 c"><use href="#c2r221"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r223" class="c2 c"><use href="#c2r222"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">4</text>
+</g>
+</g>
+<g id="c2r224" class="c2 c"><use href="#c2r223"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r225" class="c2 c"><use href="#c2r224"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r226" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(31s · ↓ 4.4k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r227" class="c2 c"><use href="#c2r226"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r228" class="c2 c"><use href="#c2r227"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r229" class="c2 c"><use href="#c2r228"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">5</text>
+</g>
+</g>
+<g id="c2r230" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(31s · ↓ 4.6k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r231" class="c2 c"><use href="#c2r230"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r232" class="c2 c"><use href="#c2r231"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r233" class="c2 c"><use href="#c2r232"/>
+<g xml:space="preserve" transform="translate(92.4)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">2</text>
+</g>
+</g>
+<g id="c2r234" class="c2 c"><use href="#c2r233"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r235" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">·</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(32s · ↓ 4.6k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r236" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(32s · ↓ 4.7k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="243.6">thinking more with max effort</text>
+<text class="ad" x="512.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r237" class="c2 c"><use href="#c2r236"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r238" class="c2 c"><use href="#c2r237"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r239" class="c2 c"><use href="#c2r238"/>
+<g xml:space="preserve" transform="translate(92.4)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">3</text>
+</g>
+</g>
+<g id="c2r240" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(33s · ↓ 4.8k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r241" class="c2 c"><use href="#c2r240"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r242" class="c2 c"><use href="#c2r241"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">9</text>
+</g>
+</g>
+<g id="c2r243" class="c2 c"><use href="#c2r242"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r244" class="c2 c"><use href="#c2r243"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r245" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(33s · ↓ 4.9k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r246" class="c2 c"><use href="#c2r245"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(34</text>
+</g>
+</g>
+<g id="c2r247" class="c2 c"><use href="#c2r246"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e4"/>
+<text class="ad" y="14" textLength="25.2">5.0</text>
+</g>
+</g>
+<g id="c2r248" class="c2 c"><use href="#c2r247"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r249" class="c2 c"><use href="#c2r247"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r250" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(35s · ↓ 5.1k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r251" class="c2 c"><use href="#c2r250"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r252" class="c2 c"><use href="#c2r251"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r253" class="c2 c"><use href="#c2r252"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">2</text>
+</g>
+</g>
+<g id="c2r254" class="c2 c"><use href="#c2r253"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r255" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(35s · ↓ 5.2k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r256" class="c2 c"><use href="#c2r255"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(36</text>
+</g>
+</g>
+<g id="c2r257" class="c2 c"><use href="#c2r256"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r258" class="c2 c"><use href="#c2r257"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r259" class="c2 c"><use href="#c2r258"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">3</text>
+</g>
+</g>
+<g id="c2r260" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(36s · ↓ 5.3k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r261" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(36s · ↓ 5.4k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r262" class="c2 c"><use href="#c2r261"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(37</text>
+</g>
+</g>
+<g id="c2r263" class="c2 c"><use href="#c2r262"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r264" class="c2 c"><use href="#c2r263"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r265" class="c2 c"><use href="#c2r264"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">5</text>
+</g>
+</g>
+<g id="c2r266" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(37s · ↓ 5.5k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r267" class="c2 c"><use href="#c2r266"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r268" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(38s · ↓ 5.6k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r269" class="c2 c"><use href="#c2r268"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r270" class="c2 c"><use href="#c2r269"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r271" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(38s · ↓ 5.7k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r272" class="c2 c"><use href="#c2r271"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(39</text>
+</g>
+</g>
+<g id="c2r273" class="c2 c"><use href="#c2r272"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r274" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(39s · ↓ 5.8k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r275" class="c2 c"><use href="#c2r274"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r276" class="c2 c"><use href="#c2r275"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r277" class="c2 c"><use href="#c2r276"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(40</text>
+</g>
+</g>
+<g id="c2r278" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(40s · ↓ 5.9k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r279" class="c2 c"><use href="#c2r278"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r280" class="c2 c"><use href="#c2r279"/>
+<g xml:space="preserve" transform="translate(151.2)">
+<use href="#c2e4"/>
+<text class="ad" y="14" textLength="25.2">6.0</text>
+</g>
+</g>
+<g id="c2r281" class="c2 c"><use href="#c2r280"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r282" class="c2 c"><use href="#c2r281"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">*</text>
+</g>
+</g>
+<g id="c2r283" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(41s · ↓ 6.0k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r284" class="c2 c"><use href="#c2r283"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r285" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(41s · ↓ 6.1k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r286" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(41s · ↓ 6.2k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r287" class="c2 c"><use href="#c2r286"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r288" class="c2 c"><use href="#c2r287"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(42</text>
+</g>
+</g>
+<g id="c2r289" class="c2 c"><use href="#c2r288"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r290" class="c2 c"><use href="#c2r289"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">·</text>
+</g>
+</g>
+<g id="c2r291" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">·</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(42s · ↓ 6.3k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r292" class="c2 c"><use href="#c2r291"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r293" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(42s · ↓ 6.4k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r294" class="c2 c"><use href="#c2r293"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(43</text>
+</g>
+</g>
+<g id="c2r295" class="c2 c"><use href="#c2r294"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+</g>
+</g>
+<g id="c2r296" class="c2 c"><use href="#c2r295"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✽</text>
+</g>
+</g>
+<g id="c2r297" class="c2 c"><use href="#c2r296"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">5</text>
+</g>
+</g>
+<g id="c2r298" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">✻</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(43s · ↓ 6.5k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r299" class="c2 c"><use href="#c2r298"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✶</text>
+</g>
+</g>
+<g id="c2r300" class="c2 c"><use href="#c2r299"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">6</text>
+</g>
+</g>
+<g id="c2r301" class="c2 c"><use href="#c2r300"/>
+<g xml:space="preserve">
+<use href="#c2e11"/>
+<text class="au" y="14" textLength="8.4">*</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="25.2">(44</text>
+</g>
+</g>
+<g id="c2r302" class="c2 c"><use href="#c2r301"/>
+<g xml:space="preserve">
+<use href="#c2e5"/>
+<text class="au" y="14" textLength="8.4">✢</text>
+</g>
+</g>
+<g id="c2r303" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="au" y="14" textLength="8.4">·</text>
+<text class="ac" x="16.8" y="14" textLength="50.4">Doing…</text>
+<text class="ad" x="75.6" y="14" textLength="184.8">(44s · ↓ 6.6k tokens ·</text>
+<text class="ac" x="268.8" y="14" textLength="285.6">thinking some more with max effort</text>
+<text class="ad" x="554.4" y="14" textLength="8.4">)</text>
+</g>
+<g id="c2r304" class="c2 c"><use href="#c2r301"/>
+<g xml:space="preserve" transform="translate(168)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">7</text>
+</g>
+</g>
+<g id="c2r305" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" x="16.8" y="14" textLength="25.2">Ran</text>
+<text class="av" x="50.4" y="14" textLength="8.4">1</text>
+<text class="ad" x="67.2" y="14" textLength="109.2">shell command</text>
+</g>
+<g id="c2r306" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ae" y="14" textLength="8.4">●</text>
+<text class="aa" x="16.8" y="14" textLength="235.2">2975553980562248160811174530</text>
+</g>
+<g id="c2r307" class="c2 c" xml:space="preserve">
+<use href="#c2e0"/>
+<text class="ad" y="14" textLength="268.8">✻ Churned for 45s · done 9:38 PM</text>
+</g>
+<g id="c2r308" class="c2 c"><use href="#c2r17"/>
+<g xml:space="preserve">
+<use href="#c2e7"/>
+<text class="aa" y="14" textLength="16.8">❯ </text>
+</g>
+</g>
+<g id="c2r309" class="c2 c"><use href="#c2r4"/>
+<g xml:space="preserve" transform="translate(428.4)">
+<use href="#c2e5"/>
+<text class="ad" y="14" textLength="8.4">8</text>
+</g>
+</g>
+</defs>
+<g transform="translate(9 36)">
+<g>
+<use href="#c2r0" display="inline"/>
+<use href="#c2r0" y="18" display="inline"/>
+<use href="#c2r0" y="36" display="inline"/>
+<use href="#c2r0" y="54" display="inline"/>
+<use href="#c2r0" y="72" display="inline"/>
+<use href="#c2r0" y="90" display="inline"/>
+<use href="#c2r0" y="108" display="inline"/>
+<use href="#c2r0" y="126" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r12" y="126" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="144" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r13" y="144" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="162" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r14" y="162" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="180" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r15" y="180" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="198" display="inline"/>
+<use href="#c2r0" y="216" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.038627" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r23" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.038627;0.042918" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r25" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.042918;0.051502" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.051502;0.060086" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.060086;0.06867" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.06867;0.085837" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.085837;0.096567" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.096567;0.109442" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.109442;0.122318" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.122318;0.135193" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.135193;0.148069" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.148069;0.160944" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.160944;0.17382" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.17382;0.188841" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.188841;0.199571" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.199571;0.212446" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.212446;0.225322" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.225322;0.238197" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.238197;0.251073" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.251073;0.266094" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.266094;0.27897" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.27897;0.291845" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.291845;0.304721" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.304721;0.317597" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.317597;0.330472" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.330472;0.343348" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.343348;0.356223" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.356223;0.369099" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.369099;0.381974" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.381974;0.39485" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.39485;0.407725" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.407725;0.422747" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.422747;0.432403" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.432403;0.448498" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.448498;0.461373" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.461373;0.474249" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.474249;0.487124" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.487124;0.5" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.5;0.512876" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.512876;0.525751" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.525751;0.538627" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.538627;0.553648" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.553648;0.564378" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.564378;0.577253" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.577253;0.590129" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.590129;0.60515" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.60515;0.618026" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.618026;0.626609" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.626609;0.643777" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.643777;0.656652" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.656652;0.669528" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.669528;0.682403" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.682403;0.69206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.69206;0.708155" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.708155;0.72103" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.72103;0.733906" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.733906;0.748927" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.748927;0.759657" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.759657;0.773605" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.773605;0.786481" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.786481;0.800429" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.800429;0.813305" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.813305;0.82618" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.82618;0.839056" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.839056;0.851931" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.851931;0.864807" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.864807;0.877682" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.877682;0.890558" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.890558;0.903433" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.903433;0.930258" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.930258;0.944206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.944206;0.956009" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r32" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.956009;0.969957" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r27" y="216" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.969957;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r305" y="216" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="234" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.051502" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r28" y="234" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.051502;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="234" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="252" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r306" y="252" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="270" display="inline"/>
+<use href="#c2r0" y="288" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r307" y="288" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="306" display="inline"/>
+<use href="#c2r0" y="324" display="inline"/>
+<use href="#c2r0" y="342" display="inline"/>
+<use href="#c2r0" y="360" display="inline"/>
+<use href="#c2r0" y="378" display="inline"/>
+<use href="#c2r0" y="396" display="inline"/>
+<use href="#c2r0" y="414" display="inline"/>
+<use href="#c2r0" y="432" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r6" y="432" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="432" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="450" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r1" y="450" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="450" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="468" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r7" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r16" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.015021;0.021459" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r19" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.021459;0.030043" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r20" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.030043;0.034335" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r21" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.034335;0.036481" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r22" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.036481;0.040773" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r24" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.040773;0.042918" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r26" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.042918;0.051502" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r29" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.051502;0.053648" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r30" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.053648;0.056867" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r31" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.056867;0.060086" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r33" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.060086;0.062232" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r34" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.062232;0.064378" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r35" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.064378;0.066524" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r36" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.066524;0.067597" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r37" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.067597;0.069742" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r38" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.069742;0.070815" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r39" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.070815;0.072961" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r40" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.072961;0.075107" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r41" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.075107;0.077253" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r42" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.077253;0.081545" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r43" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.081545;0.083691" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r44" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.083691;0.085837" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r45" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.085837;0.087983" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r46" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.087983;0.090129" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r47" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.090129;0.092275" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r48" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.092275;0.094421" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r49" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.094421;0.096567" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r50" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.096567;0.100858" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r51" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.100858;0.103004" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r52" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.103004;0.10515" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r53" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.10515;0.107296" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r54" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.107296;0.111588" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r55" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.111588;0.113734" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r56" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.113734;0.11588" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r57" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.11588;0.118026" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r58" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.118026;0.122318" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r59" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.122318;0.124464" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r60" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.124464;0.126609" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r61" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.126609;0.128755" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r62" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.128755;0.130901" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r63" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.130901;0.133047" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r64" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.133047;0.137339" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r65" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.137339;0.141631" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r66" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.141631;0.143777" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r67" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.143777;0.145923" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r68" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.145923;0.148069" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r69" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.148069;0.150215" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r70" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.150215;0.152361" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r71" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.152361;0.154506" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r72" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.154506;0.156652" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r74" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.156652;0.158798" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r75" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.158798;0.16309" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r76" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.16309;0.165236" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r77" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.165236;0.167382" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r78" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.167382;0.169528" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r79" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.169528;0.171674" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r80" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.171674;0.17382" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r81" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.17382;0.175966" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r82" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.175966;0.180258" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r83" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.180258;0.182403" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r84" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.182403;0.184549" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r85" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.184549;0.186695" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r86" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.186695;0.188841" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r87" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.188841;0.190987" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r88" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.190987;0.193133" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r89" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.193133;0.197425" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r90" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.197425;0.199571" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r91" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.199571;0.201717" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r92" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.201717;0.203863" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r93" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.203863;0.206009" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r94" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.206009;0.208155" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r95" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.208155;0.2103" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r96" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.2103;0.212446" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r97" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.212446;0.214592" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r98" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.214592;0.216738" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r99" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.216738;0.22103" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r100" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.22103;0.223176" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r101" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.223176;0.227468" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r102" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.227468;0.229614" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r103" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.229614;0.23176" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r104" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.23176;0.233906" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r105" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.233906;0.236052" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r106" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.236052;0.240343" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r107" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.240343;0.242489" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r108" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.242489;0.244635" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r109" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.244635;0.248927" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r110" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.248927;0.251073" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r111" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.251073;0.253219" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r112" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.253219;0.257511" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r113" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.257511;0.261803" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r114" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.261803;0.26824" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r115" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.26824;0.270386" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r116" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.270386;0.272532" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r117" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.272532;0.274678" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r118" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.274678;0.276824" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r119" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.276824;0.281116" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r120" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.281116;0.285408" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r121" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.285408;0.287554" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r122" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.287554;0.293991" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r123" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.293991;0.296137" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r124" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.296137;0.300429" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r125" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.300429;0.304721" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r126" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.304721;0.309013" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r127" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.309013;0.313305" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r128" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.313305;0.315451" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r129" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.315451;0.317597" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r130" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.317597;0.321888" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r131" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.321888;0.328326" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r132" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.328326;0.330472" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r133" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.330472;0.334764" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r134" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.334764;0.33691" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r135" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.33691;0.341202" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r136" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.341202;0.343348" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r137" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.343348;0.345494" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r138" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.345494;0.349785" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r139" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.349785;0.351931" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r140" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.351931;0.354077" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r141" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.354077;0.360515" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r142" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.360515;0.362661" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r143" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.362661;0.364807" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r144" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.364807;0.366953" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r145" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.366953;0.373391" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r146" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.373391;0.375536" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r147" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.375536;0.377682" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r148" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.377682;0.379828" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r149" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.379828;0.38412" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r150" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.38412;0.386266" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r151" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.386266;0.39485" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r150" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.39485;0.396996" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r152" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.396996;0.401288" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r153" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.401288;0.403433" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r154" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.403433;0.405579" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r155" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.405579;0.407725" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r156" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.407725;0.414163" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r157" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.414163;0.418455" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r158" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.418455;0.420601" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r159" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.420601;0.424893" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r160" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.424893;0.427039" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r161" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.427039;0.429185" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r162" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.429185;0.435622" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r163" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.435622;0.439914" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r164" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.439914;0.44206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r165" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.44206;0.444206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r166" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.444206;0.446352" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r167" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.446352;0.450644" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r168" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.450644;0.45279" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r169" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.45279;0.454936" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r168" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.454936;0.457082" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r170" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.457082;0.459227" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r171" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.459227;0.463519" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r172" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.463519;0.465665" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r173" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.465665;0.467811" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r174" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.467811;0.472103" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r175" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.472103;0.482833" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r176" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.482833;0.484979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r177" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.484979;0.487124" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r178" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.487124;0.48927" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r179" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.48927;0.493562" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r180" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.493562;0.502146" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r179" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.502146;0.506438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r181" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.506438;0.508584" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r182" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.508584;0.51073" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r183" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.51073;0.515021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r184" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.515021;0.523605" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r185" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.523605;0.525751" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r186" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.525751;0.527897" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r187" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.527897;0.530043" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r188" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.530043;0.532189" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r189" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.532189;0.534335" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r190" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.534335;0.536481" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r191" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.536481;0.545064" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r190" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.545064;0.549356" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r192" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.549356;0.551502" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r193" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.551502;0.553648" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r194" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.553648;0.55794" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r195" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.55794;0.566524" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r196" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.566524;0.56867" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r197" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.56867;0.570815" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r198" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.570815;0.572961" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r199" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.572961;0.575107" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r200" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.575107;0.579399" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r201" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.579399;0.585837" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r202" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.585837;0.587983" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r203" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.587983;0.592275" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r204" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.592275;0.594421" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r205" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.594421;0.596567" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r206" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.596567;0.598712" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r207" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.598712;0.609442" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r206" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.609442;0.611588" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r208" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.611588;0.613734" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r209" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.613734;0.61588" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r210" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.61588;0.618026" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r211" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.618026;0.622318" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r212" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.622318;0.630901" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r211" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.630901;0.635193" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r213" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.635193;0.637339" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r214" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.637339;0.641631" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r215" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.641631;0.643777" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r216" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.643777;0.645923" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r217" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.645923;0.652361" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r218" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.652361;0.654506" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r219" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.654506;0.658798" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r220" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.658798;0.66309" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r221" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.66309;0.665236" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r222" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.665236;0.671674" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r223" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.671674;0.67382" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r224" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.67382;0.675966" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r225" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.675966;0.679185" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r226" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.679185;0.684549" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r227" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.684549;0.686695" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r228" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.686695;0.688841" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r229" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.688841;0.695279" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r230" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.695279;0.697425" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r231" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.697425;0.701717" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r232" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.701717;0.703863" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r233" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.703863;0.706009" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r234" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.706009;0.707082" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r235" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.707082;0.716738" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r236" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.716738;0.718884" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r237" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.718884;0.723176" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r238" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.723176;0.725322" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r239" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.725322;0.727468" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r240" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.727468;0.729614" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r241" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.729614;0.736052" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r242" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.736052;0.738197" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r243" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.738197;0.742489" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r244" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.742489;0.744635" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r245" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.744635;0.746781" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r246" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.746781;0.748927" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r247" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.748927;0.751073" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r248" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.751073;0.759657" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r247" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.759657;0.763948" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r249" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.763948;0.766094" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r250" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.766094;0.76824" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r251" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.76824;0.772532" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r252" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.772532;0.774678" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r253" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.774678;0.783262" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r254" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.783262;0.785408" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r255" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.785408;0.787554" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r256" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.787554;0.7897" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r257" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.7897;0.793991" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r258" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.793991;0.796137" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r259" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.796137;0.802575" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r260" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.802575;0.806867" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r261" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.806867;0.809013" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r262" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.809013;0.811159" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r263" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.811159;0.815451" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r264" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.815451;0.821888" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r265" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.821888;0.824034" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r266" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.824034;0.828326" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r267" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.828326;0.830472" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r268" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.830472;0.832618" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r269" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.832618;0.83691" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r270" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.83691;0.845494" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r269" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.845494;0.849785" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r271" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.849785;0.851931" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r272" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.851931;0.854077" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r273" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.854077;0.860515" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r274" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.860515;0.866953" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r275" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.866953;0.871245" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r276" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.871245;0.873391" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r277" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.873391;0.875536" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r278" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.875536;0.881974" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r279" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.881974;0.886266" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r280" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.886266;0.888412" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r281" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.888412;0.892704" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r282" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.892704;0.89485" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r283" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.89485;0.896996" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r284" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.896996;0.901288" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r285" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.901288;0.909871" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r286" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.909871;0.914163" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r287" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.914163;0.916309" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r288" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.916309;0.918455" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r289" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.918455;0.922747" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r290" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.922747;0.929185" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r291" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.929185;0.93133" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r292" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.93133;0.935622" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r293" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.935622;0.937768" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r294" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.937768;0.94206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r295" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.94206;0.944206" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r296" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.944206;0.948498" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r297" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.948498;0.95279" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r298" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.95279;0.954936" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r299" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.954936;0.957082" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r300" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.957082;0.961373" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r301" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.961373;0.963519" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r302" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.963519;0.965665" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r303" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.965665;0.974249" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r302" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.974249;0.976395" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r301" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.976395;0.978541" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r304" y="468" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.978541;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="468" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="486" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r8" y="486" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r6" y="486" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.015021;0.154506" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r0" y="486" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.154506" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r1" y="504" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r9" y="504" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r1" y="504" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r2" y="522" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r10" y="522" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r17" y="522" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.015021;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r308" y="522" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r1" y="540" display="inline"/>
+<use href="#c2r3" y="558" display="inline"/>
+<use href="#c2r4" y="576" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.997854" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r309" y="576" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.997854" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r5" y="594" display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r11" y="594" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r18" y="594" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.015021;0.154506" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r73" y="594" display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.154506;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<use href="#c2r11" y="594" display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.984979" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+</use>
+<g display="none">
+<animate attributeName="display" values="inline;none" keyTimes="0;0.006438" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+<rect class="u" x="16.8" y="522" width="8.4" height="18" fill="#d4d4d4" opacity="0.65"/>
+</g>
+<g display="none">
+<animate attributeName="display" values="none;inline;none" keyTimes="0;0.006438;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+<rect class="u" x="294" y="522" width="8.4" height="18" fill="#d4d4d4" opacity="0.65"/>
+</g>
+<g display="none">
+<animate attributeName="display" values="none;inline" keyTimes="0;0.015021" dur="46.6s" calcMode="discrete" repeatCount="indefinite"/>
+<rect class="u" x="16.8" y="522" width="8.4" height="18" fill="#d4d4d4" opacity="0.65"/>
+</g>
+</g>
+</g>
+</svg>

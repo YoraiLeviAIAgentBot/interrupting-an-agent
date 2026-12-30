@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 626" font-family="system-ui, sans-serif" fill="#16161a"><rect width="100%" height="100%" fill="#fff"/><text x="20.0" y="40.0" font-size="27" font-weight="700">The formula: a typical wait, multiplied by one factor for each thing we change</text>
+<text x="20.0" y="72.0" font-size="17" >Two real examples, calculated from 150 runs of the first tests (Opus and Sonnet, “Wait, how far are you?”). A factor of 1 changes nothing.</text>
+<text x="20.0" y="132.0" font-size="21" font-weight="700">Here multiplying is enough</text>
+<rect x="20" y="150" width="178" height="84" rx="10" fill="#f0f0f4"/>
+<text x="109.0" y="176.0" font-size="16" text-anchor="middle" fill="#45454d">typical wait</text>
+<text x="109.0" y="214.0" font-size="26" text-anchor="middle" font-weight="700">3.44 s</text>
+<rect x="210" y="150" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="299.0" y="176.0" font-size="16" text-anchor="middle" fill="#45454d">Opus</text>
+<text x="299.0" y="214.0" font-size="26" text-anchor="middle" font-weight="700">× 0.97</text>
+<rect x="400" y="150" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="489.0" y="176.0" font-size="16" text-anchor="middle" fill="#45454d">xhigh</text>
+<text x="489.0" y="214.0" font-size="26" text-anchor="middle" font-weight="700">× 1.05</text>
+<rect x="590" y="150" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="679.0" y="176.0" font-size="16" text-anchor="middle" fill="#45454d">Escape, then send</text>
+<text x="679.0" y="214.0" font-size="26" text-anchor="middle" font-weight="700">× 1.12</text>
+<rect x="780" y="150" width="178" height="84" rx="10" fill="#e6f3e9"/>
+<text x="869.0" y="176.0" font-size="16" text-anchor="middle" fill="#45454d">formula says</text>
+<text x="869.0" y="214.0" font-size="26" text-anchor="middle" font-weight="700">= 3.9 s</text>
+<path d="M250 288H1250" stroke="#c8c8d0" stroke-width="2"/>
+<text x="20.0" y="294.0" font-size="17" font-weight="700">What really came out:</text>
+<text x="250.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">0 s</text>
+<text x="450.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">2 s</text>
+<text x="650.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">4 s</text>
+<text x="850.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">6 s</text>
+<text x="1050.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">8 s</text>
+<text x="1250.0" y="314.0" font-size="14" text-anchor="middle" fill="#45454d">10 s</text>
+<circle cx="601.4" cy="288" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="620.3" cy="288" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="626.7" cy="288" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="635.2" cy="288" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="664.9" cy="288" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<path d="M644.4 271v34" stroke="#1d7a3e" stroke-width="5"/>
+<text x="20.0" y="392.0" font-size="21" font-weight="700">Here two things act together, and it needs a correction</text>
+<rect x="20" y="410" width="178" height="84" rx="10" fill="#f0f0f4"/>
+<text x="109.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">typical wait</text>
+<text x="109.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">3.44 s</text>
+<rect x="210" y="410" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="299.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">Sonnet</text>
+<text x="299.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">× 1.03</text>
+<rect x="400" y="410" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="489.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">max</text>
+<text x="489.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">× 1.89</text>
+<rect x="590" y="410" width="178" height="84" rx="10" fill="#e4edfb"/>
+<text x="679.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">Plugin: hard</text>
+<text x="679.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">× 0.86</text>
+<rect x="780" y="410" width="178" height="84" rx="10" fill="#fdebd8"/>
+<text x="869.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">pairs</text>
+<text x="869.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">× 1.20</text>
+<rect x="970" y="410" width="178" height="84" rx="10" fill="#e6f3e9"/>
+<text x="1059.0" y="436.0" font-size="16" text-anchor="middle" fill="#45454d">formula says</text>
+<text x="1059.0" y="474.0" font-size="26" text-anchor="middle" font-weight="700">= 6.9 s</text>
+<path d="M250 548H1250" stroke="#c8c8d0" stroke-width="2"/>
+<text x="20.0" y="554.0" font-size="17" font-weight="700">What really came out:</text>
+<text x="250.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">0 s</text>
+<text x="450.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">2 s</text>
+<text x="650.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">4 s</text>
+<text x="850.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">6 s</text>
+<text x="1050.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">8 s</text>
+<text x="1250.0" y="574.0" font-size="14" text-anchor="middle" fill="#45454d">10 s</text>
+<circle cx="801.2" cy="548" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="950.4" cy="548" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="999.9" cy="548" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="1015.1" cy="548" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<circle cx="1122.8" cy="548" r="8" fill="#1f5fbf" stroke="#fff" stroke-width="2"/>
+<path d="M936.5 531v34" stroke="#1d7a3e" stroke-width="5"/>
+<text x="20.0" y="604.0" font-size="16" fill="#45454d">Blue dots: the five real runs. Green line: what the formula says. A single run usually lies about 10 % away from it.</text></svg>

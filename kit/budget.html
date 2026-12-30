@@ -1,0 +1,49 @@
+<div class="bud" id="bud">
+<style>
+.bud{background:#fff;color:#16161a;border:1px solid #d4d4dc;border-radius:14px;padding:20px 24px;font:17px/1.45 system-ui,sans-serif}
+.bud h3{font-size:19px;margin:26px 0 8px}.bud .top{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:24px;font-weight:700}
+.bud input[type=range]{flex:1;min-width:260px;height:36px;accent-color:#1f5fbf}.bud output{font-size:34px;min-width:110px;text-align:right}
+.bud button{font:inherit;padding:9px 16px;border:2px solid #b9b9c4;border-radius:10px;background:#fff;color:#16161a;cursor:pointer}.bud button.on{border-color:#1f5fbf;background:#e5eefb;font-weight:700}
+.bud .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 0}
+.bud table{border-collapse:separate;border-spacing:4px;width:100%;background:none}.bud th{font-weight:600;padding:6px;text-align:center}.bud th:first-child,.bud td:first-child{text-align:left}
+.bud td{border:0;border-radius:8px;padding:10px 6px;text-align:center;background:#eeeef2;color:#16161a;vertical-align:middle}.bud td:first-child{background:none;font-weight:700;white-space:nowrap}
+.bud td.yes{background:#a9dfbb}.bud td.some{background:#ffe08a}.bud td.no{background:#e6e6eb;color:#6b6b75}.bud td b{font-size:20px;display:block;white-space:nowrap}.bud td small{font-size:14px}
+.bud tr.pick td:first-child{color:#1f5fbf}.bud .way{cursor:pointer;text-decoration:underline}
+.bud input[type=number]{font:inherit;width:74px;padding:5px;background:#fff;color:#16161a;border:2px solid #b9b9c4;border-radius:8px}
+.bud .bar{display:flex;height:40px;border-radius:8px;overflow:hidden;font-size:15px;font-weight:600}.bud .bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.bud .note{font-size:15px;color:#45454d}.bud .scroll{overflow-x:auto}
+</style>
+<div class="top"><label for="b-s">I have</label><input id="b-s" type="range" min="1" max="15" step="0.1" value="3"><output id="b-o"></output></div>
+<div class="row">Fits means: in time in <span id="b-sure"></span></div>
+<div class="row"><label><input type="checkbox" id="b-right" checked> and it did what our rule expects</label></div>
+<h3>What can I afford? The highest thinking level that still fits</h3>
+<div class="scroll"><table id="b-a"></table></div>
+<p class="note">Click a way in to look inside. “Your own”: write how many seconds your implementation needs to bring the words to the model.</p>
+<h3 id="b-h"></h3><div class="bar" id="b-bar"></div>
+<div class="scroll"><table id="b-g"></table></div>
+<p class="note">Each field: in how many runs the first word came in time, and the median of the wait. Green: fits. Yellow: only sometimes. Grey: never. Plugin: hard, Steering: send now and Escape, then send: only the runs really made with this way in, as measured, 5 each. “Your own” is calculated: the model’s own time in all 15 runs plus your seconds; 0 seconds is the optimum. The time runs from the first key to the first word; the sound of a call comes on top and is not measured. Five runs are few: a guide, not a promise. One task, two sentences, one evening.</p>
+<script>(function(){
+var D=/*DATA*/null,M=[['opus','Opus 5.6'],['sonnet','Sonnet 5.6'],['haiku','Haiku 5.5']],L=['low','medium','high','xhigh','max'],
+Q=[['how far','A question: “Wait, how far are you?”'],['leave','An order: “Leave that”']],W=[['plugin','Plugin: hard'],['key','Steering: send now'],['escape','Escape, then send'],['own','Your own']],
+SURE=[[9,'3 of 5'],[12,'4 of 5'],[15,'5 of 5']],own=0,way='plugin',sure=12,$=function(i){return document.getElementById(i)};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function cost(w){return w=='own'?own:D.way[w]}
+function look(m,l,q,w,b){var g=D.runs[m][l][q].filter(function(x){return w=='own'||x[2]==w}).map(function(x){return[w=='own'?(x[0]==null?1e9:x[0]+own):(x[3]==null?1e9:x[3]),x[1]]}),
+ v=g.map(function(x){return x[0]}).sort(function(a,c){return a-c}),n=g.filter(function(x){return x[0]<=b+1e-9&&(x[1]||!$('b-right').checked)}).length;return{n:n,of:g.length,med:v[Math.floor(v.length/2)]}}
+function fits(o){return o.n>=sure*o.of/15-1e-9}
+function draw(){var b=+$('b-s').value;$('b-o').textContent=b.toFixed(1)+' s';
+ var s=$('b-sure');s.textContent='';SURE.forEach(function(x){var k=el('button',x[0]==sure?'on':'',x[1]);k.onclick=function(){sure=x[0];draw()};s.append(k,' ')});
+ var a=$('b-a');a.textContent='';var h=el('tr');h.append(el('th'));Q.forEach(function(q){var t=el('th','',q[1]);t.colSpan=3;h.append(t)});a.append(h);
+ h=el('tr');h.append(el('th','','Way in'));Q.forEach(function(){M.forEach(function(m){h.append(el('th','',m[1]))})});a.append(h);
+ W.forEach(function(w){var r=el('tr',w[0]==way?'pick':''),c=el('td'),n=el('span','way',w[1]);n.onclick=function(){way=w[0];draw()};c.append(n,' ');
+  if(w[0]=='own'){var i=el('input');i.type='number';i.step=.1;i.min=0;i.value=own;i.setAttribute('aria-label','Seconds of your own implementation');i.onchange=function(){own=Math.max(0,+i.value||0);way='own';draw()};c.append(i,' s')}else c.append(el('small','',cost(w[0]).toFixed(1)+' s'));r.append(c);
+  Q.forEach(function(q){M.forEach(function(m){var best=null;L.forEach(function(l){if(fits(look(m[0],l,q[0],w[0],b)))best=l});var t=el('td',best?'yes':'no');t.append(el('b','',best||(+b.toFixed(1)>=15?'not in 15 s':'nothing')));r.append(t)})});a.append(r)});
+ var name=W.filter(function(w){return w[0]==way})[0][1],c=cost(way),left=b-c;
+ $('b-h').textContent='Inside: '+name+', with '+b.toFixed(1)+' seconds';
+ var g=$('b-bar');g.textContent='';var x=el('div','',c.toFixed(1)+' s way in');x.style.cssText='background:#e0913a;color:#16161a;width:'+Math.min(100,100*c/b)+'%';g.append(x);
+ if(left>0){x=el('div','',left.toFixed(1)+' s left for the model');x.style.cssText='background:#2a63b8;color:#fff;flex:1';g.append(x)}
+ var t=$('b-g');t.textContent='';h=el('tr');h.append(el('th'));Q.forEach(function(q){var k=el('th','',q[1]);k.colSpan=5;h.append(k)});t.append(h);
+ h=el('tr');h.append(el('th'));Q.forEach(function(){L.forEach(function(l){h.append(el('th','',l))})});t.append(h);
+ M.forEach(function(m){var r=el('tr');r.append(el('td','',m[1]));Q.forEach(function(q){L.forEach(function(l){var o=look(m[0],l,q[0],way,b),d=el('td',fits(o)?'yes':o.n?'some':'no');d.append(el('b','',o.n+' of '+o.of),el('small','',o.med>1e8?'no answer':o.med.toFixed(1)+' s'));r.append(d)})});t.append(r)})}
+$('b-s').oninput=draw;$('b-right').onchange=draw;draw()})()</script>
+</div>
